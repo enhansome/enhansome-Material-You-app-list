@@ -258,35 +258,35 @@ This list is solely a compilation of apps that adopt the Material You design gui
 
 *Last **30 apps** that were recently added to list!*
 
-* `MD3E` [Tellyscope](https://github.com/man15h/tellyscope) ⭐ 2,315 | 🐛 29 | 🌐 Kotlin | 📅 2026-11-26 <sup>`FOSS`</sup>
-* `MDY` [Ultimatum](https://github.com/gonzazoid/Ultimatum) ⭐ 1,391 | 🐛 114 | 🌐 C++ | 📅 2026-06-30 <sup>`FOSS`</sup>
-* `MD` [Fulguris](https://github.com/Slion/Fulguris) ⭐ 857 | 🐛 315 | 🌐 Kotlin | 📅 2026-11-24 <sup>`FOSS`</sup>
-* `MDY` [PDF Toolkit](https://github.com/Karna14314/Pdf_Tools) ⭐ 721 | 🐛 20 | 🌐 Kotlin | 📅 2026-11-08 <sup>`FOSS`</sup>
-* `MDY` [WizeStream](https://github.com/wizdom13/WizeStream) ⭐ 468 | 🐛 41 | 🌐 Kotlin | 📅 2026-11-28 <sup>`FOSS`</sup> <sup>`FORK`</sup>
-* `MDY` [Adaptive Theme](https://github.com/xLexip/Adaptive-Theme) ⭐ 335 | 🐛 6 | 🌐 Kotlin | 📅 2026-11-26 <sup>`FOSS`</sup>
+* `MD3E` [Tellyscope](https://github.com/man15h/tellyscope) ⭐ 2,333 | 🐛 31 | 🌐 Kotlin | 📅 2026-11-26 <sup>`FOSS`</sup>
+* `MDY` [Ultimatum](https://github.com/gonzazoid/Ultimatum) ⭐ 1,393 | 🐛 114 | 🌐 C++ | 📅 2026-06-30 <sup>`FOSS`</sup>
+* `MD` [Fulguris](https://github.com/Slion/Fulguris) ⭐ 859 | 🐛 315 | 🌐 Kotlin | 📅 2026-11-24 <sup>`FOSS`</sup>
+* `MDY` [PDF Toolkit](https://github.com/Karna14314/Pdf_Tools) ⭐ 724 | 🐛 20 | 🌐 Kotlin | 📅 2026-11-08 <sup>`FOSS`</sup>
+* `MDY` [WizeStream](https://github.com/wizdom13/WizeStream) ⭐ 468 | 🐛 40 | 🌐 Kotlin | 📅 2026-11-29 <sup>`FOSS`</sup> <sup>`FORK`</sup>
+* `MDY` [Adaptive Theme](https://github.com/xLexip/Adaptive-Theme) ⭐ 335 | 🐛 6 | 🌐 Kotlin | 📅 2026-11-28 <sup>`FOSS`</sup>
 * `MDY` [SuvMusic](https://github.com/suvojeet-sengupta/SuvMusic) ⭐ 322 | 🐛 16 | 🌐 Kotlin | 📅 2026-11-04 <sup>`FOSS`</sup>
-* `MDY` [Punch-hole Download Progress](https://github.com/hxreborn/punch-hole-download-progress) ⭐ 283 | 🐛 9 | 🌐 Kotlin | 📅 2026-11-28 <sup>`FOSS`</sup>
+* `MDY` [Punch-hole Download Progress](https://github.com/hxreborn/punch-hole-download-progress) ⭐ 285 | 🐛 10 | 🌐 Kotlin | 📅 2026-11-28 <sup>`FOSS`</sup>
 * `MDY` [Trending AI](https://github.com/HarlonWang/TrendingAI) ⭐ 279 | 🐛 13 | 🌐 Kotlin | 📅 2026-10-27 <sup>`FOSS`</sup>
 * `MDY` [Deliveries](https://github.com/itsvic-dev/deliveries) ⭐ 261 | 🐛 117 | 🌐 Kotlin | 📅 2026-09-19 <sup>`FOSS`</sup>
 * `MD3E` [MKM](https://github.com/abhay-byte/mkm) ⭐ 203 | 🐛 9 | 🌐 Kotlin | 📅 2026-11-18 <sup>`FOSS`</sup>
-* `MD3E` [FaceDown](https://github.com/arekbauer/FaceDown) ⭐ 179 | 🐛 12 | 🌐 Kotlin | 📅 2026-07-04
-* `MD3E` [Boxlore](https://github.com/ashwkun/boxlore) ⭐ 140 | 🐛 4 | 🌐 Kotlin | 📅 2026-11-28 <sup>`FOSS`</sup>
+* `MD3E` [FaceDown](https://github.com/arekbauer/FaceDown) ⭐ 179 | 🐛 14 | 🌐 Kotlin | 📅 2026-07-04
+* `MD3E` [Boxlore](https://github.com/ashwkun/boxlore) ⭐ 140 | 🐛 7 | 🌐 Kotlin | 📅 2026-11-29 <sup>`FOSS`</sup>
 * `MD` [Hidroly](https://github.com/om1cael/Hidroly) ⭐ 121 | 🐛 17 | 🌐 Dart | 📅 2026-11-27 <sup>`FOSS`</sup>
 * `MD3E` [Bubble Notice](https://github.com/GraceThings/bubble-notice-android) ⭐ 118 | 🐛 1 | 🌐 Kotlin | 📅 2026-10-12 <sup>`FOSS`</sup>
-* `MDY` [StashFlow](https://github.com/Alchemist-Aloha/StashFlow) ⭐ 87 | 🐛 5 | 🌐 Dart | 📅 2026-11-27 <sup>`FOSS`</sup>
-* `MDY` [Aster Mail](https://github.com/Aster-Privacy/Aster-Android) ⭐ 80 | 🐛 6 | 🌐 Kotlin | 📅 2026-11-28 <sup>`FOSS`</sup>
+* `MDY` [StashFlow](https://github.com/Alchemist-Aloha/StashFlow) ⭐ 89 | 🐛 5 | 🌐 Dart | 📅 2026-11-28 <sup>`FOSS`</sup>
+* `MDY` [Aster Mail](https://github.com/Aster-Privacy/Aster-Android) ⭐ 82 | 🐛 4 | 🌐 Kotlin | 📅 2026-11-28 <sup>`FOSS`</sup>
 * `MD3E` [Algidy](https://github.com/NhuHuy-79/Algidy) ⭐ 57 | 🐛 1 | 🌐 Kotlin | 📅 2026-10-11 <sup>`FOSS`</sup>
 * `MD3E` [MpvRxN](https://github.com/WHITE-KNIGHT5/MpvRxN) ⭐ 50 | 🐛 0 | 🌐 Kotlin | 📅 2026-08-27 <sup>`FOSS`</sup> <sup>`FORK`</sup>
 * `MDY` [CalculatorM3](https://github.com/gergelyvagujhelyi/CalculatorM3) ⭐ 49 | 🐛 7 | 🌐 Kotlin | 📅 2026-11-21 <sup>`FOSS`</sup>
 * `MD` [Aperture](https://github.com/XDanfr/Aperture) ⭐ 44 | 🐛 0 | 🌐 Kotlin | 📅 2026-11-25 <sup>`FOSS`</sup>
-* `MD3E` [Trainable](https://github.com/Emanuel5014/Trainable) ⭐ 40 | 🐛 6 | 🌐 Kotlin | 📅 2026-11-27 <sup>`FOSS`</sup>
+* `MD3E` [Trainable](https://github.com/Emanuel5014/Trainable) ⭐ 40 | 🐛 6 | 🌐 Kotlin | 📅 2026-11-28 <sup>`FOSS`</sup>
 * `MDY` [Pdf Unlocker](https://github.com/OpenAppex/pdfunlocker) ⭐ 39 | 🐛 0 | 🌐 Kotlin | 📅 2026-06-29 <sup>`FOSS`</sup>
 * `MD3E` [Fern](https://github.com/wized2/Fern) ⭐ 35 | 🐛 10 | 🌐 Kotlin | 📅 2026-11-27 <sup>`FOSS`</sup>
 * `MD3E` [Chameleon](https://github.com/Rabkaps/Chameleon) ⭐ 26 | 🐛 2 | 🌐 Kotlin | 📅 2026-11-25 <sup>`FOSS`</sup>
 * `MDY` [Compose stopwatch](https://github.com/JustDeax/ComposeStopwatch) ⭐ 23 | 🐛 0 | 🌐 Kotlin | 📅 2026-06-28 <sup>`FOSS`</sup> <sup>`🪦`</sup>
 * `MDY` [NOVA](https://github.com/nofuturekid/nova) ⭐ 22 | 🐛 20 | 🌐 Kotlin | 📅 2026-11-14 <sup>`FOSS`</sup>
-* `MDY` [Asukaplayer](https://github.com/qianmokano/Asukaplayer) ⭐ 12 | 🐛 13 | 🌐 Kotlin | 📅 2026-10-24 <sup>`FOSS`</sup>
-* `MD3E` [Damier](https://github.com/Lijucay/Damier) ⭐ 8 | 🐛 1 | 🌐 Kotlin | 📅 2026-11-27 <sup>`FOSS`</sup>
+* `MDY` [Asukaplayer](https://github.com/qianmokano/Asukaplayer) ⭐ 13 | 🐛 13 | 🌐 Kotlin | 📅 2026-10-24 <sup>`FOSS`</sup>
+* `MD3E` [Damier](https://github.com/Lijucay/Damier) ⭐ 9 | 🐛 1 | 🌐 Kotlin | 📅 2026-11-27 <sup>`FOSS`</sup>
 * `MDY` [WizeFiles](https://github.com/wizdom13/WizeFiles-Beta)
 * `MD3E` [SuiDays](https://play.google.com/store/apps/details?id=io.github.gracethings.suidays)
 * `MD3E` [Pixel World](https://play.google.com/store/apps/details?id=com.velviagris.adventure)
@@ -301,31 +301,31 @@ This list is solely a compilation of apps that adopt the Material You design gui
 
 #### 🧠 **Reddit**
 
-*How to make Reddit clients work after **API changes?*** Checkout this [Guide](https://github.com/wchill/patcheddit) ⭐ 874 | 🐛 25 | 🌐 Java | 📅 2026-11-24!
+*How to make Reddit clients work after **API changes?*** Checkout this [Guide](https://github.com/wchill/patcheddit) ⭐ 874 | 🐛 25 | 🌐 Java | 📅 2026-11-29!
 
-* `MDY` [Infinity for Reddit](https://github.com/Docile-Alligator/Infinity-For-Reddit) ⭐ 5,548 | 🐛 172 | 🌐 Java | 📅 2026-11-28 <sup>`FOSS`</sup>
-  * `MDY` [Continuum](https://github.com/cygnusx-1-org/continuum) ⭐ 1,794 | 🐛 34 | 🌐 Java | 📅 2026-11-27 <sup>`FOSS`</sup> <sup>`FORK`</sup>
-* `MD3E` [Ilay for Reddit](https://github.com/bennybar/LuliReddit) ⭐ 232 | 🐛 7 | 🌐 Kotlin | 📅 2026-11-27 <sup>`FOSS`</sup>
+* `MDY` [Infinity for Reddit](https://github.com/Docile-Alligator/Infinity-For-Reddit) ⭐ 5,549 | 🐛 172 | 🌐 Java | 📅 2026-11-28 <sup>`FOSS`</sup>
+  * `MDY` [Continuum](https://github.com/cygnusx-1-org/continuum) ⭐ 1,798 | 🐛 34 | 🌐 Java | 📅 2026-11-27 <sup>`FOSS`</sup> <sup>`FORK`</sup>
+* `MD3E` [Ilay for Reddit](https://github.com/bennybar/LuliReddit) ⭐ 236 | 🐛 6 | 🌐 Kotlin | 📅 2026-11-28 <sup>`FOSS`</sup>
 * `MDY` [Pineapple](https://github.com/galaxygoldfish/pineapple) ⭐ 222 | 🐛 3 | 🌐 Kotlin | 📅 2026-10-31 <sup>`FOSS`</sup>
 * `MDY` [Boost for Reddit](https://www.apkmirror.com/apk/ruben-mayayo/boost-for-reddit/) <sup>`🪦`</sup>
 * `MDY` [Sync for Reddit](https://www.apkmirror.com/apk/red-apps-ltd/sync-for-reddit/) <sup>`🪦`</sup>
 
 #### 🕊️ **X (Twitter)**
 
-* `MY` [Piko for Twitter](https://github.com/crimera/piko) ⭐ 6,138 | 🐛 256 | 🌐 Java | 📅 2026-11-28 <sup>`FOSS`</sup>
+* `MY` [Piko for Twitter](https://github.com/crimera/piko) ⭐ 6,142 | 🐛 255 | 🌐 Java | 📅 2026-11-29 <sup>`FOSS`</sup>
 * `MY` [Harpy](https://github.com/robertodoering/harpy) ⭐ 2,072 | 🐛 3 | 🌐 Dart | 📅 2024-08-01 <sup>`FOSS`</sup> <sup>`🪦`</sup>
-* `MD` [Squawker](https://github.com/j-fbriere/squawker) ⭐ 1,512 | 🐛 222 | 🌐 Dart | 📅 2026-11-27 <sup>`FOSS`</sup> <sup>`🪦`</sup>
+* `MD` [Squawker](https://github.com/j-fbriere/squawker) ⭐ 1,515 | 🐛 222 | 🌐 Dart | 📅 2026-11-27 <sup>`FOSS`</sup> <sup>`🪦`</sup>
 * `MDY` [Quacker](https://github.com/witchfindertr/Quacker) ⭐ 4 | 🐛 0 | 📅 2024-03-09 <sup>`FOSS`</sup> <sup>`🪦`</sup>
-  * `MDY` [QuaX](https://github.com/Teskann/QuaX) ⭐ 607 | 🐛 68 | 🌐 Dart | 📅 2026-11-26 <sup>`FOSS`</sup> <sup>`FORK`</sup>
+  * `MDY` [QuaX](https://github.com/Teskann/QuaX) ⭐ 610 | 🐛 66 | 🌐 Dart | 📅 2026-11-26 <sup>`FOSS`</sup> <sup>`FORK`</sup>
 * `MDY` [Focust](https://play.google.com/store/apps/details?id=allen.town.focus.twitter)
 * `MY` [Albatross](https://play.google.com/store/apps/details?id=com.nick.mowen.albatross) <sup>`🪦`</sup>
 
 #### 🐘 **Mastodon**
 
-* `MDY` [Mastodon](https://github.com/mastodon/mastodon-android) ⭐ 2,089 | 🐛 418 | 🌐 Java | 📅 2026-11-28 <sup>`FOSS`</sup>
-* `MDY` [Moshidon](https://github.com/LucasGGamerM/moshidon) ⭐ 979 | 🐛 304 | 🌐 Java | 📅 2026-07-11 <sup>`FOSS`</sup> <sup>`FORK`</sup>
+* `MDY` [Mastodon](https://github.com/mastodon/mastodon-android) ⭐ 2,090 | 🐛 418 | 🌐 Java | 📅 2026-11-29 <sup>`FOSS`</sup>
+* `MDY` [Moshidon](https://github.com/LucasGGamerM/moshidon) ⭐ 980 | 🐛 304 | 🌐 Java | 📅 2026-07-11 <sup>`FOSS`</sup> <sup>`FORK`</sup>
 * `MDY` [Kaiteki](https://github.com/Kaiteki-Fedi/Kaiteki) ⚠️ Archived <sup>`FOSS`</sup> <sup>`🪦`</sup>
-* `MD` [Pachli](https://github.com/pachli/pachli-android) ⭐ 262 | 🐛 205 | 🌐 Kotlin | 📅 2026-11-26 <sup>`FOSS`</sup>
+* `MD` [Pachli](https://github.com/pachli/pachli-android) ⭐ 263 | 🐛 206 | 🌐 Kotlin | 📅 2026-11-26 <sup>`FOSS`</sup>
 * `MDY` [Dimett](https://github.com/MateriiApps/Dimett) ⭐ 54 | 🐛 1 | 🌐 Kotlin | 📅 2023-12-26 <sup>`FOSS`</sup> <sup>`🪦`</sup>
 * `MDY` [Focus for Mastodon](https://github.com/allentown521/FocusMastodon) ⭐ 30 | 🐛 4 | 🌐 Java | 📅 2025-07-14 <sup>`FOSS`</sup> <sup>`🪦`</sup>
 * `MDY` [Fedilab](https://codeberg.org/tom79/Fedilab) <sup>`FOSS`</sup>
@@ -333,12 +333,12 @@ This list is solely a compilation of apps that adopt the Material You design gui
 
 #### 🎮 **Discord**
 
-* `MY` [Aliucord](https://github.com/Aliucord/Aliucord) ⭐ 4,948 | 🐛 105 | 🌐 Kotlin | 📅 2026-11-27 <sup>`FOSS`</sup> <sup>`⚠️ Setup:` [`#1`](https://github.com/LampDelivery/Materii) ⭐ 8 | 🐛 0 | 📅 2026-01-15 [`#2`](https://github.com/twixxty/Aliyoucord) ⭐ 2 | 🐛 0 | 📅 2025-09-25 [`#3`](https://github.com/vicefriedrice/MatuNight) ⭐ 3 | 🐛 0 | 📅 2025-11-27</sup>
+* `MY` [Aliucord](https://github.com/Aliucord/Aliucord) ⭐ 4,946 | 🐛 105 | 🌐 Kotlin | 📅 2026-11-27 <sup>`FOSS`</sup> <sup>`⚠️ Setup:` [`#1`](https://github.com/LampDelivery/Materii) ⭐ 8 | 🐛 0 | 📅 2026-01-15 [`#2`](https://github.com/twixxty/Aliyoucord) ⭐ 2 | 🐛 0 | 📅 2025-09-25 [`#3`](https://github.com/vicefriedrice/MatuNight) ⭐ 3 | 🐛 0 | 📅 2025-11-27</sup>
 * `MY` [Vendetta](https://github.com/vendetta-mod/Vendetta) ⚠️ Archived <sup>`FOSS`</sup> <sup>`🪦`</sup> <sup>`⚠️ Setup:` [`#1`](https://github.com/Gabe616/VendettaPlugins/tree/main/plugins/monet-theme) ⭐ 321 | 🐛 15 | 🌐 TypeScript | 📅 2026-11-22</sup>
   * `MY` [Bunny](https://github.com/pyoncord/Bunny) ⚠️ Archived <sup>`FOSS`</sup> <sup>`FORK`</sup> <sup>`🪦`</sup>
   * `MY` [Revenge](https://github.com/revenge-mod/Revenge) ⭐ 1,743 | 🐛 27 | 🌐 TypeScript | 📅 2026-10-28 <sup>`FOSS`</sup> <sup>`FORK`</sup>
 * `MDY` [OpenCord](https://github.com/MateriiApps/OpenCord) ⚠️ Archived <sup>`FOSS`</sup> <sup>`🪦`</sup>
-* `MD` [Vendroid](https://github.com/Vencord/Android) ⭐ 774 | 🐛 7 | 🌐 Java | 📅 2026-11-24 <sup>`FOSS`</sup> <sup>`🪦`</sup> <sup>`⚠️ Setup:` [`#1`](https://github.com/CapnKitten/Material-Discord) ⭐ 458 | 🐛 19 | 🌐 CSS | 📅 2026-06-21</sup>
+* `MD` [Vendroid](https://github.com/Vencord/Android) ⭐ 775 | 🐛 7 | 🌐 Java | 📅 2026-11-24 <sup>`FOSS`</sup> <sup>`🪦`</sup> <sup>`⚠️ Setup:` [`#1`](https://github.com/CapnKitten/Material-Discord) ⭐ 458 | 🐛 19 | 🌐 CSS | 📅 2026-06-21</sup>
 
 #### 📸 **Instagram**
 
@@ -348,21 +348,21 @@ This list is solely a compilation of apps that adopt the Material You design gui
 
 #### ✈️ **Telegram**
 
-* `MY` [Nagram](https://github.com/NextAlone/Nagram) ⭐ 3,634 | 🐛 0 | 🌐 Java | 📅 2026-11-28 <sup>`FOSS`</sup>
+* `MY` [Nagram](https://github.com/NextAlone/Nagram) ⭐ 3,638 | 🐛 0 | 🌐 Java | 📅 2026-11-28 <sup>`FOSS`</sup>
   * `MD3E` [NagramX](https://github.com/risin42/NagramX) ⚠️ Archived <sup>`FOSS`</sup> <sup>`FORK`</sup> <sup>`🪦`</sup>
-* `MY` [Forkgram](https://github.com/forkgram/TelegramAndroid) ⭐ 1,660 | 🐛 219 | 🌐 Java | 📅 2026-11-28 <sup>`FOSS`</sup>
-* `MDY` [Cherrygram](https://github.com/arsLan4k1390/Cherrygram) ⭐ 1,530 | 🐛 3 | 🌐 Java | 📅 2026-11-25 <sup>`FOSS`</sup>
-* `MD3E` [MonoGram](https://github.com/monogram-android/monogram) ⭐ 997 | 🐛 26 | 🌐 Kotlin | 📅 2026-11-27 <sup>`FOSS`</sup>
+* `MY` [Forkgram](https://github.com/forkgram/TelegramAndroid) ⭐ 1,664 | 🐛 220 | 🌐 Java | 📅 2026-11-29 <sup>`FOSS`</sup>
+* `MDY` [Cherrygram](https://github.com/arsLan4k1390/Cherrygram) ⭐ 1,531 | 🐛 3 | 🌐 Java | 📅 2026-11-25 <sup>`FOSS`</sup>
+* `MD3E` [MonoGram](https://github.com/monogram-android/monogram) ⭐ 1,001 | 🐛 26 | 🌐 Kotlin | 📅 2026-11-27 <sup>`FOSS`</sup>
 * `MY` [Nullgram](https://github.com/qwq233/Nullgram) ⭐ 761 | 🐛 13 | 🌐 Java | 📅 2026-11-23 <sup>`FOSS`</sup>
-* `MY` [Mercurygram](https://github.com/Mercurygram/Mercurygram) ⭐ 665 | 🐛 40 | 🌐 Java | 📅 2026-11-20 <sup>`FOSS`</sup>
-* `MDY` [OctoGram](https://github.com/OctoGramApp/OctoGram) ⭐ 431 | 🐛 21 | 🌐 Java | 📅 2026-09-21 <sup>`FOSS`</sup>
+* `MY` [Mercurygram](https://github.com/Mercurygram/Mercurygram) ⭐ 668 | 🐛 40 | 🌐 Java | 📅 2026-11-20 <sup>`FOSS`</sup>
+* `MDY` [OctoGram](https://github.com/OctoGramApp/OctoGram) ⭐ 432 | 🐛 21 | 🌐 Java | 📅 2026-09-21 <sup>`FOSS`</sup>
 * `MY` [OwlGram](https://github.com/OwlGramDev/OwlGram) ⚠️ Archived <sup>`FOSS`</sup> <sup>`🪦`</sup>
 * `MDY` [exteraGram](https://t.me/exteraGram) <sup>`🐾`</sup>
 
 #### 🐭 **Lemmy**
 
 * `MDY` [Jerboa](https://github.com/dessalines/jerboa) ⭐ 1,338 | 🐛 172 | 🌐 Kotlin | 📅 2026-11-25 <sup>`FOSS`</sup>
-* `MDY` [Thunder](https://github.com/hjiangsu/thunder) ⭐ 1,031 | 🐛 275 | 🌐 Dart | 📅 2026-11-27 <sup>`FOSS`</sup>
+* `MDY` [Thunder](https://github.com/hjiangsu/thunder) ⭐ 1,031 | 🐛 274 | 🌐 Dart | 📅 2026-11-28 <sup>`FOSS`</sup>
 * `MDY` [Raccoon for Lemmy](https://github.com/LiveFastEatTrashRaccoon/RaccoonForLemmy) ⭐ 107 | 🐛 43 | 🌐 Kotlin | 📅 2026-11-02 <sup>`FOSS`</sup>
 * `MD3E` [Summit for Lemmy](https://github.com/idunnololz/summit-for-lemmy) ⭐ 71 | 🐛 8 | 📅 2026-11-26 <sup>`FOSS`</sup>
 * `MDY` [Boost for Lemmy](https://play.google.com/store/apps/details?id=com.rubenmayayo.lemmy)
@@ -375,7 +375,7 @@ This list is solely a compilation of apps that adopt the Material You design gui
 * `MD` [WhatsApp](https://play.google.com/store/apps/details?id=com.whatsapp) <sup>`⚠️ Setup:` [`#1`](https://t.me/MaterialYouApps/217)</sup>
 * `MD` [WhatsApp Business](https://play.google.com/store/apps/details?id=com.whatsapp.w4b)
 * **Miscellaneous**
-  * `MD` [WA Enhancer](https://github.com/Dev4Mod/WaEnhancer) ⭐ 1,916 | 🐛 297 | 🌐 Kotlin | 📅 2026-11-27 <sup>`FOSS`</sup> <sup>`🐾`</sup>
+  * `MD` [WA Enhancer](https://github.com/Dev4Mod/WaEnhancer) ⭐ 1,925 | 🐛 299 | 🌐 Kotlin | 📅 2026-11-28 <sup>`FOSS`</sup> <sup>`🐾`</sup>
   * `MD` [WA Tweaker](https://watweaker.com/)
 
 #### 🐻‍❄️ **VK**
@@ -386,7 +386,7 @@ This list is solely a compilation of apps that adopt the Material You design gui
 
 #### 🎨 **Pixiv**
 
-* `MDY` [PixEz Flutter](https://github.com/Notsfsssf/pixez-flutter) ⭐ 13,491 | 🐛 529 | 🌐 Dart | 📅 2026-11-22 <sup>`FOSS`</sup>
+* `MDY` [PixEz Flutter](https://github.com/Notsfsssf/pixez-flutter) ⭐ 13,502 | 🐛 528 | 🌐 Dart | 📅 2026-11-28 <sup>`FOSS`</sup>
 * `MDY` [MaterixivYou](https://t.me/waifupx_official/200) <sup>`MOD`</sup> <sup>`🪦`</sup>
 
 #### 🟣 **Pixelfed**
@@ -396,14 +396,14 @@ This list is solely a compilation of apps that adopt the Material You design gui
 
 #### 🔐 **Signal**
 
-* `MD` [Signal](https://github.com/signalapp/Signal-Android) ⭐ 29,709 | 🐛 490 | 🌐 Kotlin | 📅 2026-11-23 <sup>`FOSS`</sup>
-  * `MDY` [Molly](https://github.com/mollyim/mollyim-android) ⭐ 3,864 | 🐛 373 | 🌐 Kotlin | 📅 2026-11-27 <sup>`FOSS`</sup> <sup>`FORK`</sup>
+* `MD` [Signal](https://github.com/signalapp/Signal-Android) ⭐ 29,717 | 🐛 493 | 🌐 Kotlin | 📅 2026-11-23 <sup>`FOSS`</sup>
+  * `MDY` [Molly](https://github.com/mollyim/mollyim-android) ⭐ 3,867 | 🐛 373 | 🌐 Kotlin | 📅 2026-11-27 <sup>`FOSS`</sup> <sup>`FORK`</sup>
   * `MDY` [Signal You](https://github.com/nekorubu/Signal-You) ⚠️ Archived <sup>`FOSS`</sup> <sup>`FORK`</sup> <sup>`🪦`</sup>
 
 #### 🗣️ **Matrix**
 
-* `MDY` [FluffyChat](https://github.com/krille-chan/fluffychat) ⭐ 3,335 | 🐛 598 | 🌐 Dart | 📅 2026-11-28 <sup>`FOSS`</sup>
-* `MD` [Mages](https://github.com/mlm-games/Mages) ⭐ 188 | 🐛 11 | 🌐 Kotlin | 📅 2026-11-28 <sup>`FOSS`</sup>
+* `MDY` [FluffyChat](https://github.com/krille-chan/fluffychat) ⭐ 3,336 | 🐛 599 | 🌐 Dart | 📅 2026-11-28 <sup>`FOSS`</sup>
+* `MD` [Mages](https://github.com/mlm-games/Mages) ⭐ 188 | 🐛 11 | 🌐 Kotlin | 📅 2026-11-29 <sup>`FOSS`</sup>
 * `MDY` [< polycule >](https://gitlab.com/polycule_client/polycule) <sup>`FOSS`</sup>
 
 #### 🎥 **Twitch**
@@ -413,7 +413,7 @@ This list is solely a compilation of apps that adopt the Material You design gui
 
 #### 🦋 **Bluesky**
 
-* `MD3E` [Heron](https://github.com/tunjid/heron) ⭐ 563 | 🐛 24 | 🌐 Kotlin | 📅 2026-11-24 <sup>`FOSS`</sup>
+* `MD3E` [Heron](https://github.com/tunjid/heron) ⭐ 565 | 🐛 24 | 🌐 Kotlin | 📅 2026-11-28 <sup>`FOSS`</sup>
 
 #### 🦤 **Nostr**
 
@@ -422,11 +422,11 @@ This list is solely a compilation of apps that adopt the Material You design gui
 
 #### 🟦 **Facebook**
 
-* `MY` [Materialbook](https://github.com/eepiemi/Materialbook) ⭐ 461 | 🐛 32 | 🌐 Kotlin | 📅 2026-11-03 <sup>`FOSS`</sup> <sup>`FORK`</sup>
+* `MY` [Materialbook](https://github.com/eepiemi/Materialbook) ⭐ 461 | 🐛 33 | 🌐 Kotlin | 📅 2026-11-03 <sup>`FOSS`</sup> <sup>`FORK`</sup>
 
 #### 🔧 **Miscellaneous**
 
-* `MD3E` [Flare](https://github.com/DimensionDev/Flare) ⭐ 1,788 | 🐛 93 | 🌐 Kotlin | 📅 2026-11-27 <sup>`FOSS`</sup>
+* `MD3E` [Flare](https://github.com/DimensionDev/Flare) ⭐ 1,791 | 🐛 102 | 🌐 Kotlin | 📅 2026-11-29 <sup>`FOSS`</sup>
 * `MDY` [Threema](https://github.com/threema-ch/threema-android) ⭐ 1,013 | 🐛 0 | 🌐 Kotlin | 📅 2026-11-17 <sup>`FOSS`</sup> <sup>`💰`</sup>
 * `MDY` [Stack for Stack Overflow](https://github.com/tylerbwong/stack) ⭐ 575 | 🐛 18 | 🌐 Kotlin | 📅 2025-04-04 <sup>`FOSS`</sup> <sup>`🪦`</sup>
 * `MDY` [Boorusphere](https://github.com/nullxception/boorusphere) ⚠️ Archived <sup>`FOSS`</sup> <sup>`🪦`</sup>
@@ -447,19 +447,19 @@ This list is solely a compilation of apps that adopt the Material You design gui
 ### 📞 Communication
 
 * **Contacts**
-  * `MDY` [Fossify Contacts](https://github.com/FossifyOrg/Contacts) ⭐ 961 | 🐛 153 | 🌐 Kotlin | 📅 2026-11-24 <sup>`FOSS`</sup>
+  * `MDY` [Fossify Contacts](https://github.com/FossifyOrg/Contacts) ⭐ 962 | 🐛 154 | 🌐 Kotlin | 📅 2026-11-24 <sup>`FOSS`</sup>
   * `MDY` [Connect You](https://github.com/you-apps/ConnectYou) ⭐ 739 | 🐛 19 | 🌐 Kotlin | 📅 2026-07-30 <sup>`FOSS`</sup>
   * `MD3E` [Google Contacts](https://play.google.com/store/apps/details?id=com.google.android.contacts)
   * `MDY` [Right Contacts](https://play.google.com/store/apps/details?id=com.goodwy.contacts) <sup>`FOSS`</sup>
 * **Dialer**
-  * `MDY` [Fossify Phone](https://github.com/FossifyOrg/Phone) ⭐ 1,426 | 🐛 177 | 🌐 Kotlin | 📅 2026-11-24 <sup>`FOSS`</sup>
-  * `MDY` [Koler](https://github.com/Chooloo/koler) ⭐ 1,079 | 🐛 94 | 🌐 Kotlin | 📅 2026-11-21 <sup>`FOSS`</sup> <sup>`🪦`</sup>
+  * `MDY` [Fossify Phone](https://github.com/FossifyOrg/Phone) ⭐ 1,428 | 🐛 177 | 🌐 Kotlin | 📅 2026-11-24 <sup>`FOSS`</sup>
+  * `MDY` [Koler](https://github.com/Chooloo/koler) ⭐ 1,079 | 🐛 94 | 🌐 Kotlin | 📅 2026-11-28 <sup>`FOSS`</sup> <sup>`🪦`</sup>
   * `MD3E` [RivoPhoneApp](https://github.com/user-grinch/RivoPhoneApp) ⭐ 277 | 🐛 4 | 🌐 CSS | 📅 2026-11-27 <sup>`FOSS`</sup>
   * `MD3E` [Google Phone](https://play.google.com/store/apps/details?id=com.google.android.dialer)
   * `MDY` [Right Dialer](https://play.google.com/store/apps/details?id=com.goodwy.dialer) <sup>`FOSS`</sup>
   * `MY` [Octavi Dialer](https://www.pling.com/p/1571900) <sup>`FOSS`</sup> <sup>`🪦`</sup>
 * **SMS Messenger**
-  * `MDY` [Fossify Messages](https://github.com/FossifyOrg/Messages) ⭐ 1,669 | 🐛 214 | 🌐 Kotlin | 📅 2026-11-23 <sup>`FOSS`</sup>
+  * `MDY` [Fossify Messages](https://github.com/FossifyOrg/Messages) ⭐ 1,671 | 🐛 215 | 🌐 Kotlin | 📅 2026-11-23 <sup>`FOSS`</sup>
   * `MD3E` [Google Messages](https://play.google.com/store/apps/details?id=com.google.android.apps.messaging)
   * `MDY` [Right Messages](https://play.google.com/store/apps/details?id=com.goodwy.smsmessenger) <sup>`FOSS`</sup>
 * **Voicemail**
@@ -471,11 +471,11 @@ This list is solely a compilation of apps that adopt the Material You design gui
 
 ### 📧 Email Clients
 
-* `MD` [Thunderbird](https://github.com/thunderbird/thunderbird-android) ⭐ 14,313 | 🐛 1,108 | 🌐 Kotlin | 📅 2026-11-27 <sup>`FOSS`</sup>
-* `MY` [FairEmail](https://github.com/M66B/FairEmail) ⭐ 4,832 | 🐛 3 | 🌐 Java | 📅 2026-11-26 <sup>`FOSS`</sup>
+* `MD` [Thunderbird](https://github.com/thunderbird/thunderbird-android) ⭐ 14,314 | 🐛 1,110 | 🌐 Kotlin | 📅 2026-11-27 <sup>`FOSS`</sup>
+* `MY` [FairEmail](https://github.com/M66B/FairEmail) ⭐ 4,836 | 🐛 3 | 🌐 Java | 📅 2026-11-26 <sup>`FOSS`</sup>
 * `MDY` [Infomaniak kMail](https://github.com/Infomaniak/android-kMail) ⭐ 224 | 🐛 13 | 🌐 Kotlin | 📅 2026-11-26 <sup>`FOSS`</sup>
-* `MD3E` [MonoMail](https://github.com/shrivatsav-0/monomail) ⭐ 183 | 🐛 5 | 🌐 Kotlin | 📅 2026-09-23 <sup>`FOSS`</sup>
-* `MDY` [Aster Mail](https://github.com/Aster-Privacy/Aster-Android) ⭐ 80 | 🐛 6 | 🌐 Kotlin | 📅 2026-11-28 <sup>`FOSS`</sup>
+* `MD3E` [MonoMail](https://github.com/shrivatsav-0/monomail) ⭐ 184 | 🐛 5 | 🌐 Kotlin | 📅 2026-09-23 <sup>`FOSS`</sup>
+* `MDY` [Aster Mail](https://github.com/Aster-Privacy/Aster-Android) ⭐ 82 | 🐛 4 | 🌐 Kotlin | 📅 2026-11-28 <sup>`FOSS`</sup>
 * `MD3E` [Gmail](https://play.google.com/store/apps/details?id=com.google.android.gm)
 * `MDY` [ltt.rs](https://codeberg.org/iNPUTmice/lttrs-android) <sup>`FOSS`</sup>
 * `MDY` [Spark Mail](https://play.google.com/store/apps/details?id=com.readdle.spark)
@@ -487,7 +487,7 @@ This list is solely a compilation of apps that adopt the Material You design gui
 ### 🈸 Translators
 
 * `MDY` [Translate You](https://github.com/you-apps/TranslateYou) ⭐ 1,595 | 🐛 27 | 🌐 Kotlin | 📅 2026-11-09 <sup>`FOSS`</sup>
-* `MDY` [Screen Translator](https://github.com/vamsi3/screen-translator) ⭐ 110 | 🐛 21 | 🌐 Kotlin | 📅 2024-06-13 <sup>`FOSS`</sup> <sup>`🪦`</sup>
+* `MDY` [Screen Translator](https://github.com/vamsi3/screen-translator) ⭐ 111 | 🐛 21 | 🌐 Kotlin | 📅 2024-06-13 <sup>`FOSS`</sup> <sup>`🪦`</sup>
 * `MDY` [Lentil Translate](https://github.com/yaxarat/lingvaandroid) ⭐ 108 | 🐛 12 | 🌐 Kotlin | 📅 2023-09-17 <sup>`FOSS`</sup> <sup>`🪦`</sup>
 * `MD` [Moon Translator](https://github.com/MoonMonet/Translator) ⭐ 62 | 🐛 3 | 🌐 TypeScript | 📅 2026-09-03 <sup>`FOSS`</sup>
 * `MD3E` [Google Translate](https://play.google.com/store/apps/details?id=com.google.android.apps.translate)
@@ -516,10 +516,10 @@ This list is solely a compilation of apps that adopt the Material You design gui
 
 ### 🏠 Launchers
 
-* `MDY` [Lawnchair](https://github.com/LawnchairLauncher/lawnchair) ⭐ 14,035 | 🐛 845 | 🌐 Java | 📅 2026-11-27 <sup>`FOSS`</sup> <sup>`🐾`</sup>
-* `MDY` [Kvaesitso](https://github.com/MM2-0/Kvaesitso) ⭐ 5,426 | 🐛 735 | 🌐 Kotlin | 📅 2026-11-27 <sup>`FOSS`</sup>
+* `MDY` [Lawnchair](https://github.com/LawnchairLauncher/lawnchair) ⭐ 14,044 | 🐛 855 | 🌐 Java | 📅 2026-11-29 <sup>`FOSS`</sup> <sup>`🐾`</sup>
+* `MDY` [Kvaesitso](https://github.com/MM2-0/Kvaesitso) ⭐ 5,430 | 🐛 734 | 🌐 Kotlin | 📅 2026-11-28 <sup>`FOSS`</sup>
 * `MDY` [Pixel Launcher Extended](https://github.com/saitamasahil/Pixel-Launcher-Extended) ⭐ 1,012 | 🐛 29 | 🌐 Shell | 📅 2023-08-16 <sup>`FOSS`</sup> <sup>`🪦`</sup>
-* `MDY` [Fossify Launcher](https://github.com/FossifyOrg/Launcher) ⭐ 737 | 🐛 103 | 🌐 Kotlin | 📅 2026-11-24 <sup>`FOSS`</sup>
+* `MDY` [Fossify Launcher](https://github.com/FossifyOrg/Launcher) ⭐ 739 | 🐛 103 | 🌐 Kotlin | 📅 2026-11-24 <sup>`FOSS`</sup>
 * `MDY` [Lunar Launcher](https://github.com/iamrasel/lunar-launcher) ⭐ 551 | 🐛 34 | 🌐 Kotlin | 📅 2024-04-27 <sup>`FOSS`</sup> <sup>`🪦`</sup>
 * `MDY` [Mini Car Launcher](https://github.com/jamal2362/Mini-Car-Launcher) ⭐ 9 | 🐛 0 | 🌐 Kotlin | 📅 2025-05-24 <sup>`FOSS`</sup> <sup>`🪦`</sup>
 * `MD3E` [Be Nice](https://codeberg.org/tkuenneth/benice) <sup>`FOSS`</sup>
@@ -533,10 +533,10 @@ This list is solely a compilation of apps that adopt the Material You design gui
 * `MY` [Easy Homescreen](https://play.google.com/store/apps/details?id=easy.launcher)
 * `MY` [TouchFind](https://play.google.com/store/apps/details?id=com.davesla.easyfind) <sup>`🪦`</sup>
 * **Tools**
-  * `MDY` [Hide My Applist](https://github.com/Dr-TSNG/Hide-My-Applist) ⭐ 5,697 | 🐛 14 | 🌐 Kotlin | 📅 2026-08-01
-    * `MDY` [Hide My Ass OSS](https://github.com/frknkrc44/HMA-OSS) ⭐ 4,322 | 🐛 5 | 🌐 Kotlin | 📅 2026-11-28 <sup>`FOSS`</sup> <sup>`FORK`</sup> <sup>`🐾`</sup>
-  * `MDY` [Smart Dock](https://github.com/axel358/smartdock) ⭐ 1,492 | 🐛 44 | 🌐 Kotlin | 📅 2026-05-21 <sup>`FOSS`</sup>
-  * `MDY` [PixelLauncherMods](https://github.com/KieronQuinn/PixelLauncherMods) ⭐ 1,309 | 🐛 8 | 🌐 Kotlin | 📅 2025-10-30 <sup>`FOSS`</sup>
+  * `MDY` [Hide My Applist](https://github.com/Dr-TSNG/Hide-My-Applist) ⭐ 5,699 | 🐛 14 | 🌐 Kotlin | 📅 2026-08-01
+    * `MDY` [Hide My Ass OSS](https://github.com/frknkrc44/HMA-OSS) ⭐ 4,333 | 🐛 5 | 🌐 Kotlin | 📅 2026-11-28 <sup>`FOSS`</sup> <sup>`FORK`</sup> <sup>`🐾`</sup>
+  * `MDY` [Smart Dock](https://github.com/axel358/smartdock) ⭐ 1,494 | 🐛 44 | 🌐 Kotlin | 📅 2026-05-21 <sup>`FOSS`</sup>
+  * `MDY` [PixelLauncherMods](https://github.com/KieronQuinn/PixelLauncherMods) ⭐ 1,310 | 🐛 8 | 🌐 Kotlin | 📅 2025-10-30 <sup>`FOSS`</sup>
   * `MDY` [QuickSwitch](https://github.com/skittles9823/QuickSwitch) ⭐ 1,071 | 🐛 44 | 🌐 Shell | 📅 2024-07-07 <sup>`FOSS`</sup> <sup>`🪦`</sup>
   * `MDY` [DiscoverKiller](https://github.com/KieronQuinn/DiscoverKiller) ⭐ 433 | 🐛 4 | 🌐 Kotlin | 📅 2023-10-27 <sup>`FOSS`</sup> <sup>`🪦`</sup>
   * `MD` [Neo Feed](https://github.com/NeoApplications/Neo-Feed) ⭐ 288 | 🐛 7 | 🌐 Kotlin | 📅 2026-11-08 <sup>`FOSS`</sup> <sup>`FORK`</sup>
@@ -557,11 +557,11 @@ This list is solely a compilation of apps that adopt the Material You design gui
   * `MDY` [Telegram Themer](https://github.com/therxmv/Telegram-Themer) ⭐ 122 | 🐛 1 | 🌐 Kotlin | 📅 2026-11-05 <sup>`FOSS`</sup>
   * `MDY` [Telemone](https://github.com/Number869/TeleMone) ⭐ 109 | 🐛 0 | 🌐 Kotlin | 📅 2026-03-11 <sup>`FOSS`</sup>
 * **SystemUI**
-  * `MDY` [Iconify](https://github.com/Mahmud0808/Iconify) ⭐ 3,281 | 🐛 83 | 🌐 Kotlin | 📅 2026-11-17 <sup>`FOSS`</sup>
-  * `MDY` [ColorBlendr](https://github.com/Mahmud0808/ColorBlendr) ⭐ 2,656 | 🐛 1 | 🌐 Kotlin | 📅 2026-11-27 <sup>`FOSS`</sup>
-  * `MDY` [Oxygen Customiser](https://github.com/DHD2280/Oxygen-Customizer) ⭐ 459 | 🐛 19 | 🌐 Java | 📅 2026-11-26 <sup>`FOSS`</sup>
+  * `MDY` [Iconify](https://github.com/Mahmud0808/Iconify) ⭐ 3,286 | 🐛 85 | 🌐 Kotlin | 📅 2026-11-29 <sup>`FOSS`</sup>
+  * `MDY` [ColorBlendr](https://github.com/Mahmud0808/ColorBlendr) ⭐ 2,658 | 🐛 2 | 🌐 Kotlin | 📅 2026-11-29 <sup>`FOSS`</sup>
+  * `MDY` [Oxygen Customiser](https://github.com/DHD2280/Oxygen-Customizer) ⭐ 459 | 🐛 18 | 🌐 Java | 📅 2026-11-29 <sup>`FOSS`</sup>
   * `MDY` [Android 12 Extensions](https://github.com/kdrag0n/android12-extensions) ⭐ 444 | 🐛 5 | 🌐 Kotlin | 📅 2021-11-28 <sup>`FOSS`</sup> <sup>`🪦`</sup>
-  * `MDY` [Adaptive Theme](https://github.com/xLexip/Adaptive-Theme) ⭐ 335 | 🐛 6 | 🌐 Kotlin | 📅 2026-11-26 <sup>`FOSS`</sup>
+  * `MDY` [Adaptive Theme](https://github.com/xLexip/Adaptive-Theme) ⭐ 335 | 🐛 6 | 🌐 Kotlin | 📅 2026-11-28 <sup>`FOSS`</sup>
   * `MDY` [PowerLine: Status Bar meters](https://play.google.com/store/apps/details?id=com.urbandroid.inline)
   * `MDY` [Palettes](https://play.google.com/store/apps/details?id=com.pranavpandey.theme)
   * `MDY` [Project Themer](https://play.google.com/store/apps/details?id=com.drsants.eggproject) <sup>`💰`</sup> <sup>`🪦`</sup>
@@ -576,14 +576,14 @@ This list is solely a compilation of apps that adopt the Material You design gui
 
 ### ⌨️ Keyboards
 
-* `MDY` [Florisboard](https://github.com/florisboard/florisboard) ⭐ 8,806 | 🐛 476 | 🌐 Kotlin | 📅 2026-11-18 <sup>`FOSS`</sup>
-* `MDY` [HeliBoard](https://github.com/Helium314/HeliBoard) ⭐ 6,697 | 🐛 894 | 🌐 Kotlin | 📅 2026-11-15 <sup>`FOSS`</sup>
-  * `MDY` [LeanType](https://github.com/LeanBitLab/LeanType) ⭐ 1,239 | 🐛 4 | 🌐 Kotlin | 📅 2026-11-28 <sup>`FOSS`</sup> <sup>`FORK`</sup>
-* `MY` [Fcitx5 for Android](https://github.com/fcitx5-android/fcitx5-android) ⭐ 5,957 | 🐛 117 | 🌐 Kotlin | 📅 2026-10-13 <sup>`FOSS`</sup>
-* `MY` [Rkkr's Simple Keyboard](https://github.com/rkkr/simple-keyboard) ⭐ 1,620 | 🐛 60 | 🌐 Java | 📅 2026-11-27 <sup>`FOSS`</sup>
-* `MDY` [Thumb-Key](https://github.com/dessalines/thumb-key) ⭐ 1,589 | 🐛 55 | 🌐 Kotlin | 📅 2026-11-28 <sup>`FOSS`</sup>
+* `MDY` [Florisboard](https://github.com/florisboard/florisboard) ⭐ 8,811 | 🐛 476 | 🌐 Kotlin | 📅 2026-11-18 <sup>`FOSS`</sup>
+* `MDY` [HeliBoard](https://github.com/Helium314/HeliBoard) ⭐ 6,706 | 🐛 896 | 🌐 Kotlin | 📅 2026-11-15 <sup>`FOSS`</sup>
+  * `MDY` [LeanType](https://github.com/LeanBitLab/LeanType) ⭐ 1,243 | 🐛 8 | 🌐 Kotlin | 📅 2026-11-29 <sup>`FOSS`</sup> <sup>`FORK`</sup>
+* `MY` [Fcitx5 for Android](https://github.com/fcitx5-android/fcitx5-android) ⭐ 5,964 | 🐛 117 | 🌐 Kotlin | 📅 2026-11-28 <sup>`FOSS`</sup>
+* `MY` [Rkkr's Simple Keyboard](https://github.com/rkkr/simple-keyboard) ⭐ 1,621 | 🐛 60 | 🌐 Java | 📅 2026-11-27 <sup>`FOSS`</sup>
+* `MDY` [Thumb-Key](https://github.com/dessalines/thumb-key) ⭐ 1,589 | 🐛 49 | 🌐 Kotlin | 📅 2026-11-28 <sup>`FOSS`</sup>
 * `MDY` [BiBi Keyboard](https://github.com/BryceWG/BiBi-Keyboard) ⭐ 910 | 🐛 15 | 🌐 Kotlin | 📅 2026-11-22 <sup>`FOSS`</sup> <sup>`💰`</sup>
-* `MDY` [Fossify Keyboard](https://github.com/FossifyOrg/Keyboard) ⭐ 711 | 🐛 85 | 🌐 Kotlin | 📅 2026-11-24 <sup>`FOSS`</sup>
+* `MDY` [Fossify Keyboard](https://github.com/FossifyOrg/Keyboard) ⭐ 711 | 🐛 89 | 🌐 Kotlin | 📅 2026-11-24 <sup>`FOSS`</sup>
 * `MDY` [FUTO Keyboard](https://keyboard.futo.org/)
 * `MDY` [Gboard](https://play.google.com/store/apps/details?id=com.google.android.inputmethod.latin)
 * `MY` [Yandex Keyboard](https://play.google.com/store/apps/details?id=ru.yandex.androidkeyboard)
@@ -595,9 +595,9 @@ This list is solely a compilation of apps that adopt the Material You design gui
 ### 🎴 Icons/Wallpapers/Widgets
 
 * **Icons**
-  * `MD3E` [Lawnicons](https://github.com/LawnchairLauncher/lawnicons) ⭐ 2,159 | 🐛 68 | 🌐 Kotlin | 📅 2026-11-28 <sup>`FOSS`</sup> <sup>`🐾`</sup>
-  * `MDY` [Arcticons You](https://github.com/Donnnno/Arcticons) ⭐ 1,644 | 🐛 16 | 🌐 Java | 📅 2026-11-25 <sup>`FOSS`</sup>
-  * `MDY` [Blueprint](https://github.com/jahirfiquitiva/Blueprint) ⭐ 948 | 🐛 1 | 🌐 Kotlin | 📅 2026-10-11 <sup>`FOSS`</sup>
+  * `MD3E` [Lawnicons](https://github.com/LawnchairLauncher/lawnicons) ⭐ 2,160 | 🐛 67 | 🌐 Kotlin | 📅 2026-11-28 <sup>`FOSS`</sup> <sup>`🐾`</sup>
+  * `MDY` [Arcticons You](https://github.com/Donnnno/Arcticons) ⭐ 1,649 | 🐛 16 | 🌐 Java | 📅 2026-11-28 <sup>`FOSS`</sup>
+  * `MDY` [Blueprint](https://github.com/jahirfiquitiva/Blueprint) ⭐ 950 | 🐛 1 | 🌐 Kotlin | 📅 2026-10-11 <sup>`FOSS`</sup>
   * `MDY` [Global Icon Pack](https://github.com/RichardLuo0/global-icon-pack-android) ⭐ 426 | 🐛 4 | 🌐 Kotlin | 📅 2026-11-27 <sup>`FOSS`</sup>
   * `MDY` [DGicons Monet](https://github.com/WaifuPX-DG/DGicons) ⭐ 73 | 🐛 18 | 📅 2023-01-19 <sup>`🪦`</sup>
   * `MDY` [TeamFiles Lawnicons](https://github.com/TeamFiles/Lawnicons) ⭐ 70 | 🐛 8 | 🌐 Java | 📅 2023-03-11 <sup>`FOSS`</sup> <sup>`🪦`</sup>
@@ -613,7 +613,7 @@ This list is solely a compilation of apps that adopt the Material You design gui
   * `MY` [Pix Material Luminous](https://play.google.com/store/apps/details?id=com.pashapuma.pix.material.color) <sup>`💰`</sup>
   * `MY` [Pix Material Expressive Icons](https://play.google.com/store/apps/details?id=com.pashapuma.pix.material.you.iconpack) <sup>`💰`</sup>
 * **Wallpaper**
-  * `MDY` [WallYou](https://github.com/you-apps/WallYou) ⭐ 1,507 | 🐛 15 | 🌐 Kotlin | 📅 2026-10-29 <sup>`FOSS`</sup>
+  * `MDY` [WallYou](https://github.com/you-apps/WallYou) ⭐ 1,509 | 🐛 15 | 🌐 Kotlin | 📅 2026-10-29 <sup>`FOSS`</sup>
   * `MDY` [Paperize](https://github.com/Anthonyy232/Paperize) ⭐ 1,291 | 🐛 3 | 🌐 Kotlin | 📅 2026-11-25 <sup>`FOSS`</sup>
   * `MDY` [Doodle: Live Wallpapers](https://github.com/patzly/doodle-android) ⭐ 859 | 🐛 29 | 🌐 Java | 📅 2025-02-28 <sup>`FOSS`</sup> <sup>`🪦`</sup>
   * `MDY` [Peristyle](https://github.com/Hamza417/Peristyle) ⭐ 748 | 🐛 1 | 🌐 Kotlin | 📅 2026-11-27 <sup>`FOSS`</sup>
@@ -638,8 +638,8 @@ This list is solely a compilation of apps that adopt the Material You design gui
   * `MDY` [Music Live Wallpaper](https://play.google.com/store/apps/details?id=com.lstapps.musiclivewallpaper)
   * `MD` [Backdrops](https://play.google.com/store/apps/details?id=com.backdrops.wallpapers)
 * **Widgets/Shortcuts**
-  * `MDY` [SmartSpacer](https://github.com/KieronQuinn/Smartspacer) ⭐ 3,618 | 🐛 6 | 🌐 Kotlin | 📅 2026-11-06 <sup>`FOSS`</sup>
-  * `MD3E` [Material Photo Widget](https://github.com/fibelatti/photo-widget) ⭐ 370 | 🐛 5 | 🌐 Kotlin | 📅 2026-11-27 <sup>`FOSS`</sup>
+  * `MDY` [SmartSpacer](https://github.com/KieronQuinn/Smartspacer) ⭐ 3,621 | 🐛 6 | 🌐 Kotlin | 📅 2026-11-06 <sup>`FOSS`</sup>
+  * `MD3E` [Material Photo Widget](https://github.com/fibelatti/photo-widget) ⭐ 371 | 🐛 5 | 🌐 Kotlin | 📅 2026-11-27 <sup>`FOSS`</sup>
   * `MDY` [WiFi Widget](https://github.com/w2sv/WiFi-Widget) ⭐ 307 | 🐛 13 | 🌐 Kotlin | 📅 2026-11-27 <sup>`FOSS`</sup>
   * `MDY` [Kuper](https://github.com/jahirfiquitiva/Kuper) ⭐ 250 | 🐛 1 | 🌐 Kotlin | 📅 2026-10-10 <sup>`FOSS`</sup>
   * `MDY` [Nothing Weather KOMP](https://github.com/bhaskar966/Nothing-Weather-KOMP) ⭐ 38 | 🐛 0 | 🌐 Kotlin | 📅 2022-08-29 <sup>`FOSS`</sup> <sup>`🪦`</sup>
@@ -665,7 +665,7 @@ This list is solely a compilation of apps that adopt the Material You design gui
   * `MDY` [Folder Widget](https://play.google.com/store/apps/details?id=pub.hanks.appfolderwidget)
   * `MD` [Shortcut](https://play.google.com/store/apps/details?id=any.shortcut)
 * **Dynamic Island**
-  * `MDY` [MaterialYou Dynamic Island](https://github.com/Angel-Studio/MaterialYou-Dynamic-Island) ⭐ 312 | 🐛 28 | 🌐 Kotlin | 📅 2026-01-28 <sup>`FOSS`</sup> <sup>`🪦`</sup>
+  * `MDY` [MaterialYou Dynamic Island](https://github.com/Angel-Studio/MaterialYou-Dynamic-Island) ⭐ 313 | 🐛 28 | 🌐 Kotlin | 📅 2026-01-28 <sup>`FOSS`</sup> <sup>`🪦`</sup>
   * `MDY` [Pixel Island](https://drive.google.com/drive/folders/1j1eWY73Zuq43kYHF6Qdjton8LZ02pA1C) <sup>`🪦`</sup>
 
 <sub>[📜Table Of Contents](#-table-of-contents)</sub>
@@ -688,30 +688,30 @@ This list is solely a compilation of apps that adopt the Material You design gui
 
 ### 🎵 Music Players
 
-* `MD3E` [PixelPlayer](https://github.com/theovilardo/PixelPlayer) ⭐ 7,066 | 🐛 8 | 🌐 Kotlin | 📅 2026-11-23 <sup>`FOSS`</sup>
-* `MDY` [Namida](https://github.com/namidaco/namida) ⭐ 6,958 | 🐛 71 | 🌐 Dart | 📅 2026-11-20 <sup>`FOSS`</sup>
-* `MDY` [Retro Music Player](https://github.com/RetroMusicPlayer/RetroMusicPlayer) ⭐ 5,425 | 🐛 387 | 🌐 Kotlin | 📅 2026-11-24 <sup>`FOSS`</sup>
+* `MD3E` [PixelPlayer](https://github.com/theovilardo/PixelPlayer) ⭐ 7,069 | 🐛 9 | 🌐 Kotlin | 📅 2026-11-23 <sup>`FOSS`</sup>
+* `MDY` [Namida](https://github.com/namidaco/namida) ⭐ 6,964 | 🐛 76 | 🌐 Dart | 📅 2026-11-20 <sup>`FOSS`</sup>
+* `MDY` [Retro Music Player](https://github.com/RetroMusicPlayer/RetroMusicPlayer) ⭐ 5,427 | 🐛 390 | 🌐 Kotlin | 📅 2026-11-24 <sup>`FOSS`</sup>
   * `MDY` [Metro](https://github.com/MuntashirAkon/Metro) ⭐ 1,617 | 🐛 86 | 🌐 Kotlin | 📅 2024-06-13 <sup>`FOSS`</sup> <sup>`FORK`</sup> <sup>`🪦`</sup>
-* `MDY` [Harmonoid](https://github.com/harmonoid/harmonoid) ⭐ 4,837 | 🐛 96 | 🌐 Dart | 📅 2026-11-25 <sup>`FOSS`</sup>
+* `MDY` [Harmonoid](https://github.com/harmonoid/harmonoid) ⭐ 4,838 | 🐛 96 | 🌐 Dart | 📅 2026-11-25 <sup>`FOSS`</sup>
 * `MDY` [Auxio](https://github.com/OxygenCobalt/Auxio) ⭐ 4,528 | 🐛 210 | 🌐 Kotlin | 📅 2026-11-15 <sup>`FOSS`</sup>
-* `MDY` [Gramophone](https://github.com/AkaneTan/Gramophone) ⭐ 2,416 | 🐛 328 | 🌐 Kotlin | 📅 2026-11-28 <sup>`FOSS`</sup>
-* `MD3E` [Meld](https://github.com/FrancescoGrazioso/Meld) ⭐ 1,941 | 🐛 116 | 🌐 Kotlin | 📅 2026-11-27 <sup>`FOSS`</sup> <sup>`FORK`</sup>
+* `MDY` [Gramophone](https://github.com/AkaneTan/Gramophone) ⭐ 2,418 | 🐛 328 | 🌐 Kotlin | 📅 2026-11-29 <sup>`FOSS`</sup>
+* `MD3E` [Meld](https://github.com/FrancescoGrazioso/Meld) ⭐ 1,943 | 🐛 116 | 🌐 Kotlin | 📅 2026-11-28 <sup>`FOSS`</sup> <sup>`FORK`</sup>
 * `MDY` [Symphony](https://github.com/zyrouge/symphony) ⭐ 1,724 | 🐛 206 | 🌐 Kotlin | 📅 2026-10-02 <sup>`FOSS`</sup> <sup>`🪦`</sup>
-* `MD3E` [Rhythm](https://github.com/cromaguy/Rhythm) ⭐ 1,150 | 🐛 44 | 🌐 Kotlin | 📅 2026-11-28 <sup>`FOSS`</sup>
-* `MD3E` [Chocola](https://github.com/sosauce/Chocola) ⭐ 1,147 | 🐛 37 | 🌐 Kotlin | 📅 2026-11-26 <sup>`FOSS`</sup>
-* `MDY` [Fossify Music Player](https://github.com/FossifyOrg/Music-Player) ⭐ 983 | 🐛 104 | 🌐 Kotlin | 📅 2026-11-23 <sup>`FOSS`</sup>
-* `MDY` [Lotus](https://github.com/dn0ne/lotus) ⭐ 724 | 🐛 91 | 🌐 Kotlin | 📅 2025-01-25 <sup>`FOSS`</sup> <sup>`🪦`</sup>
-* `MDY` [Booming Music](https://github.com/ProjectOrbital/BoomingMusic) ⭐ 634 | 🐛 120 | 🌐 Kotlin | 📅 2026-11-23 <sup>`FOSS`</sup>
+* `MD3E` [Rhythm](https://github.com/cromaguy/Rhythm) ⭐ 1,152 | 🐛 49 | 🌐 Kotlin | 📅 2026-11-28 <sup>`FOSS`</sup>
+* `MD3E` [Chocola](https://github.com/sosauce/Chocola) ⭐ 1,147 | 🐛 39 | 🌐 Kotlin | 📅 2026-11-26 <sup>`FOSS`</sup>
+* `MDY` [Fossify Music Player](https://github.com/FossifyOrg/Music-Player) ⭐ 983 | 🐛 105 | 🌐 Kotlin | 📅 2026-11-23 <sup>`FOSS`</sup>
+* `MDY` [Lotus](https://github.com/dn0ne/lotus) ⭐ 723 | 🐛 91 | 🌐 Kotlin | 📅 2025-01-25 <sup>`FOSS`</sup> <sup>`🪦`</sup>
+* `MDY` [Booming Music](https://github.com/ProjectOrbital/BoomingMusic) ⭐ 635 | 🐛 120 | 🌐 Kotlin | 📅 2026-11-23 <sup>`FOSS`</sup>
 * `MDY` [Phocid](https://github.com/tjysunset/phocid) ⭐ 517 | 🐛 49 | 🌐 Kotlin | 📅 2026-06-10 <sup>`FOSS`</sup>
-* `MY` [SoundCrowd](https://github.com/soundcrowd/soundcrowd) ⭐ 392 | 🐛 15 | 🌐 Kotlin | 📅 2026-11-11 <sup>`FOSS`</sup>
-* `MD3E` [Lune](https://github.com/MrDemonc/Lune) ⭐ 318 | 🐛 19 | 🌐 Kotlin | 📅 2026-11-25 <sup>`FOSS`</sup>
-* `MD` [mucke](https://github.com/moritz-weber/mucke) ⭐ 272 | 🐛 53 | 🌐 Dart | 📅 2026-11-02 <sup>`FOSS`</sup>
+* `MY` [SoundCrowd](https://github.com/soundcrowd/soundcrowd) ⭐ 393 | 🐛 15 | 🌐 Kotlin | 📅 2026-11-11 <sup>`FOSS`</sup>
+* `MD3E` [Lune](https://github.com/MrDemonc/Lune) ⭐ 321 | 🐛 21 | 🌐 Kotlin | 📅 2026-11-25 <sup>`FOSS`</sup>
+* `MD` [mucke](https://github.com/moritz-weber/mucke) ⭐ 272 | 🐛 51 | 🌐 Dart | 📅 2026-11-28 <sup>`FOSS`</sup>
 * `MDY` [Zen](https://github.com/pakka-papad/Zen) ⭐ 247 | 🐛 6 | 🌐 Kotlin | 📅 2025-01-26 <sup>`FOSS`</sup> <sup>`🪦`</sup>
 * `MDY` [Vibe You](https://github.com/you-apps/VibeYou) ⚠️ Archived <sup>`FOSS`</sup> <sup>`🪦`</sup>
 * `MDY` [Simple MP](https://github.com/lighttigerXIV/SimpleMP-Compose) ⚠️ Archived <sup>`FOSS`</sup> <sup>`🪦`</sup>
 * `MDY` [Symphonica](https://github.com/AkaneTan/Symphonica) ⚠️ Archived <sup>`FOSS`</sup> <sup>`🪦`</sup>
 * `MD3E` [Dustvalve Next](https://github.com/Pingasmaster/dustvalve_next) ⭐ 44 | 🐛 8 | 🌐 Kotlin | 📅 2026-08-20 <sup>`FOSS`</sup>
-* `MDY` [Local player](https://github.com/cvc953/localplayer) ⭐ 40 | 🐛 3 | 🌐 Kotlin | 📅 2026-11-25 <sup>`FOSS`</sup>
+* `MDY` [Local player](https://github.com/cvc953/localplayer) ⭐ 43 | 🐛 3 | 🌐 Kotlin | 📅 2026-11-25 <sup>`FOSS`</sup>
 * `MD` [Inaho](https://github.com/LoggingNewMemory/Inaho) ⭐ 17 | 🐛 0 | 🌐 Kotlin | 📅 2026-11-09 <sup>`FOSS`</sup>
 * `MD3E` [Symfonium](https://play.google.com/store/apps/details?id=app.symfonik.music.player) <sup>`💰`</sup>
 * `MD3E` [Groovy](https://play.google.com/store/apps/details?id=com.bitmavrick.groovy)
@@ -727,16 +727,16 @@ This list is solely a compilation of apps that adopt the Material You design gui
 
 ### ▶️ Video Players
 
-* `MDY` [NextPlayer](https://github.com/anilbeesetti/nextplayer) ⭐ 4,822 | 🐛 529 | 🌐 Kotlin | 📅 2026-11-28 <sup>`FOSS`</sup>
-* `MD3E` [mpvEx](https://github.com/marlboro-advance/mpvEx) ⭐ 2,825 | 🐛 282 | 🌐 Kotlin | 📅 2026-10-24 <sup>`FOSS`</sup> <sup>`🐾`</sup>
-  * `MD3E` [mpvRx](https://github.com/Riteshp2001/mpvRx) ⭐ 989 | 🐛 5 | 🌐 Kotlin | 📅 2026-11-28 <sup>`FOSS`</sup> <sup>`FORK`</sup>
-  * `MD3E` [REX-Player](https://github.com/sfsakhawat999/mpvRex) ⭐ 935 | 🐛 161 | 🌐 Kotlin | 📅 2026-11-25 <sup>`FOSS`</sup> <sup>`FORK`</sup>
-  * `MD3E` [mpvFlux](https://github.com/Muhammedahmed18/mpvFlux) ⭐ 56 | 🐛 1 | 🌐 Kotlin | 📅 2026-11-27 <sup>`FOSS`</sup> <sup>`FORK`</sup>
+* `MDY` [NextPlayer](https://github.com/anilbeesetti/nextplayer) ⭐ 4,826 | 🐛 529 | 🌐 Kotlin | 📅 2026-11-28 <sup>`FOSS`</sup>
+* `MD3E` [mpvEx](https://github.com/marlboro-advance/mpvEx) ⭐ 2,833 | 🐛 283 | 🌐 Kotlin | 📅 2026-10-24 <sup>`FOSS`</sup> <sup>`🐾`</sup>
+  * `MD3E` [mpvRx](https://github.com/Riteshp2001/mpvRx) ⭐ 997 | 🐛 3 | 🌐 Kotlin | 📅 2026-11-28 <sup>`FOSS`</sup> <sup>`FORK`</sup>
+  * `MD3E` [REX-Player](https://github.com/sfsakhawat999/mpvRex) ⭐ 938 | 🐛 162 | 🌐 Kotlin | 📅 2026-11-28 <sup>`FOSS`</sup> <sup>`FORK`</sup>
+  * `MD3E` [mpvFlux](https://github.com/Muhammedahmed18/mpvFlux) ⭐ 57 | 🐛 0 | 🌐 Kotlin | 📅 2026-11-28 <sup>`FOSS`</sup> <sup>`FORK`</sup>
   * `MD3E` [MpvRxN](https://github.com/WHITE-KNIGHT5/MpvRxN) ⭐ 50 | 🐛 0 | 🌐 Kotlin | 📅 2026-08-27 <sup>`FOSS`</sup> <sup>`FORK`</sup>
 * `MDY` [mpvKt](https://github.com/abdallahmehiz/mpvKt) ⭐ 1,327 | 🐛 158 | 🌐 Kotlin | 📅 2026-11-22 <sup>`FOSS`</sup> <sup>`🪦`</sup>
-* `MD3E` [Flux](https://github.com/the-mskd-dev/Flux) ⭐ 106 | 🐛 35 | 🌐 Kotlin | 📅 2026-11-27 <sup>`FOSS`</sup>
+* `MD3E` [Flux](https://github.com/the-mskd-dev/Flux) ⭐ 107 | 🐛 35 | 🌐 Kotlin | 📅 2026-11-28 <sup>`FOSS`</sup>
 * `MD` [Aperture](https://github.com/XDanfr/Aperture) ⭐ 44 | 🐛 0 | 🌐 Kotlin | 📅 2026-11-25 <sup>`FOSS`</sup>
-* `MDY` [Asukaplayer](https://github.com/qianmokano/Asukaplayer) ⭐ 12 | 🐛 13 | 🌐 Kotlin | 📅 2026-10-24 <sup>`FOSS`</sup>
+* `MDY` [Asukaplayer](https://github.com/qianmokano/Asukaplayer) ⭐ 13 | 🐛 13 | 🌐 Kotlin | 📅 2026-10-24 <sup>`FOSS`</sup>
 * `MD3E` [Reefin Video Player](https://play.google.com/store/apps/details?id=com.shady.reefin)
 * `MD3E` [Material Player](https://play.google.com/store/apps/details?id=com.akira.material)
 * `MDY` [WPX VLC Player Mod](https://t.me/waifupx_official/233) <sup>`MOD`</sup> <sup>`🪦`</sup>
@@ -750,52 +750,52 @@ This list is solely a compilation of apps that adopt the Material You design gui
 
 #### 💌 Youtube Clients
 
-* `MDY` [LibreTube](https://github.com/libre-tube/LibreTube) ⭐ 13,088 | 🐛 195 | 🌐 Kotlin | 📅 2026-11-27 <sup>`FOSS`</sup>
-* `MDY` [Flow](https://github.com/A-EDev/Flow) ⭐ 3,820 | 🐛 60 | 🌐 Kotlin | 📅 2026-11-27 <sup>`FOSS`</sup>
+* `MDY` [LibreTube](https://github.com/libre-tube/LibreTube) ⭐ 13,099 | 🐛 194 | 🌐 Kotlin | 📅 2026-11-27 <sup>`FOSS`</sup>
+* `MDY` [Flow](https://github.com/A-EDev/Flow) ⭐ 3,840 | 🐛 58 | 🌐 Kotlin | 📅 2026-11-28 <sup>`FOSS`</sup>
 * `MD` [VueTube](https://github.com/VueTubeApp/VueTube) ⚠️ Archived <sup>`FOSS`</sup> <sup>`🪦`</sup>
 * `MDY` [Clipious](https://github.com/lamarios/clipious) ⚠️ Archived <sup>`FOSS`</sup> <sup>`🪦`</sup>
-* `MD` [Materialious](https://github.com/Materialious/Materialious) ⭐ 1,256 | 🐛 14 | 🌐 Svelte | 📅 2026-11-26 <sup>`FOSS`</sup>
+* `MD` [Materialious](https://github.com/Materialious/Materialious) ⭐ 1,258 | 🐛 14 | 🌐 Svelte | 📅 2026-11-28 <sup>`FOSS`</sup>
 * `MDY` [Hyperion](https://github.com/zt64/Hyperion) ⚠️ Archived <sup>`FOSS`</sup> <sup>`🪦`</sup>
-* `MDY` [WizeStream](https://github.com/wizdom13/WizeStream) ⭐ 468 | 🐛 41 | 🌐 Kotlin | 📅 2026-11-28 <sup>`FOSS`</sup> <sup>`FORK`</sup>
+* `MDY` [WizeStream](https://github.com/wizdom13/WizeStream) ⭐ 468 | 🐛 40 | 🌐 Kotlin | 📅 2026-11-29 <sup>`FOSS`</sup> <sup>`FORK`</sup>
 * `MDY` [Syncara](https://github.com/khaled-0/Syncara) ⭐ 264 | 🐛 11 | 🌐 Dart | 📅 2026-01-20 <sup>`FOSS`</sup>
 
 #### 🎶 Youtube Music Clients
 
 * `MDY` [ViMusic](https://github.com/vfsfitvnm/ViMusic) ⚠️ Archived <sup>`FOSS`</sup> <sup>`🪦`</sup>
   * `MY` [RiMusic](https://github.com/fast4x/RiMusic) ⚠️ Archived <sup>`FOSS`</sup> <sup>`🪦`</sup><sup>`FORK`</sup>
-  * `MY` [ViTune](https://github.com/25huizengek1/ViTune) ⭐ 1,214 | 🐛 2 | 🌐 Kotlin | 📅 2026-11-27 <sup>`FOSS`</sup> <sup>`FORK`</sup>
-  * `MDY` [N-Zik](https://github.com/N-Zik-Group/N-Zik) ⭐ 303 | 🐛 25 | 🌐 Kotlin | 📅 2026-11-28 <sup>`FOSS`</sup> <sup>`FORK`</sup>
+  * `MY` [ViTune](https://github.com/25huizengek1/ViTune) ⭐ 1,214 | 🐛 2 | 🌐 Kotlin | 📅 2026-11-29 <sup>`FOSS`</sup> <sup>`FORK`</sup>
+  * `MDY` [N-Zik](https://github.com/N-Zik-Group/N-Zik) ⭐ 305 | 🐛 26 | 🌐 Kotlin | 📅 2026-11-29 <sup>`FOSS`</sup> <sup>`FORK`</sup>
 * `MDY` [InnerTune](https://github.com/z-huang/InnerTune) ⭐ 6,152 | 🐛 268 | 🌐 Kotlin | 📅 2025-11-13 <sup>`FOSS`</sup> <sup>`🪦`</sup>
-  * `MD3E` [Metrolist](https://github.com/mostafaalagamy/Metrolist) ⭐ 15,337 | 🐛 177 | 🌐 Kotlin | 📅 2026-11-28 <sup>`FOSS`</sup> <sup>`FORK`</sup>
-    * `MD3E` [ArchiveTune](https://github.com/koiverse/ArchiveTune) ⭐ 8,921 | 🐛 210 | 🌐 Kotlin | 📅 2026-11-28 <sup>`FOSS`</sup> <sup>`FORK`</sup>
-      * `MD3E` [M3 Play](https://github.com/JAY01-CYBER/M3-Play) ⭐ 278 | 🐛 12 | 🌐 Kotlin | 📅 2026-11-22 <sup>`FOSS`</sup> <sup>`FORK`</sup>
+  * `MD3E` [Metrolist](https://github.com/mostafaalagamy/Metrolist) ⭐ 15,401 | 🐛 202 | 🌐 Kotlin | 📅 2026-11-29 <sup>`FOSS`</sup> <sup>`FORK`</sup>
+    * `MD3E` [ArchiveTune](https://github.com/koiverse/ArchiveTune) ⭐ 8,961 | 🐛 212 | 🌐 Kotlin | 📅 2026-11-28 <sup>`FOSS`</sup> <sup>`FORK`</sup>
+      * `MD3E` [M3 Play](https://github.com/JAY01-CYBER/M3-Play) ⭐ 279 | 🐛 12 | 🌐 Kotlin | 📅 2026-11-29 <sup>`FOSS`</sup> <sup>`FORK`</sup>
     * `MDY` [MetroFuse](https://github.com/956tris/MetroFuse) ⭐ 192 | 🐛 0 | 🌐 Kotlin | 📅 2026-11-27 <sup>`FOSS`</sup> <sup>`FORK`</sup>
   * `MDY` [OuterTune](https://github.com/DD3Boh/OuterTune) ⭐ 5,468 | 🐛 299 | 🌐 Kotlin | 📅 2026-10-12 <sup>`FOSS`</sup> <sup>`FORK`</sup>
   * `MDY` [Simple Tube](https://github.com/samyak2403/Simple-Tube) ⭐ 170 | 🐛 19 | 🌐 Kotlin | 📅 2026-11-01 <sup>`FOSS`</sup> <sup>`FORK`</sup>
-* `MDY` [Musify](https://github.com/gokadzev/Musify) ⭐ 4,489 | 🐛 56 | 🌐 Dart | 📅 2026-11-27 <sup>`FOSS`</sup>
-* `MD3E` [VIVI](https://github.com/vivizzz007/vivi-music) ⭐ 4,286 | 🐛 141 | 🌐 Kotlin | 📅 2026-11-28 <sup>`FOSS`</sup>
-* `MDY` [Harmony Music](https://github.com/anandnet/Harmony-Music) ⭐ 3,089 | 🐛 322 | 🌐 Dart | 📅 2025-12-08 <sup>`FOSS`</sup> <sup>`🪦`</sup>
-* `MD` [Echo Music](https://github.com/EchoMusicApp/Echo-Music) ⭐ 2,825 | 🐛 71 | 🌐 Kotlin | 📅 2026-11-27 <sup>`FOSS`</sup>
+* `MDY` [Musify](https://github.com/gokadzev/Musify) ⭐ 4,489 | 🐛 57 | 🌐 Dart | 📅 2026-11-28 <sup>`FOSS`</sup>
+* `MD3E` [VIVI](https://github.com/vivizzz007/vivi-music) ⭐ 4,288 | 🐛 141 | 🌐 Kotlin | 📅 2026-11-28 <sup>`FOSS`</sup>
+* `MDY` [Harmony Music](https://github.com/anandnet/Harmony-Music) ⭐ 3,088 | 🐛 322 | 🌐 Dart | 📅 2025-12-08 <sup>`FOSS`</sup> <sup>`🪦`</sup>
+* `MD` [Echo Music](https://github.com/EchoMusicApp/Echo-Music) ⭐ 2,852 | 🐛 84 | 🌐 Kotlin | 📅 2026-11-28 <sup>`FOSS`</sup>
 * `MDY` [SpMp](https://github.com/sayaka-sh/spmp) ⭐ 1,455 | 🐛 46 | 🌐 Kotlin | 📅 2026-05-01 <sup>`FOSS`</sup> <sup>`🪦`</sup>
   * `MDY` [Kanon](https://gitlab.com/syk.sh/kanon) <sup>`FOSS`</sup> <sup>`FORK`</sup>
 * `MDY` [Gyawun Music](https://github.com/sheikhhaziq/gyawun_music) ⭐ 815 | 🐛 146 | 🌐 Dart | 📅 2026-11-20 <sup>`FOSS`</sup>
 * `MDY` [Muzza](https://github.com/Maloy-Android/Muzza) ⭐ 714 | 🐛 39 | 🌐 Kotlin | 📅 2026-11-24 <sup>`FOSS`</sup>
 * `MDY` [SuvMusic](https://github.com/suvojeet-sengupta/SuvMusic) ⭐ 322 | 🐛 16 | 🌐 Kotlin | 📅 2026-11-04 <sup>`FOSS`</sup>
-* `MD3E` [Umihi Music](https://github.com/ilianoKokoro/umihi-music) ⭐ 313 | 🐛 27 | 🌐 Kotlin | 📅 2026-11-27 <sup>`FOSS`</sup>
-* `MDY` [SoundPod](https://github.com/arunnechully/SoundPod) ⭐ 129 | 🐛 63 | 🌐 Kotlin | 📅 2026-11-27 <sup>`FOSS`</sup>
-* `MDY` [Inzx](https://github.com/nirmaleeswar30/Inzx) ⭐ 94 | 🐛 0 | 🌐 Dart | 📅 2026-11-28 <sup>`FOSS`</sup>
-* `MD` [Harmoni](https://github.com/onedev22/harmoni) ⭐ 54 | 🐛 4 | 🌐 Kotlin | 📅 2026-10-31 <sup>`FOSS`</sup> <sup>`FORK`</sup>
+* `MD3E` [Umihi Music](https://github.com/ilianoKokoro/umihi-music) ⭐ 314 | 🐛 27 | 🌐 Kotlin | 📅 2026-11-27 <sup>`FOSS`</sup>
+* `MDY` [SoundPod](https://github.com/arunnechully/SoundPod) ⭐ 129 | 🐛 64 | 🌐 Kotlin | 📅 2026-11-28 <sup>`FOSS`</sup>
+* `MDY` [Inzx](https://github.com/nirmaleeswar30/Inzx) ⭐ 94 | 🐛 0 | 🌐 Dart | 📅 2026-11-29 <sup>`FOSS`</sup>
+* `MD` [Harmoni](https://github.com/onedev22/harmoni) ⭐ 55 | 🐛 4 | 🌐 Kotlin | 📅 2026-10-31 <sup>`FOSS`</sup> <sup>`FORK`</sup>
 * `MDY` [You Tune](https://github.com/SuhasDissa/You-Tune) ⚠️ Archived <sup>`FOSS`</sup> <sup>`🪦`</sup>
 
 #### 🟢 Spotify Clients
 
 * `MDY` [Jetispot](https://github.com/iTaysonLab/jetispot) ⚠️ Archived <sup>`FOSS`</sup> <sup>`🪦`</sup>
   * `MDY` [Jetispot](https://github.com/BobbyESP/Jetispot) ⚠️ Archived <sup>`FOSS`</sup> <sup>`FORK`</sup> <sup>`🪦`</sup>
-* `MD3E` [Outify](https://github.com/iTomKo/Outify) ⭐ 227 | 🐛 3 | 🌐 Kotlin | 📅 2026-11-18 <sup>`FOSS`</sup>
+* `MD3E` [Outify](https://github.com/iTomKo/Outify) ⭐ 228 | 🐛 3 | 🌐 Kotlin | 📅 2026-11-18 <sup>`FOSS`</sup>
 
 #### 🐡 Subsonic Clients
 
-* `MD` [Tempo](https://github.com/CappielloAntonio/tempo) ⭐ 2,273 | 🐛 172 | 🌐 Java | 📅 2025-01-31 <sup>`FOSS`</sup> <sup>`🪦`</sup>
+* `MD` [Tempo](https://github.com/CappielloAntonio/tempo) ⭐ 2,276 | 🐛 172 | 🌐 Java | 📅 2025-01-31 <sup>`FOSS`</sup> <sup>`🪦`</sup>
 * `MD3E` [Navic](https://github.com/paigely/Navic) ⭐ 1,168 | 🐛 1 | 🌐 Kotlin | 📅 2026-11-20 <sup>`FOSS`</sup>
 * `MDY` [Youamp](https://github.com/siper/Youamp) ⭐ 274 | 🐛 26 | 🌐 Kotlin | 📅 2026-11-15 <sup>`FOSS`</sup>
 * `MDY` [SubTune](https://github.com/TaylorKunZhang/SubTune) ⭐ 161 | 🐛 8 | 🌐 Kotlin | 📅 2023-07-31 <sup>`FOSS`</sup> <sup>`🪦`</sup>
@@ -803,16 +803,16 @@ This list is solely a compilation of apps that adopt the Material You design gui
 
 #### 🔧 Miscellaneous (Anime, etc.)
 
-* `MDY` [Animeko](https://github.com/open-ani/animeko) ⭐ 22,132 | 🐛 595 | 🌐 Kotlin | 📅 2026-11-23 <sup>`FOSS`</sup>
-* `MDY` [CloudStream](https://github.com/recloudstream/cloudstream) ⭐ 11,441 | 🐛 590 | 🌐 Kotlin | 📅 2026-11-27 <sup>`FOSS`</sup>
+* `MDY` [Animeko](https://github.com/open-ani/animeko) ⭐ 22,164 | 🐛 596 | 🌐 Kotlin | 📅 2026-11-29 <sup>`FOSS`</sup>
+* `MDY` [CloudStream](https://github.com/recloudstream/cloudstream) ⭐ 11,455 | 🐛 593 | 🌐 Kotlin | 📅 2026-11-29 <sup>`FOSS`</sup>
 * `MDY` [Aniyomi](https://github.com/jmir1/aniyomi) ⚠️ Archived <sup>`FOSS`</sup>
-  * `MDY` [Animiru](https://github.com/Quickdesh/Animiru) ⭐ 935 | 🐛 47 | 🌐 Kotlin | 📅 2026-11-18 <sup>`FOSS`</sup> <sup>`FORK`</sup>
+  * `MDY` [Animiru](https://github.com/Quickdesh/Animiru) ⭐ 936 | 🐛 47 | 🌐 Kotlin | 📅 2026-11-18 <sup>`FOSS`</sup> <sup>`FORK`</sup>
 * `MDY` [M3UAndroid](https://github.com/oxyroid/M3UAndroid/) ⚠️ Archived <sup>`FOSS`</sup> <sup>`🪦`</sup>
 * `MDY` [NoFasel](https://github.com/N0-0NE-Dev/NoFasel) ⚠️ Archived <sup>`FOSS`</sup> <sup>`🪦`</sup>
 * `MD` [Drive Stream](https://github.com/itszechs/DriveStream) ⭐ 305 | 🐛 14 | 🌐 Kotlin | 📅 2024-12-29 <sup>`FOSS`</sup> <sup>`🪦`</sup>
 * `MD` [DangoPlayer](https://github.com/brunochanrio/DangoPlayer) ⭐ 171 | 🐛 9 | 📅 2026-10-11
 * `MD` [Tokei](https://github.com/Sovan22/Tokeii) ⭐ 165 | 🐛 11 | 🌐 Kotlin | 📅 2024-03-31 <sup>`FOSS`</sup> <sup>`🪦`</sup>
-* `MDY` [Dantotsu](https://github.com/itsmechinmoy/Dantotsu) ⭐ 97 | 🐛 12 | 🌐 Kotlin | 📅 2026-11-27 <sup>`FOSS`</sup>
+* `MDY` [Dantotsu](https://github.com/itsmechinmoy/Dantotsu) ⭐ 98 | 🐛 1 | 🌐 Kotlin | 📅 2026-11-29 <sup>`FOSS`</sup>
   * `MDY` [Awery](https://github.com/MrBoomDeveloper/Awery) ⭐ 471 | 🐛 37 | 🌐 Kotlin | 📅 2026-01-13 <sup>`FOSS`</sup> <sup>`FORK`</sup> <sup>`🪦`</sup>
 * `MDY` [URL Radio](https://github.com/jamal2362/URL-Radio) ⭐ 29 | 🐛 2 | 🌐 Kotlin | 📅 2026-11-23 <sup>`FOSS`</sup>
 * `MDY` [TV Ninja](https://github.com/Giuig/tvninja) ⭐ 21 | 🐛 3 | 🌐 Dart | 📅 2026-11-18 <sup>`FOSS`</sup>
@@ -823,24 +823,24 @@ This list is solely a compilation of apps that adopt the Material You design gui
 
 ### 📑 Tracking Services
 
-* `MDY` [PiliPlus](https://github.com/bggRGjQaUbCoE/PiliPlus) ⭐ 21,494 | 🐛 568 | 🌐 Dart | 📅 2026-11-14 <sup>`FOSS`</sup> <sup>`FORK`</sup>
+* `MDY` [PiliPlus](https://github.com/bggRGjQaUbCoE/PiliPlus) ⭐ 21,542 | 🐛 568 | 🌐 Dart | 📅 2026-11-14 <sup>`FOSS`</sup> <sup>`FORK`</sup>
 * `MDY` [PiliPala](https://github.com/guozhigq/pilipala) ⚠️ Archived <sup>`FOSS`</sup> <sup>`🪦`</sup>
 * `MDY` [Tivi](https://github.com/chrisbanes/tivi) ⚠️ Archived <sup>`FOSS`</sup> <sup>`🪦`</sup>
-* `MDY` [Pano Scrobbler](https://github.com/kawaiiDango/pScrobbler) ⭐ 2,388 | 🐛 69 | 🌐 Kotlin | 📅 2026-11-26 <sup>`FOSS`</sup>
+* `MDY` [Pano Scrobbler](https://github.com/kawaiiDango/pScrobbler) ⭐ 2,388 | 🐛 70 | 🌐 Kotlin | 📅 2026-11-26 <sup>`FOSS`</sup>
 * `MDY` [SeriesGuide](https://github.com/UweTrottmann/SeriesGuide) ⭐ 2,170 | 🐛 51 | 🌐 Kotlin | 📅 2026-11-27 <sup>`FOSS`</sup>
-* `MD` [Showly](https://github.com/trakt/showly) ⭐ 1,477 | 🐛 149 | 🌐 Kotlin | 📅 2026-11-26 <sup>`FOSS`</sup> <sup>`🐾`</sup>
+* `MD` [Showly](https://github.com/trakt/showly) ⭐ 1,477 | 🐛 150 | 🌐 Kotlin | 📅 2026-11-26 <sup>`FOSS`</sup> <sup>`🐾`</sup>
 * `MDY` [MoeList](https://github.com/axiel7/MoeList) ⚠️ Archived <sup>`FOSS`</sup>
-* `MDY` [AniHyou](https://github.com/axiel7/AniHyou-android) ⭐ 640 | 🐛 10 | 🌐 Kotlin | 📅 2026-11-27 <sup>`FOSS`</sup> <sup>`🐾`</sup>
-* `MDY` [Animite](https://github.com/imashnake0/Animite) ⭐ 530 | 🐛 15 | 🌐 Kotlin | 📅 2026-11-28 <sup>`FOSS`</sup>
+* `MDY` [AniHyou](https://github.com/axiel7/AniHyou-android) ⭐ 641 | 🐛 11 | 🌐 Kotlin | 📅 2026-11-29 <sup>`FOSS`</sup> <sup>`🐾`</sup>
+* `MDY` [Animite](https://github.com/imashnake0/Animite) ⭐ 529 | 🐛 15 | 🌐 Kotlin | 📅 2026-11-28 <sup>`FOSS`</sup>
 * `MDY` [Nekome](https://github.com/Chesire/Nekome) ⭐ 522 | 🐛 23 | 🌐 Kotlin | 📅 2026-11-21 <sup>`FOSS`</sup> <sup>`🪦`</sup>
 * `MY` [Otraku](https://github.com/lotusprey/otraku) ⭐ 465 | 🐛 48 | 🌐 Dart | 📅 2026-11-26 <sup>`FOSS`</sup>
-* `MDY` [DailyAL](https://github.com/JICA98/DailyAL) ⭐ 387 | 🐛 22 | 🌐 Dart | 📅 2026-05-02 <sup>`FOSS`</sup>
-* `MDY` [Movie DB](https://github.com/WirelessAlien/MovieDB) ⭐ 374 | 🐛 18 | 🌐 Kotlin | 📅 2026-11-27 <sup>`FOSS`</sup>
+* `MDY` [DailyAL](https://github.com/JICA98/DailyAL) ⭐ 386 | 🐛 22 | 🌐 Dart | 📅 2026-05-02 <sup>`FOSS`</sup>
+* `MDY` [Movie DB](https://github.com/WirelessAlien/MovieDB) ⭐ 375 | 🐛 18 | 🌐 Kotlin | 📅 2026-11-27 <sup>`FOSS`</sup>
 * `MDY` [Movies](https://github.com/michaelbel/movies) ⭐ 346 | 🐛 1 | 🌐 Kotlin | 📅 2026-11-26 <sup>`FOSS`</sup>
 * `MD` [Compose Actors](https://github.com/RajashekarRaju/compose-actors) ⭐ 298 | 🐛 1 | 🌐 Kotlin | 📅 2025-07-24 <sup>`FOSS`</sup>
 * `MDY` [Kitsune](https://github.com/Drumber/Kitsune) ⭐ 247 | 🐛 14 | 🌐 Kotlin | 📅 2026-08-23 <sup>`FOSS`</sup>
 * `MD` [TV Randshow](https://github.com/deandreamatias/tv-randshow) ⚠️ Archived <sup>`FOSS`</sup> <sup>`🪦`</sup>
-* `MD3E` [AniSync](https://github.com/Marco-9456/AniSync) ⭐ 173 | 🐛 3 | 🌐 Kotlin | 📅 2026-11-21 <sup>`FOSS`</sup>
+* `MD3E` [AniSync](https://github.com/Marco-9456/AniSync) ⭐ 174 | 🐛 3 | 🌐 Kotlin | 📅 2026-11-21 <sup>`FOSS`</sup>
 * `MDY` [ShikiApp](https://github.com/pewaru-333/ShikiApp) ⭐ 102 | 🐛 8 | 🌐 Kotlin | 📅 2026-11-12 <sup>`FOSS`</sup>
 * `MD` [Flick](https://github.com/f33lnothin9/flick) ⭐ 71 | 🐛 0 | 🌐 Kotlin | 📅 2025-08-16 <sup>`FOSS`</sup>
 * `MD3E` [Watch Master](https://github.com/PranshulGG/WatchMaster) ⭐ 46 | 🐛 2 | 🌐 Kotlin | 📅 2026-04-16 <sup>`FOSS`</sup>
@@ -856,9 +856,9 @@ This list is solely a compilation of apps that adopt the Material You design gui
 
 ### 🎙️ Podcast
 
-* `MDY` [AntennaPod](https://github.com/AntennaPod/AntennaPod) ⭐ 8,370 | 🐛 401 | 🌐 Java | 📅 2026-11-27 <sup>`FOSS`</sup>
-* `MDY` [PodAura](https://github.com/SkyD666/PodAura) ⭐ 1,278 | 🐛 20 | 🌐 Kotlin | 📅 2026-11-23 <sup>`FOSS`</sup>
-* `MD3E` [Boxlore](https://github.com/ashwkun/boxlore) ⭐ 140 | 🐛 4 | 🌐 Kotlin | 📅 2026-11-28 <sup>`FOSS`</sup>
+* `MDY` [AntennaPod](https://github.com/AntennaPod/AntennaPod) ⭐ 8,380 | 🐛 392 | 🌐 Java | 📅 2026-11-28 <sup>`FOSS`</sup>
+* `MDY` [PodAura](https://github.com/SkyD666/PodAura) ⭐ 1,278 | 🐛 19 | 🌐 Kotlin | 📅 2026-11-28 <sup>`FOSS`</sup>
+* `MD3E` [Boxlore](https://github.com/ashwkun/boxlore) ⭐ 140 | 🐛 7 | 🌐 Kotlin | 📅 2026-11-29 <sup>`FOSS`</sup>
 * `MDY` [Podcast Republic](https://play.google.com/store/apps/details?id=com.itunestoppodcastplayer.app)
 * `MDY` [FocusPodcast and AudioBooks](https://play.google.com/store/apps/details?id=allen.town.focus.podcast)
 * `MDY` [Castmix](https://play.google.com/store/apps/details?id=com.ncaferra.podcast)
@@ -869,7 +869,7 @@ This list is solely a compilation of apps that adopt the Material You design gui
 
 ### 📖 Audiobook & Misc.
 
-* `MDY` [Voice](https://github.com/PaulWoitaschek/Voice) ⭐ 3,318 | 🐛 3 | 🌐 Kotlin | 📅 2026-11-27 <sup>`FOSS`</sup>
+* `MDY` [Voice](https://github.com/PaulWoitaschek/Voice) ⭐ 3,322 | 🐛 6 | 🌐 Kotlin | 📅 2026-11-29 <sup>`FOSS`</sup>
 * `MDY` [Auraninja](https://github.com/Giuig/auraninja) ⭐ 115 | 🐛 7 | 🌐 Dart | 📅 2026-11-12 <sup>`FOSS`</sup>
 * `MDY` [storii](https://github.com/likhithpraveenk/storii) ⭐ 95 | 🐛 6 | 🌐 Dart | 📅 2026-11-27 <sup>`FOSS`</sup>
 * `MD` [Equran](https://github.com/ya27hw/equran_app) ⭐ 69 | 🐛 4 | 🌐 Dart | 📅 2026-10-27 <sup>`FOSS`</sup>
@@ -883,8 +883,8 @@ This list is solely a compilation of apps that adopt the Material You design gui
 
 ### 🖥️ Media Servers
 
-* `MDY` [Findroid for Jellyfin](https://github.com/jarnedemeulemeester/findroid) ⭐ 4,308 | 🐛 316 | 🌐 Kotlin | 📅 2026-11-23 <sup>`FOSS`</sup>
-* `MDY` [StashFlow](https://github.com/Alchemist-Aloha/StashFlow) ⭐ 87 | 🐛 5 | 🌐 Dart | 📅 2026-11-27 <sup>`FOSS`</sup>
+* `MDY` [Findroid for Jellyfin](https://github.com/jarnedemeulemeester/findroid) ⭐ 4,310 | 🐛 315 | 🌐 Kotlin | 📅 2026-11-28 <sup>`FOSS`</sup>
+* `MDY` [StashFlow](https://github.com/Alchemist-Aloha/StashFlow) ⭐ 89 | 🐛 5 | 🌐 Dart | 📅 2026-11-28 <sup>`FOSS`</sup>
 * `MDY` [Yatse](https://play.google.com/store/apps/details?id=org.leetzone.android.yatsewidgetfree)
 
 <sub>[📜Table Of Contents](#-table-of-contents)</sub>
@@ -893,9 +893,9 @@ This list is solely a compilation of apps that adopt the Material You design gui
 
 ### 🎛️ Equalizers
 
-* `MDY` [RootlessJamesDSP](https://github.com/thepbone/RootlessJamesDSP) ⭐ 1,749 | 🐛 151 | 🌐 C | 📅 2026-08-31 <sup>`FOSS`</sup>
+* `MDY` [RootlessJamesDSP](https://github.com/thepbone/RootlessJamesDSP) ⭐ 1,750 | 🐛 151 | 🌐 C | 📅 2026-08-31 <sup>`FOSS`</sup>
 * `MDY` [ViperFX RE](https://github.com/WSTxda/ViperFX-RE-Releases) ⚠️ Archived <sup>`MOD`</sup> <sup>`🪦`</sup>
-  * `MDY` [Viper4Android](https://github.com/likelikeslike/ViPER4Android) ⭐ 496 | 🐛 3 | 🌐 Kotlin | 📅 2026-11-22 <sup>`FOSS`</sup> <sup>`MOD`</sup> <sup>`FORK`</sup>
+  * `MDY` [Viper4Android](https://github.com/likelikeslike/ViPER4Android) ⭐ 497 | 🐛 3 | 🌐 Kotlin | 📅 2026-11-22 <sup>`FOSS`</sup> <sup>`MOD`</sup> <sup>`FORK`</sup>
 * `MDY` [Wavelet](https://play.google.com/store/apps/details?id=com.pittvandewitt.wavelet)
 * `MDY` [Flat Equalizer](https://t.me/waifupx_official/239) <sup>`MOD`</sup> <sup>`🪦`</sup>
 * `MD` [Echo Equalizer](https://play.google.com/store/apps/details?id=com.hapibits.soundlift) <sup>`💰`</sup>
@@ -908,20 +908,20 @@ This list is solely a compilation of apps that adopt the Material You design gui
 
 ### 🖼️ Gallery & Tools
 
-* `MDY` [Immich](https://github.com/immich-app/immich) ⭐ 120,292 | 🐛 689 | 🌐 TypeScript | 📅 2026-11-28 <sup>`FOSS`</sup>
-* `MY` [Aves](https://github.com/deckerst/aves) ⭐ 5,574 | 🐛 180 | 🌐 Dart | 📅 2026-11-27 <sup>`FOSS`</sup>
-* `MDY` [Fossify Gallery](https://github.com/FossifyOrg/Gallery) ⭐ 3,959 | 🐛 343 | 🌐 Kotlin | 📅 2026-11-23 <sup>`FOSS`</sup>
-* `MDY` [ReFra](https://github.com/IacobIonut01/ReFra) ⭐ 3,064 | 🐛 180 | 🌐 Kotlin | 📅 2026-11-28 <sup>`FOSS`</sup>
+* `MDY` [Immich](https://github.com/immich-app/immich) ⭐ 120,391 | 🐛 678 | 🌐 TypeScript | 📅 2026-11-29 <sup>`FOSS`</sup>
+* `MY` [Aves](https://github.com/deckerst/aves) ⭐ 5,577 | 🐛 174 | 🌐 Dart | 📅 2026-11-28 <sup>`FOSS`</sup>
+* `MDY` [Fossify Gallery](https://github.com/FossifyOrg/Gallery) ⭐ 3,962 | 🐛 344 | 🌐 Kotlin | 📅 2026-11-23 <sup>`FOSS`</sup>
+* `MDY` [ReFra](https://github.com/IacobIonut01/ReFra) ⭐ 3,070 | 🐛 181 | 🌐 Kotlin | 📅 2026-11-29 <sup>`FOSS`</sup>
 * `MDY` [QuickPic Gallery Mod](https://github.com/WSTxda/QP-Gallery-Releases) ⭐ 2,710 | 🐛 44 | 📅 2026-11-13 <sup>`FOSS`</sup> <sup>`MOD`</sup>
-* `MDY` [Lavender Photos](https://github.com/kaii-lb/LavenderPhotos) ⭐ 706 | 🐛 61 | 🌐 Kotlin | 📅 2026-11-15 <sup>`FOSS`</sup>
+* `MDY` [Lavender Photos](https://github.com/kaii-lb/LavenderPhotos) ⭐ 707 | 🐛 61 | 🌐 Kotlin | 📅 2026-11-15 <sup>`FOSS`</sup>
 * `MDY` [PhotoPrism Gallery](https://github.com/Radiokot/photoprism-android-client) ⭐ 624 | 🐛 7 | 🌐 Kotlin | 📅 2026-10-27 <sup>`FOSS`</sup>
 * `MD` [Coon Gallery](https://github.com/BOTPanzer/Coon-Gallery/) ⭐ 74 | 🐛 0 | 🌐 Kotlin | 📅 2026-11-26 <sup>`FOSS`</sup>
 * `MD3E` [Photon Gallery](https://github.com/RomanK2311/Photon_Gallery) ⭐ 13 | 🐛 0 | 📅 2026-06-15 <sup>`FOSS`</sup>
 * `MD3E` [Google Photos](https://play.google.com/store/apps/details?id=com.google.android.apps.photos)
 * `MDY` [Right Gallery](https://play.google.com/store/apps/details?id=com.goodwy.gallery) <sup>`FOSS`</sup>
 * **Tools**
-  * `MD3E` [Image Toolbox](https://github.com/T8RIN/ImageToolbox) ⭐ 15,807 | 🐛 2 | 🌐 Kotlin | 📅 2026-11-25 <sup>`FOSS`</sup> <sup>`🐾`</sup>
-  * `MDY` [Easy Watermark](https://github.com/rosuH/EasyWatermark) ⭐ 1,922 | 🐛 36 | 🌐 Kotlin | 📅 2026-11-28 <sup>`FOSS`</sup>
+  * `MD3E` [Image Toolbox](https://github.com/T8RIN/ImageToolbox) ⭐ 15,826 | 🐛 5 | 🌐 Kotlin | 📅 2026-11-25 <sup>`FOSS`</sup> <sup>`🐾`</sup>
+  * `MDY` [Easy Watermark](https://github.com/rosuH/EasyWatermark) ⭐ 1,920 | 🐛 36 | 🌐 Kotlin | 📅 2026-11-28 <sup>`FOSS`</sup>
   * `MDY` [ExifEraser](https://github.com/Tommy-Geenexus/exif-eraser) ⭐ 440 | 🐛 12 | 🌐 Kotlin | 📅 2026-11-23 <sup>`FOSS`</sup>
   * `MD` [Telephoto](https://github.com/ASRumon/Telephoto) ⭐ 327 | 🐛 8 | 📅 2026-11-20
   * `MD3E` [Momentum](https://github.com/shub39/Momentum) ⭐ 116 | 🐛 0 | 🌐 Kotlin | 📅 2026-11-27 <sup>`FOSS`</sup>
@@ -942,7 +942,7 @@ This list is solely a compilation of apps that adopt the Material You design gui
 
 ### 📷 Camera
 
-* `MDY` [Fossify Camera](https://github.com/FossifyOrg/Camera) ⭐ 500 | 🐛 64 | 🌐 Kotlin | 📅 2026-11-24 <sup>`FOSS`</sup>
+* `MDY` [Fossify Camera](https://github.com/FossifyOrg/Camera) ⭐ 500 | 🐛 65 | 🌐 Kotlin | 📅 2026-11-24 <sup>`FOSS`</sup>
 * `MD` [Libre Camera](https://github.com/iakmds/librecamera) ⭐ 460 | 🐛 82 | 🌐 Dart | 📅 2026-10-02 <sup>`FOSS`</sup>
 * `MDY` [Aperture (LineageOS Default Camera App)](https://github.com/SebaUbuntu/android_packages_apps_Aperture) ⭐ 94 | 🐛 10 | 🌐 Kotlin | 📅 2025-02-28 <sup>`FOSS`</sup>
 * `MDY` [Google Camera](https://play.google.com/store/apps/details?id=com.google.android.GoogleCamera)
@@ -953,8 +953,8 @@ This list is solely a compilation of apps that adopt the Material You design gui
 
 ### 🎙️ Audio Recorders
 
-* `MDY` [Alibi](https://github.com/Myzel394/Alibi) ⭐ 1,758 | 🐛 56 | 🌐 Kotlin | 📅 2026-11-11 <sup>`FOSS`</sup> <sup>`🪦`</sup>
-* `MDY` [Fossify Recorder](https://github.com/FossifyOrg/Voice-Recorder) ⭐ 1,071 | 🐛 71 | 🌐 Kotlin | 📅 2026-11-24 <sup>`FOSS`</sup>
+* `MDY` [Alibi](https://github.com/Myzel394/Alibi) ⭐ 1,759 | 🐛 56 | 🌐 Kotlin | 📅 2026-11-11 <sup>`FOSS`</sup> <sup>`🪦`</sup>
+* `MDY` [Fossify Recorder](https://github.com/FossifyOrg/Voice-Recorder) ⭐ 1,071 | 🐛 72 | 🌐 Kotlin | 📅 2026-11-24 <sup>`FOSS`</sup>
 * `MDY` [Record You](https://github.com/you-apps/recordYou) ⚠️ Archived <sup>`FOSS`</sup> <sup>`🪦`</sup>
 * `MDY` [Recording Studio](https://github.com/Leonidius20/RecordingStudio) ⭐ 178 | 🐛 46 | 🌐 Kotlin | 📅 2026-10-02 <sup>`FOSS`</sup>
 * `MD3E` [Record Master](https://github.com/PranshulGG/RecordMaster) ⚠️ Archived <sup>`FOSS`</sup> <sup>`🪦`</sup>
@@ -962,8 +962,8 @@ This list is solely a compilation of apps that adopt the Material You design gui
 * `MDY` [AudioLab](https://play.google.com/store/apps/details?id=com.hitrolab.audioeditor)
 * `MD` [Wear Audio Recorder](https://play.google.com/store/apps/details?id=com.rimidalv.dictaphone) <sup>`💰`</sup>
 * **Miscellaneous**
-  * `MD3E` [MicYou](https://github.com/LanRhyme/MicYou) ⭐ 4,633 | 🐛 14 | 🌐 Rust | 📅 2026-11-24 <sup>`FOSS`</sup>
-  * `MDY` [Audile](https://github.com/aleksey-saenko/MusicRecognizer) ⭐ 1,445 | 🐛 15 | 🌐 Kotlin | 📅 2026-11-27 <sup>`FOSS`</sup>
+  * `MD3E` [MicYou](https://github.com/LanRhyme/MicYou) ⭐ 4,642 | 🐛 15 | 🌐 Rust | 📅 2026-11-24 <sup>`FOSS`</sup>
+  * `MDY` [Audile](https://github.com/aleksey-saenko/MusicRecognizer) ⭐ 1,444 | 🐛 16 | 🌐 Kotlin | 📅 2026-11-27 <sup>`FOSS`</sup>
   * `MDY` [Audire](https://github.com/alexmercerind/audire) ⭐ 504 | 🐛 13 | 🌐 Kotlin | 📅 2026-09-13 <sup>`FOSS`</sup>
 
 <sub>[📜Table Of Contents](#-table-of-contents)</sub>
@@ -973,14 +973,14 @@ This list is solely a compilation of apps that adopt the Material You design gui
 ### 📝 Notes/To-do/Wish-lists
 
 * **Notes**
-  * `MDY` [Saber](https://github.com/adil192/saber) ⭐ 5,091 | 🐛 422 | 🌐 Dart | 📅 2026-11-28 <sup>`FOSS`</sup>
+  * `MDY` [Saber](https://github.com/adil192/saber) ⭐ 5,092 | 🐛 423 | 🌐 Dart | 📅 2026-11-28 <sup>`FOSS`</sup>
   * `MDY` [Orgzly](https://github.com/orgzly/orgzly-android) ⭐ 2,818 | 🐛 517 | 🌐 Kotlin | 📅 2026-01-29 <sup>`FOSS`</sup>
-    * `MDY` [Orgzly Revived](https://github.com/orgzly-revived/orgzly-android-revived) ⭐ 1,150 | 🐛 361 | 🌐 Kotlin | 📅 2026-11-28 <sup>`FOSS`</sup> <sup>`FORK`</sup>
+    * `MDY` [Orgzly Revived](https://github.com/orgzly-revived/orgzly-android-revived) ⭐ 1,150 | 🐛 364 | 🌐 Kotlin | 📅 2026-11-28 <sup>`FOSS`</sup> <sup>`FORK`</sup>
   * `MD` [Quillpad](https://github.com/quillpad/quillpad) ⭐ 1,431 | 🐛 301 | 🌐 Kotlin | 📅 2026-11-11 <sup>`FOSS`</sup>
-  * `MDY` [MoeMemos](https://github.com/mudkipme/MoeMemosAndroid) ⭐ 1,257 | 🐛 106 | 🌐 Kotlin | 📅 2026-11-23 <sup>`FOSS`</sup>
-  * `MDY` [Easy Notes](https://github.com/Kin69/EasyNotes) ⭐ 1,106 | 🐛 144 | 🌐 Kotlin | 📅 2026-01-25 <sup>`FOSS`</sup>
+  * `MDY` [MoeMemos](https://github.com/mudkipme/MoeMemosAndroid) ⭐ 1,258 | 🐛 106 | 🌐 Kotlin | 📅 2026-11-28 <sup>`FOSS`</sup>
+  * `MDY` [Easy Notes](https://github.com/Kin69/EasyNotes) ⭐ 1,107 | 🐛 144 | 🌐 Kotlin | 📅 2026-01-25 <sup>`FOSS`</sup>
   * `MDY` [OpenNote](https://github.com/YangDai2003/OpenNote-Compose) ⚠️ Archived <sup>`FOSS`</sup> <sup>`🪦`</sup>
-  * `MDY` [jtxBoard](https://github.com/TechbeeAT/jtxBoard) ⭐ 711 | 🐛 106 | 🌐 Kotlin | 📅 2026-11-25 <sup>`FOSS`</sup>
+  * `MDY` [jtxBoard](https://github.com/TechbeeAT/jtxBoard) ⭐ 712 | 🐛 107 | 🌐 Kotlin | 📅 2026-11-28 <sup>`FOSS`</sup>
   * `MDY` [Another Notes](https://github.com/maltaisn/another-notes-app) ⭐ 490 | 🐛 19 | 🌐 Kotlin | 📅 2025-12-01 <sup>`FOSS`</sup> <sup>`🪦`</sup>
   * `MD3E` [Lockbook](https://github.com/lockbook/lockbook) ⭐ 449 | 🐛 332 | 🌐 Rust | 📅 2026-11-27 <sup>`FOSS`</sup>
   * `MD3E` [Kori](https://github.com/YangDai2003/Kori) ⭐ 408 | 🐛 51 | 🌐 Kotlin | 📅 2026-08-23 <sup>`FOSS`</sup>
@@ -990,7 +990,7 @@ This list is solely a compilation of apps that adopt the Material You design gui
   * `MDY` [Firenote](https://github.com/T8RIN/Firenote) ⭐ 105 | 🐛 1 | 🌐 Kotlin | 📅 2023-02-10 <sup>`FOSS`</sup> <sup>`🪦`</sup>
   * `MD` [Snappr](https://github.com/Iamlooker/Snappr/) ⭐ 85 | 🐛 17 | 🌐 Kotlin | 📅 2024-07-07 <sup>`FOSS`</sup> <sup>`🪦`</sup>
   * `MDY` [Noterly](https://github.com/tomc128/noterly) ⭐ 73 | 🐛 21 | 🌐 Dart | 📅 2025-11-15 <sup>`FOSS`</sup> <sup>`🪦`</sup>
-  * `MDY` [Open Notes](https://github.com/Fandroid745/Open-notes) ⭐ 72 | 🐛 10 | 🌐 Kotlin | 📅 2026-11-07 <sup>`FOSS`</sup>
+  * `MDY` [Open Notes](https://github.com/Fandroid745/Open-notes) ⭐ 72 | 🐛 11 | 🌐 Kotlin | 📅 2026-11-07 <sup>`FOSS`</sup>
   * `MD3E` [Nouto](https://github.com/HotarunIchijou/Nouto) ⭐ 59 | 🐛 4 | 🌐 Kotlin | 📅 2026-10-03 <sup>`FOSS`</sup>
   * `MD3E` [Diary](https://github.com/HotarunIchijou/Diary) ⚠️ Archived <sup>`FOSS`</sup> <sup>`🪦`</sup>
   * `MDY` [GoodNotes](https://github.com/xephosbot/GoodNotesCompose) ⭐ 45 | 🐛 1 | 🌐 Kotlin | 📅 2025-11-12 <sup>`FOSS`</sup>
@@ -1004,12 +1004,12 @@ This list is solely a compilation of apps that adopt the Material You design gui
   * `MD` [Engross](https://play.google.com/store/apps/details?id=com.engross)
   * `MD` [Notewise](https://play.google.com/store/apps/details?id=com.yygg.note.app)
 * **Todo/Tasks**
-  * `MD` [Snaptick](https://github.com/vishal2376/snaptick) ⭐ 775 | 🐛 26 | 🌐 Kotlin | 📅 2026-11-06 <sup>`FOSS`</sup>
+  * `MD` [Snaptick](https://github.com/vishal2376/snaptick) ⭐ 774 | 🐛 26 | 🌐 Kotlin | 📅 2026-11-06 <sup>`FOSS`</sup>
   * `MD` [Zest](https://github.com/darkmoonight/Zest) ⭐ 485 | 🐛 28 | 🌐 Dart | 📅 2026-11-20 <sup>`FOSS`</sup>
   * `MDY` [Flux](https://github.com/chindaronit/Flux/tree/v2.2) ⭐ 362 | 🐛 10 | 🌐 Kotlin | 📅 2026-10-25 <sup>`FOSS`</sup>
   * `MD` [Trudido](https://github.com/dominikmuellr/trudido) ⭐ 261 | 🐛 16 | 🌐 Dart | 📅 2026-07-08 <sup>`FOSS`</sup>
   * `MDY` [Tasky](https://github.com/thatsmanmeet/Tasky) ⭐ 197 | 🐛 0 | 🌐 Kotlin | 📅 2026-04-16 <sup>`FOSS`</sup>
-  * `MD3E` [VerveDo](https://github.com/Super12138/VerveDo) ⭐ 162 | 🐛 7 | 🌐 Kotlin | 📅 2026-11-28 <sup>`FOSS`</sup>
+  * `MD3E` [VerveDo](https://github.com/Super12138/VerveDo) ⭐ 162 | 🐛 7 | 🌐 Kotlin | 📅 2026-11-29 <sup>`FOSS`</sup>
   * `MDY` [Mint Task](https://github.com/boredcodebyk/minttask) ⚠️ Archived <sup>`FOSS`</sup> <sup>`🪦`</sup>
   * `MD` [Do it](https://github.com/maximilian-schwaerzler/Do-It) ⭐ 18 | 🐛 3 | 🌐 Kotlin | 📅 2026-07-08 <sup>`FOSS`</sup>
   * `MD3E` [Google Tasks](https://play.google.com/store/apps/details?id=com.google.android.apps.tasks)
@@ -1019,9 +1019,9 @@ This list is solely a compilation of apps that adopt the Material You design gui
   * `MY` [TickTick](https://play.google.com/store/apps/details?id=com.ticktick.task)
   * `MY` [Todoist](https://play.google.com/store/apps/details?id=com.todoist)
 * **Diary/Journal**
-  * `MDY` [Daily You](https://github.com/Demizo/Daily_You) ⭐ 1,443 | 🐛 59 | 🌐 Dart | 📅 2026-11-28 <sup>`FOSS`</sup>
-  * `MDY` [StoryPad](https://github.com/theachoem/storypad) ⭐ 1,050 | 🐛 9 | 🌐 Dart | 📅 2026-11-18 <sup>`FOSS`</sup>
-  * `MD3E` [June](https://github.com/DenserMeerkat/June) ⭐ 350 | 🐛 20 | 🌐 Kotlin | 📅 2026-11-16 <sup>`FOSS`</sup>
+  * `MDY` [Daily You](https://github.com/Demizo/Daily_You) ⭐ 1,446 | 🐛 60 | 🌐 Dart | 📅 2026-11-28 <sup>`FOSS`</sup>
+  * `MDY` [StoryPad](https://github.com/theachoem/storypad) ⭐ 1,050 | 🐛 9 | 🌐 Dart | 📅 2026-11-29 <sup>`FOSS`</sup>
+  * `MD3E` [June](https://github.com/DenserMeerkat/June) ⭐ 352 | 🐛 23 | 🌐 Kotlin | 📅 2026-11-16 <sup>`FOSS`</sup>
   * `MD` [OneShot](https://github.com/ptrLx/OneShot) ⭐ 52 | 🐛 64 | 🌐 Kotlin | 📅 2026-11-08 <sup>`FOSS`</sup> <sup>`🪦`</sup>
   * `MD3E` [Google Journal](https://play.google.com/store/apps/details?id=com.google.android.apps.pixel.aurelius)
   * `MDY` [Diarium](https://play.google.com/store/apps/details?id=partl.Diarium)
@@ -1036,10 +1036,10 @@ This list is solely a compilation of apps that adopt the Material You design gui
   * `MDY` [WorkingHours](https://play.google.com/store/apps/details?id=partl.workinghours)
   * `MD` [Time wise](https://play.google.com/store/apps/details?id=com.psh.time_wise) <sup>`💰`</sup>
 * **Miscellaneous**
-  * `MDY` [Linwood Butterfly](https://github.com/LinwoodDev/Butterfly) ⭐ 2,126 | 🐛 59 | 🌐 Dart | 📅 2026-11-27 <sup>`FOSS`</sup>
-  * `MD` [Hammer](https://github.com/Wavesonics/hammer-editor) ⭐ 825 | 🐛 82 | 🌐 Kotlin | 📅 2026-11-28 <sup>`FOSS`</sup>
-  * `MDY` [PDF Toolkit](https://github.com/Karna14314/Pdf_Tools) ⭐ 721 | 🐛 20 | 🌐 Kotlin | 📅 2026-11-08 <sup>`FOSS`</sup>
-  * `MDY` [BeauTyXT](https://github.com/soupslurpr/BeauTyXT) ⭐ 235 | 🐛 0 | 🌐 Kotlin | 📅 2026-11-26 <sup>`FOSS`</sup>
+  * `MDY` [Linwood Butterfly](https://github.com/LinwoodDev/Butterfly) ⭐ 2,130 | 🐛 59 | 🌐 Dart | 📅 2026-11-28 <sup>`FOSS`</sup>
+  * `MD` [Hammer](https://github.com/Wavesonics/hammer-editor) ⭐ 825 | 🐛 86 | 🌐 Kotlin | 📅 2026-11-28 <sup>`FOSS`</sup>
+  * `MDY` [PDF Toolkit](https://github.com/Karna14314/Pdf_Tools) ⭐ 724 | 🐛 20 | 🌐 Kotlin | 📅 2026-11-08 <sup>`FOSS`</sup>
+  * `MDY` [BeauTyXT](https://github.com/soupslurpr/BeauTyXT) ⭐ 234 | 🐛 0 | 🌐 Kotlin | 📅 2026-11-26 <sup>`FOSS`</sup>
   * `MDY` [Function](https://github.com/sirekanian/function) ⭐ 3 | 🐛 0 | 🌐 Kotlin | 📅 2023-09-13 <sup>`FOSS`</sup> <sup>`🪦`</sup>
   * `MDY` [Drafting](https://play.google.com/store/apps/details?id=sen.drafting)
   * `MDY` [Typing Hero](https://play.google.com/store/apps/details?id=sen.typinghero)
@@ -1053,37 +1053,37 @@ This list is solely a compilation of apps that adopt the Material You design gui
 ### 📖 Readers
 
 * **Manga/Novel/E-book Reader**
-  * `MDY` [Mihon](https://github.com/mihonapp/mihon) ⭐ 25,719 | 🐛 790 | 🌐 Kotlin | 📅 2026-11-22 <sup>`FOSS`</sup>
+  * `MDY` [Mihon](https://github.com/mihonapp/mihon) ⭐ 25,752 | 🐛 794 | 🌐 Kotlin | 📅 2026-11-22 <sup>`FOSS`</sup>
     * `MDY` [Taison](https://github.com/Gent8/Taison) ⚠️ Archived <sup>`FOSS`</sup> <sup>`FORK`</sup>
-  * `MD` [ANX Reader](https://github.com/Anxcye/anx-reader) ⭐ 9,316 | 🐛 101 | 🌐 Dart | 📅 2026-10-17 <sup>`FOSS`</sup>
+  * `MD` [ANX Reader](https://github.com/Anxcye/anx-reader) ⭐ 9,323 | 🐛 102 | 🌐 Dart | 📅 2026-10-17 <sup>`FOSS`</sup>
   * `MDY` [Kotatsu](https://github.com/KotatsuApp/Kotatsu) ⚠️ Archived <sup>`FOSS`</sup> <sup>`🪦`</sup>
-    * `MDY` [Kotatsu-Redo](https://github.com/Kotatsu-Redo/Kotatsu-Redo) ⭐ 1,088 | 🐛 51 | 🌐 Kotlin | 📅 2026-11-13 <sup>`FOSS`</sup> <sup>`FORK`</sup>
-    * `MDY` [Futon](https://github.com/AppFuton/Futon) ⭐ 498 | 🐛 28 | 🌐 Kotlin | 📅 2026-11-28 <sup>`FOSS`</sup> <sup>`FORK`</sup>
-  * `MD` [LNReader](https://github.com/LNReader/lnreader) ⭐ 3,018 | 🐛 338 | 🌐 TypeScript | 📅 2026-11-28 <sup>`FOSS`</sup>
-  * `MDY` [LightNovelReader](https://github.com/dmzz-yyhyy/LightNovelReader) ⭐ 2,384 | 🐛 45 | 🌐 Kotlin | 📅 2026-11-28 <sup>`FOSS`</sup>
-  * `MDY` [Myne](https://github.com/Pool-Of-Tears/Myne) ⭐ 1,549 | 🐛 12 | 🌐 Kotlin | 📅 2026-11-21 <sup>`FOSS`</sup>
+    * `MDY` [Kotatsu-Redo](https://github.com/Kotatsu-Redo/Kotatsu-Redo) ⭐ 1,090 | 🐛 51 | 🌐 Kotlin | 📅 2026-11-13 <sup>`FOSS`</sup> <sup>`FORK`</sup>
+    * `MDY` [Futon](https://github.com/AppFuton/Futon) ⭐ 499 | 🐛 28 | 🌐 Kotlin | 📅 2026-11-28 <sup>`FOSS`</sup> <sup>`FORK`</sup>
+  * `MD` [LNReader](https://github.com/LNReader/lnreader) ⭐ 3,019 | 🐛 336 | 🌐 TypeScript | 📅 2026-11-28 <sup>`FOSS`</sup>
+  * `MDY` [LightNovelReader](https://github.com/dmzz-yyhyy/LightNovelReader) ⭐ 2,390 | 🐛 37 | 🌐 Kotlin | 📅 2026-11-28 <sup>`FOSS`</sup>
+  * `MDY` [Myne](https://github.com/Pool-Of-Tears/Myne) ⭐ 1,549 | 🐛 11 | 🌐 Kotlin | 📅 2026-11-28 <sup>`FOSS`</sup>
   * `MDY` [Book's Story](https://github.com/Acclorite/book-story) ⭐ 1,434 | 🐛 57 | 🌐 Kotlin | 📅 2026-11-05 <sup>`FOSS`</sup>
-  * `MD` [IReader](https://github.com/IReaderorg/IReader) ⭐ 1,007 | 🐛 26 | 🌐 Kotlin | 📅 2026-11-22 <sup>`FOSS`</sup>
+  * `MD` [IReader](https://github.com/IReaderorg/IReader) ⭐ 1,007 | 🐛 28 | 🌐 Kotlin | 📅 2026-11-22 <sup>`FOSS`</sup>
   * `MD` [NovelDokusha](https://github.com/nanihadesuka/NovelDokusha) ⭐ 367 | 🐛 35 | 🌐 Kotlin | 📅 2026-10-11 <sup>`FOSS`</sup> <sup>`🪦`</sup>
   * `MDY` [Ranobe](https://github.com/ranobe-org/ranobe) ⭐ 271 | 🐛 0 | 🌐 Java | 📅 2026-11-15 <sup>`FOSS`</sup>
-  * `MDY` [Novery](https://github.com/1Finn2me/Novery) ⭐ 62 | 🐛 29 | 🌐 Kotlin | 📅 2026-05-03 <sup>`FOSS`</sup>
+  * `MDY` [Novery](https://github.com/1Finn2me/Novery) ⭐ 62 | 🐛 30 | 🌐 Kotlin | 📅 2026-05-03 <sup>`FOSS`</sup>
   * `MD` [Easemic](https://github.com/dirtyfancy/easemic) ⭐ 19 | 🐛 0 | 🌐 Kotlin | 📅 2026-11-17 <sup>`FOSS`</sup>
   * `MY` [Hentoid](https://github.com/h6rd/Hentoid-Material-You) ⚠️ Archived <sup>`FOSS`</sup> <sup>`🪦`</sup>
   * `MDY` [Tachiyomi](https://github.com/tachiyomiorg) <sup>`FOSS`</sup> <sup>`🪦`</sup>
-    * `MDY` [TachiyomiJ2K](https://github.com/Jays2Kings/tachiyomiJ2K) ⭐ 5,419 | 🐛 511 | 🌐 Kotlin | 📅 2026-11-27 <sup>`FOSS`</sup> <sup>`FORK`</sup>
-    * `MDY` [Komikku](https://github.com/komikku-app/komikku) ⭐ 5,078 | 🐛 458 | 🌐 Kotlin | 📅 2026-11-28 <sup>`FOSS`</sup> <sup>`FORK`</sup>
+    * `MDY` [TachiyomiJ2K](https://github.com/Jays2Kings/tachiyomiJ2K) ⭐ 5,420 | 🐛 511 | 🌐 Kotlin | 📅 2026-11-29 <sup>`FOSS`</sup> <sup>`FORK`</sup>
+    * `MDY` [Komikku](https://github.com/komikku-app/komikku) ⭐ 5,081 | 🐛 459 | 🌐 Kotlin | 📅 2026-11-28 <sup>`FOSS`</sup> <sup>`FORK`</sup>
     * `MDY` [TachiyomiSY](https://github.com/jobobby04/TachiyomiSY) ⭐ 4,226 | 🐛 315 | 🌐 Kotlin | 📅 2026-11-13 <sup>`FOSS`</sup> <sup>`FORK`</sup>
-    * `MDY` [Neko](https://github.com/CarlosEsco/Neko) ⭐ 2,825 | 🐛 77 | 🌐 Kotlin | 📅 2026-11-27 <sup>`FOSS`</sup> <sup>`FORK`</sup>
+    * `MDY` [Neko](https://github.com/CarlosEsco/Neko) ⭐ 2,825 | 🐛 77 | 🌐 Kotlin | 📅 2026-11-28 <sup>`FOSS`</sup> <sup>`FORK`</sup>
   * `MDY` [Shosetsu](https://gitlab.com/shosetsuorg/shosetsu) <sup>`FOSS`</sup> <sup>`🪦`</sup>
   * `MDY` [Cantook](https://play.google.com/store/apps/details?id=com.aldiko.android)
   * `MY` [Moon+ Reader](https://play.google.com/store/apps/details?id=com.flyersoft.moonreader)
 * **RSS/News Reader**
-  * `MDY` [ReadYou](https://github.com/Ashinch/ReadYou) ⭐ 7,726 | 🐛 496 | 🌐 Kotlin | 📅 2026-08-11 <sup>`FOSS`</sup>
-  * `MDY` [Feeder](https://github.com/spacecowboy/Feeder) ⭐ 3,150 | 🐛 244 | 🌐 Kotlin | 📅 2026-11-27 <sup>`FOSS`</sup>
-  * `MDY` [Twine](https://github.com/msasikanth/twine/) ⭐ 2,454 | 🐛 25 | 🌐 Kotlin | 📅 2026-11-28 <sup>`FOSS`</sup>
-  * `MDY` [Capy Reader](https://github.com/jocmp/capyreader) ⭐ 1,495 | 🐛 22 | 🌐 Kotlin | 📅 2026-11-27 <sup>`FOSS`</sup>
-  * `MDY` [FeedFlow](https://github.com/prof18/feed-flow) ⭐ 1,373 | 🐛 112 | 🌐 Kotlin | 📅 2026-11-27 <sup>`FOSS`</sup>
-  * `MDY` [News](https://github.com/bubelov/news) ⭐ 407 | 🐛 1 | 🌐 Kotlin | 📅 2026-11-20 <sup>`FOSS`</sup>
+  * `MDY` [ReadYou](https://github.com/Ashinch/ReadYou) ⭐ 7,728 | 🐛 497 | 🌐 Kotlin | 📅 2026-08-11 <sup>`FOSS`</sup>
+  * `MDY` [Feeder](https://github.com/spacecowboy/Feeder) ⭐ 3,153 | 🐛 244 | 🌐 Kotlin | 📅 2026-11-27 <sup>`FOSS`</sup>
+  * `MDY` [Twine](https://github.com/msasikanth/twine/) ⭐ 2,456 | 🐛 25 | 🌐 Kotlin | 📅 2026-11-29 <sup>`FOSS`</sup>
+  * `MDY` [Capy Reader](https://github.com/jocmp/capyreader) ⭐ 1,496 | 🐛 22 | 🌐 Kotlin | 📅 2026-11-27 <sup>`FOSS`</sup>
+  * `MDY` [FeedFlow](https://github.com/prof18/feed-flow) ⭐ 1,374 | 🐛 113 | 🌐 Kotlin | 📅 2026-11-28 <sup>`FOSS`</sup>
+  * `MDY` [News](https://github.com/bubelov/news) ⭐ 407 | 🐛 1 | 🌐 Kotlin | 📅 2026-11-29 <sup>`FOSS`</sup>
   * `MD` [Raven](https://github.com/ksh-b/raven) ⭐ 328 | 🐛 29 | 🌐 Dart | 📅 2025-08-16 <sup>`FOSS`</sup> <sup>`🪦`</sup>
   * `MDY` [Trending AI](https://github.com/HarlonWang/TrendingAI) ⭐ 279 | 🐛 13 | 🌐 Kotlin | 📅 2026-10-27 <sup>`FOSS`</sup>
   * `MDY` [Dirol Reader](https://github.com/therxmv/Dirol-Reader/) ⭐ 49 | 🐛 3 | 🌐 Kotlin | 📅 2024-10-02 <sup>`FOSS`</sup> <sup>`🪦`</sup>
@@ -1092,8 +1092,8 @@ This list is solely a compilation of apps that adopt the Material You design gui
   * `MD` [Aggregator News](https://play.google.com/store/apps/details?id=com.and96.aggregator_news)
   * `MY` [Plenary](https://play.google.com/store/apps/details?id=com.spians.plenary) <sup>`🪦`</sup>
 * **Tracking Services**
-  * `MDY` [Openreads](https://github.com/mateusz-bak/openreads-android) ⭐ 1,709 | 🐛 18 | 🌐 Dart | 📅 2026-11-26 <sup>`FOSS`</sup>
-  * `MDY` [NeverTooManyBooks](https://github.com/tfonteyn/NeverTooManyBooks) ⭐ 178 | 🐛 8 | 🌐 Java | 📅 2026-11-27 <sup>`FOSS`</sup>
+  * `MDY` [Openreads](https://github.com/mateusz-bak/openreads-android) ⭐ 1,710 | 🐛 18 | 🌐 Dart | 📅 2026-11-26 <sup>`FOSS`</sup>
+  * `MDY` [NeverTooManyBooks](https://github.com/tfonteyn/NeverTooManyBooks) ⭐ 179 | 🐛 8 | 🌐 Java | 📅 2026-11-27 <sup>`FOSS`</sup>
   * `MDY` [Luna](https://play.google.com/store/apps/details?id=com.jggdevelopment.bookbuddy)
 
 <sub>[📜Table Of Contents](#-table-of-contents)</sub>
@@ -1102,10 +1102,10 @@ This list is solely a compilation of apps that adopt the Material You design gui
 
 ### 🗓️ Calendar
 
-* `MY` [Etar](https://github.com/Etar-Group/Etar-Calendar) ⭐ 2,641 | 🐛 398 | 🌐 Java | 📅 2026-11-25 <sup>`FOSS`</sup>
-* `MDY` [Fossify Calendar](https://github.com/FossifyOrg/Calendar) ⭐ 2,303 | 🐛 348 | 🌐 Kotlin | 📅 2026-11-23 <sup>`FOSS`</sup>
-* `MDY` [Persian Calendar](https://github.com/persian-calendar/persian-calendar) ⭐ 1,004 | 🐛 212 | 🌐 Kotlin | 📅 2026-11-28 <sup>`FOSS`</sup>
-* `MDY` [KashCal](https://github.com/KashCal/KashCal/) ⭐ 527 | 🐛 39 | 🌐 Kotlin | 📅 2026-11-24 <sup>`FOSS`</sup>
+* `MY` [Etar](https://github.com/Etar-Group/Etar-Calendar) ⭐ 2,642 | 🐛 398 | 🌐 Java | 📅 2026-11-29 <sup>`FOSS`</sup>
+* `MDY` [Fossify Calendar](https://github.com/FossifyOrg/Calendar) ⭐ 2,305 | 🐛 350 | 🌐 Kotlin | 📅 2026-11-23 <sup>`FOSS`</sup>
+* `MDY` [Persian Calendar](https://github.com/persian-calendar/persian-calendar) ⭐ 1,004 | 🐛 212 | 🌐 Kotlin | 📅 2026-11-29 <sup>`FOSS`</sup>
+* `MDY` [KashCal](https://github.com/KashCal/KashCal/) ⭐ 528 | 🐛 38 | 🌐 Kotlin | 📅 2026-11-24 <sup>`FOSS`</sup>
 * `MDY` [Ridna - Relationship Calendar](https://github.com/nexy791/Ridna) ⭐ 19 | 🐛 1 | 🌐 Kotlin | 📅 2024-08-31 <sup>`FOSS`</sup>
 * `MD3E` [Google Calendar](https://play.google.com/store/apps/details?id=com.google.android.calendar)
 * `MD3E` [Calendula](https://gitea.jeanlucmakiola.de/makiolaj/calendula) <sup>`FOSS`</sup>
@@ -1118,13 +1118,13 @@ This list is solely a compilation of apps that adopt the Material You design gui
 ### ⏱️ Clocks/Timers
 
 * `MDY` [Chrono](https://github.com/vicolo-dev/chrono) ⭐ 1,832 | 🐛 193 | 🌐 Dart | 📅 2025-01-13 <sup>`FOSS`</sup> <sup>`🪦`</sup>
-* `MD3E` [Tomato](https://github.com/nsh07/Tomato) ⭐ 1,562 | 🐛 55 | 🌐 Kotlin | 📅 2026-11-28 <sup>`FOSS`</sup>
-* `MDY` [Clock](https://github.com/BlackyHawky/Clock) ⭐ 1,212 | 🐛 12 | 🌐 Java | 📅 2026-11-27 <sup>`FOSS`</sup>
+* `MD3E` [Tomato](https://github.com/nsh07/Tomato) ⭐ 1,566 | 🐛 55 | 🌐 Kotlin | 📅 2026-11-28 <sup>`FOSS`</sup>
+* `MDY` [Clock](https://github.com/BlackyHawky/Clock) ⭐ 1,215 | 🐛 11 | 🌐 Java | 📅 2026-11-28 <sup>`FOSS`</sup>
 * `MDY` [Fossify Clock](https://github.com/FossifyOrg/Clock) ⭐ 735 | 🐛 105 | 🌐 Kotlin | 📅 2026-11-24 <sup>`FOSS`</sup>
-* `MDY` [Clock You](https://github.com/you-apps/ClockYou) ⭐ 712 | 🐛 15 | 🌐 Kotlin | 📅 2026-11-25 <sup>`FOSS`</sup>
+* `MDY` [Clock You](https://github.com/you-apps/ClockYou) ⭐ 712 | 🐛 14 | 🌐 Kotlin | 📅 2026-11-28 <sup>`FOSS`</sup>
 * `MD3E` [Cofi](https://github.com/rozPierog/Cofi) ⭐ 446 | 🐛 34 | 🌐 Kotlin | 📅 2026-06-23 <sup>`FOSS`</sup>
 * `MD3E` [Reef](https://github.com/aload0/Reef) ⭐ 379 | 🐛 36 | 🌐 Kotlin | 📅 2026-11-09 <sup>`FOSS`</sup>
-* `MD3E` [FaceDown](https://github.com/arekbauer/FaceDown) ⭐ 179 | 🐛 12 | 🌐 Kotlin | 📅 2026-07-04
+* `MD3E` [FaceDown](https://github.com/arekbauer/FaceDown) ⭐ 179 | 🐛 14 | 🌐 Kotlin | 📅 2026-07-04
 * `MD3E` [Clock Master](https://github.com/PranshulGG/ClockMaster) ⚠️ Archived <sup>`FOSS`</sup> <sup>`🪦`</sup>
 * `MD3E` [Fast Times](https://github.com/tom-murphy-development/FastTimes) ⭐ 43 | 🐛 27 | 🌐 Kotlin | 📅 2026-09-05 <sup>`FOSS`</sup>
 * `MDY` [Compose stopwatch](https://github.com/JustDeax/ComposeStopwatch) ⭐ 23 | 🐛 0 | 🌐 Kotlin | 📅 2026-06-28 <sup>`FOSS`</sup> <sup>`🪦`</sup>
@@ -1153,12 +1153,12 @@ This list is solely a compilation of apps that adopt the Material You design gui
 
 ### 🧮 Calculators/Unit Convertors
 
-* `MDY` [OpenCalc](https://github.com/Darkempire78/OpenCalc) ⭐ 1,550 | 🐛 61 | 🌐 Kotlin | 📅 2026-07-10 <sup>`FOSS`</sup>
+* `MDY` [OpenCalc](https://github.com/Darkempire78/OpenCalc) ⭐ 1,551 | 🐛 61 | 🌐 Kotlin | 📅 2026-07-10 <sup>`FOSS`</sup>
 * `MDY` [Multi Calculator](https://github.com/YangDai-Github/Multi-Calculator-Android) ⭐ 764 | 🐛 16 | 🌐 Java | 📅 2025-11-21<sup>`FOSS`</sup>
 * `MDY` [Unitto](https://github.com/sadellie/unitto) ⭐ 753 | 🐛 40 | 🌐 Kotlin | 📅 2026-10-17 <sup>`FOSS`</sup>
   * `MDY` [NumberHub](https://github.com/Myzel394/NumberHub) ⭐ 219 | 🐛 31 | 🌐 Kotlin | 📅 2025-08-24 <sup>`FOSS`</sup>
-* `MDY` [Currencies](https://github.com/sal0max/currencies) ⭐ 355 | 🐛 23 | 🌐 Kotlin | 📅 2026-09-29 <sup>`FOSS`</sup>
-* `MDY` [Calculator You](https://github.com/forzzzzz/Calculator-You) ⭐ 333 | 🐛 39 | 🌐 Kotlin | 📅 2025-10-23 <sup>`FOSS`</sup>
+* `MDY` [Currencies](https://github.com/sal0max/currencies) ⭐ 355 | 🐛 23 | 🌐 Kotlin | 📅 2026-11-28 <sup>`FOSS`</sup>
+* `MDY` [Calculator You](https://github.com/forzzzzz/Calculator-You) ⭐ 332 | 🐛 39 | 🌐 Kotlin | 📅 2025-10-23 <sup>`FOSS`</sup>
 * `MD3E` [Vanilla](https://github.com/sosauce/Vanilla) ⭐ 320 | 🐛 7 | 🌐 Kotlin | 📅 2026-11-26 <sup>`FOSS`</sup>
 * `MDY` [Calculator-inator](https://github.com/prathameshmm02/Calculator-inator) ⚠️ Archived <sup>`FOSS`</sup> <sup>`🪦`</sup>
 * `MD` [Mint Calculator](https://github.com/boredcodebyk/mintcalc) ⚠️ Archived <sup>`FOSS`</sup> <sup>`🪦`</sup>
@@ -1177,15 +1177,15 @@ This list is solely a compilation of apps that adopt the Material You design gui
 
 * **Language & Dictionaries**
   * `MD` [Kanji Dojo](https://github.com/syt0r/Kanji-Dojo) ⚠️ Archived <sup>`FOSS`</sup>
-  * `MDY` [freeDictionaryApp](https://github.com/yamin8000/freeDictionaryApp) ⭐ 220 | 🐛 11 | 🌐 Kotlin | 📅 2026-11-27 <sup>`FOSS`</sup>
+  * `MDY` [freeDictionaryApp](https://github.com/yamin8000/freeDictionaryApp) ⭐ 220 | 🐛 12 | 🌐 Kotlin | 📅 2026-11-28 <sup>`FOSS`</sup>
   * `MDY` [Toadua](https://github.com/toaq/toadua-android) ⭐ 31 | 🐛 3 | 🌐 Kotlin | 📅 2025-03-23 <sup>`FOSS`</sup> <sup>`🪦`</sup>
   * `MD` [dymka](https://github.com/nexy791/dymka) ⭐ 21 | 🐛 0 | 🌐 Kotlin | 📅 2025-06-03 <sup>`FOSS`</sup> <sup>`🪦`</sup>
   * `MDY` [Quaetor](https://play.google.com/store/apps/details?id=com.cyb3rko.quaetor) <sup>`🪦`</sup>
   * `MD` [Google Arts & Culture](https://play.google.com/store/apps/details?id=com.google.android.apps.cultural)
 * **Schedule/Grade Tracker**
-  * `MDY` [Driftly](https://github.com/DP-Hridayan/Driftly) ⭐ 127 | 🐛 10 | 🌐 Kotlin | 📅 2026-11-22 <sup>`FOSS`</sup>
+  * `MDY` [Driftly](https://github.com/DP-Hridayan/Driftly) ⭐ 127 | 🐛 10 | 🌐 Kotlin | 📅 2026-11-29 <sup>`FOSS`</sup>
   * `MDY` [Graded](https://github.com/NightDreamGames/Graded) ⭐ 106 | 🐛 9 | 🌐 Dart | 📅 2026-10-02 <sup>`FOSS`</sup>
-  * `MDY` [Lanis Mobile](https://github.com/alessioC42/lanis-mobile) ⭐ 98 | 🐛 18 | 🌐 Dart | 📅 2026-11-27 <sup>`FOSS`</sup>
+  * `MDY` [Lanis Mobile](https://github.com/alessioC42/lanis-mobile) ⭐ 98 | 🐛 18 | 🌐 Dart | 📅 2026-11-28 <sup>`FOSS`</sup>
   * `MDY` [Study4U](https://github.com/MoHamed-B-M/study4u) ⭐ 12 | 🐛 0 | 🌐 Dart | 📅 2026-10-08 <sup>`FOSS`</sup>
   * `MDY` [NETI Client](https://github.com/dertefter/NETIClient) ⭐ 9 | 🐛 0 | 🌐 Kotlin | 📅 2026-11-21 <sup>`FOSS`</sup>
   * `MDY` [School Planner](https://play.google.com/store/apps/details?id=daldev.android.gradehelper)
@@ -1206,12 +1206,12 @@ This list is solely a compilation of apps that adopt the Material You design gui
 
 ### 📁 File Explorers
 
-* `MDY` [Material Files](https://github.com/zhanghai/MaterialFiles) ⭐ 9,573 | 🐛 632 | 🌐 Kotlin | 📅 2026-10-15 <sup>`FOSS`</sup>
-* `MDY` [Fossify File Manager](https://github.com/FossifyOrg/File-Manager) ⭐ 1,900 | 🐛 105 | 🌐 Kotlin | 📅 2026-11-23 <sup>`FOSS`</sup>
-* `MDY` [Prism File Explorer](https://github.com/Raival-e/Prism-File-Explorer) ⭐ 1,390 | 🐛 84 | 🌐 Kotlin | 📅 2026-10-31 <sup>`FOSS`</sup>
-* `MDY` [ZipXtract](https://github.com/WirelessAlien/ZipXtract) ⭐ 1,228 | 🐛 20 | 🌐 Kotlin | 📅 2026-11-26 <sup>`FOSS`</sup>
-* `MDY` [File Navigator](https://github.com/w2sv/FileNavigator) ⭐ 602 | 🐛 58 | 🌐 Kotlin | 📅 2026-11-27 <sup>`FOSS`</sup>
-* `MDY` [Voyager](https://github.com/AlanHuang99/Voyager) ⭐ 239 | 🐛 9 | 🌐 Kotlin | 📅 2026-11-20 <sup>`FOSS`</sup>
+* `MDY` [Material Files](https://github.com/zhanghai/MaterialFiles) ⭐ 9,584 | 🐛 632 | 🌐 Kotlin | 📅 2026-10-15 <sup>`FOSS`</sup>
+* `MDY` [Fossify File Manager](https://github.com/FossifyOrg/File-Manager) ⭐ 1,903 | 🐛 105 | 🌐 Kotlin | 📅 2026-11-23 <sup>`FOSS`</sup>
+* `MDY` [Prism File Explorer](https://github.com/Raival-e/Prism-File-Explorer) ⭐ 1,389 | 🐛 84 | 🌐 Kotlin | 📅 2026-10-31 <sup>`FOSS`</sup>
+* `MDY` [ZipXtract](https://github.com/WirelessAlien/ZipXtract) ⭐ 1,230 | 🐛 20 | 🌐 Kotlin | 📅 2026-11-26 <sup>`FOSS`</sup>
+* `MDY` [File Navigator](https://github.com/w2sv/FileNavigator) ⭐ 602 | 🐛 59 | 🌐 Kotlin | 📅 2026-11-27 <sup>`FOSS`</sup>
+* `MDY` [Voyager](https://github.com/AlanHuang99/Voyager) ⭐ 240 | 🐛 9 | 🌐 Kotlin | 📅 2026-11-28 <sup>`FOSS`</sup>
 * `MDY` [FileManagerSphere](https://github.com/Ruan625Br/FileManagerSphere) ⭐ 168 | 🐛 4 | 🌐 Kotlin | 📅 2024-09-01 <sup>`FOSS`</sup> <sup>`🪦`</sup>
 * `MY` [Mixplorer](https://forum.xda-developers.com/t/app-2-2-mixplorer-v6-x-released-fully-featured-file-manager.1523691/#post-23109280) <sup>`⚠️ Setup:` [`#1`](https://github.com/DerTyp7214/MixplorerThemeCreator) ⚠️ Archived [`#2`](https://github.com/jamal2362/Monet-Generator)</sup> <sup>`🐾`</sup>
 * `MD3E` [Files by Google](https://play.google.com/store/apps/details?id=com.google.android.apps.nbu.files)
@@ -1221,9 +1221,9 @@ This list is solely a compilation of apps that adopt the Material You design gui
 * `MY` [ZArchiver](https://play.google.com/store/apps/details?id=ru.zdevs.zarchiver)
 * `MY` [Right Files](https://play.google.com/store/apps/details?id=com.goodwy.filemanager) <sup>`FOSS`</sup>
 * **File Transfer**
-  * `MDY` [LocalSend](https://github.com/localsend/localsend) ⭐ 101,221 | 🐛 1,049 | 🌐 Dart | 📅 2026-11-24 <sup>`FOSS`</sup>
+  * `MDY` [LocalSend](https://github.com/localsend/localsend) ⭐ 101,375 | 🐛 1,051 | 🌐 Dart | 📅 2026-11-24 <sup>`FOSS`</sup>
   * `MD` [Photon](https://github.com/abhi16180/photon) ⭐ 612 | 🐛 16 | 🌐 Dart | 📅 2026-05-31 <sup>`FOSS`</sup>
-  * `MY` [Warpinator](https://github.com/slowscript/warpinator-android) ⭐ 600 | 🐛 15 | 🌐 Java | 📅 2025-12-27 <sup>`FOSS`</sup>
+  * `MY` [Warpinator](https://github.com/slowscript/warpinator-android) ⭐ 599 | 🐛 15 | 🌐 Java | 📅 2025-12-27 <sup>`FOSS`</sup>
   * `MDY` [iyox Wormhole](https://github.com/iyox-studios/iyox-Wormhole) ⭐ 244 | 🐛 12 | 🌐 Dart | 📅 2026-05-05 <sup>`FOSS`</sup>
   * `MDY` [Arc](https://play.google.com/store/apps/details?id=com.quadren.arc)
 
@@ -1234,21 +1234,21 @@ This list is solely a compilation of apps that adopt the Material You design gui
 ### 🛍️ App Stores
 
 * **F-Droid Clients**
-  * `MDY` [Droid-ify](https://github.com/Iamlooker/Droid-ify) ⭐ 7,821 | 🐛 207 | 🌐 Kotlin | 📅 2026-11-22 <sup>`FOSS`</sup> <sup>`🐾`</sup>
-  * `MDY` [Neo Store](https://github.com/NeoApplications/Neo-Store) ⭐ 5,751 | 🐛 126 | 🌐 Kotlin | 📅 2026-10-23 <sup>`FOSS`</sup>
+  * `MDY` [Droid-ify](https://github.com/Iamlooker/Droid-ify) ⭐ 7,828 | 🐛 208 | 🌐 Kotlin | 📅 2026-11-22 <sup>`FOSS`</sup> <sup>`🐾`</sup>
+  * `MDY` [Neo Store](https://github.com/NeoApplications/Neo-Store) ⭐ 5,763 | 🐛 126 | 🌐 Kotlin | 📅 2026-10-23 <sup>`FOSS`</sup>
 * **Play Store Clients**
   * `MDY` [Aurora Store](https://gitlab.com/AuroraOSS/AuroraStore) <sup>`FOSS`</sup>
 * **Miscellaneous**
-  * `MDY` [Revanced Manager](https://github.com/revanced/revanced-manager) ⭐ 30,270 | 🐛 236 | 🌐 Kotlin | 📅 2026-07-29 <sup>`FOSS`</sup>
-  * `MDY` [Github Store](https://github.com/rainxchzed/Github-Store) ⭐ 22,651 | 🐛 126 | 🌐 Kotlin | 📅 2026-11-25 <sup>`FOSS`</sup>
-  * `MD3E` [Obtainium](https://github.com/ImranR98/Obtainium) ⭐ 21,998 | 🐛 385 | 🌐 Dart | 📅 2026-11-23 <sup>`FOSS`</sup> <sup>`🐾`</sup>
-    * `MD3E` [ObtainX](https://github.com/bikram-agarwal/ObtainX) ⭐ 1,714 | 🐛 7 | 🌐 Dart | 📅 2026-11-28 <sup>`FOSS`</sup> <sup>`FORK`</sup>
-  * `MD3E` [Morphe Manager](https://github.com/MorpheApp/morphe-manager) ⭐ 10,942 | 🐛 15 | 🌐 Kotlin | 📅 2026-11-28 <sup>`FOSS`</sup>
-  * `MD` [Orion Store](https://github.com/RookieEnough/Orion-Store) ⭐ 4,426 | 🐛 95 | 🌐 Kotlin | 📅 2026-11-27 <sup>`FOSS`</sup>
-  * `MDY` [APK Updater](https://github.com/rumboalla/apkupdater) ⭐ 4,102 | 🐛 28 | 🌐 Kotlin | 📅 2026-05-28 <sup>`FOSS`</sup>
-  * `MDY` [Accrescent](https://github.com/accrescent/accrescent) ⭐ 2,343 | 🐛 52 | 🌐 Kotlin | 📅 2026-11-26 <sup>`FOSS`</sup>
+  * `MDY` [Revanced Manager](https://github.com/revanced/revanced-manager) ⭐ 30,274 | 🐛 237 | 🌐 Kotlin | 📅 2026-07-29 <sup>`FOSS`</sup>
+  * `MDY` [Github Store](https://github.com/rainxchzed/Github-Store) ⭐ 22,767 | 🐛 130 | 🌐 Kotlin | 📅 2026-11-25 <sup>`FOSS`</sup>
+  * `MD3E` [Obtainium](https://github.com/ImranR98/Obtainium) ⭐ 22,041 | 🐛 387 | 🌐 Dart | 📅 2026-11-23 <sup>`FOSS`</sup> <sup>`🐾`</sup>
+    * `MD3E` [ObtainX](https://github.com/bikram-agarwal/ObtainX) ⭐ 1,721 | 🐛 10 | 🌐 Dart | 📅 2026-11-28 <sup>`FOSS`</sup> <sup>`FORK`</sup>
+  * `MD3E` [Morphe Manager](https://github.com/MorpheApp/morphe-manager) ⭐ 10,969 | 🐛 19 | 🌐 Kotlin | 📅 2026-11-29 <sup>`FOSS`</sup>
+  * `MD` [Orion Store](https://github.com/RookieEnough/Orion-Store) ⭐ 4,448 | 🐛 98 | 🌐 Kotlin | 📅 2026-11-29 <sup>`FOSS`</sup>
+  * `MDY` [APK Updater](https://github.com/rumboalla/apkupdater) ⭐ 4,103 | 🐛 28 | 🌐 Kotlin | 📅 2026-05-28 <sup>`FOSS`</sup>
+  * `MDY` [Accrescent](https://github.com/accrescent/accrescent) ⭐ 2,346 | 🐛 52 | 🌐 Kotlin | 📅 2026-11-26 <sup>`FOSS`</sup>
   * `MDY` [UpdateMe](https://github.com/anfreire/updateMe-Mobile) ⚠️ Archived <sup>`FOSS`</sup> <sup>`🪦`</sup>
-  * `MD3E` [URV Manager](https://github.com/Jman-Github/Universal-ReVanced-Manager) ⭐ 1,459 | 🐛 26 | 🌐 Kotlin | 📅 2026-11-28 <sup>`FOSS`</sup>
+  * `MD3E` [URV Manager](https://github.com/Jman-Github/Universal-ReVanced-Manager) ⭐ 1,465 | 🐛 23 | 🌐 Kotlin | 📅 2026-11-29 <sup>`FOSS`</sup>
   * `MDY` [Vendetta Manager](https://github.com/vendetta-mod/VendettaManager) ⚠️ Archived <sup>`FOSS`</sup> <sup>`🪦`</sup>
     * `MDY` [Bunny Manager](https://github.com/pyoncord/BunnyManager) ⚠️ Archived <sup>`FOSS`</sup> <sup>`FORK`</sup> <sup>`🪦`</sup>
       * `MDY` [Revenge Manager](https://github.com/revenge-mod/revenge-manager) ⭐ 765 | 🐛 19 | 🌐 Kotlin | 📅 2026-10-25 <sup>`FOSS`</sup> <sup>`FORK`</sup>
@@ -1261,9 +1261,9 @@ This list is solely a compilation of apps that adopt the Material You design gui
 
 ### 📦 App Managers
 
-* `MDY` [App Manager](https://github.com/MuntashirAkon/AppManager) ⭐ 9,751 | 🐛 197 | 🌐 Java | 📅 2026-11-03 <sup>`FOSS`</sup> <sup>`🐾`</sup>
-* `MDY` [Hail](https://github.com/aistra0528/Hail) ⭐ 7,516 | 🐛 184 | 🌐 Kotlin | 📅 2026-11-26 <sup>`FOSS`</sup>
-* `MY` [Inure](https://github.com/Hamza417/Inure) ⭐ 2,022 | 🐛 1 | 🌐 Kotlin | 📅 2026-11-25 <sup>`FOSS`</sup>
+* `MDY` [App Manager](https://github.com/MuntashirAkon/AppManager) ⭐ 9,761 | 🐛 197 | 🌐 Java | 📅 2026-11-03 <sup>`FOSS`</sup> <sup>`🐾`</sup>
+* `MDY` [Hail](https://github.com/aistra0528/Hail) ⭐ 7,539 | 🐛 184 | 🌐 Kotlin | 📅 2026-11-26 <sup>`FOSS`</sup>
+* `MY` [Inure](https://github.com/Hamza417/Inure) ⭐ 2,024 | 🐛 1 | 🌐 Kotlin | 📅 2026-11-29 <sup>`FOSS`</sup>
 * `MY` [FreezeYou](https://github.com/FreezeYou/FreezeYou) ⭐ 276 | 🐛 35 | 🌐 Kotlin | 📅 2026-11-27 <sup>`FOSS`</sup> <sup>`🪦`</sup>
 * `MDY` [Skit](https://play.google.com/store/apps/details?id=com.pavelrekun.skit)
 * `MDY` [APK Extractor](https://play.google.com/store/apps/details?id=com.ytheekshana.apkextractor)
@@ -1278,9 +1278,9 @@ This list is solely a compilation of apps that adopt the Material You design gui
 
 ### 💾 Backup
 
-* `MDY` [Data Backup](https://github.com/XayahSuSuSu/Android-DataBackup) ⭐ 7,638 | 🐛 194 | 🌐 Kotlin | 📅 2026-11-25 <sup>`FOSS`</sup>
-* `MDY` [Neo Backup](https://github.com/NeoApplications/Neo-Backup) ⭐ 3,945 | 🐛 229 | 🌐 Kotlin | 📅 2026-11-27 <sup>`FOSS`</sup>
-* `MDY` [Restoid](https://github.com/hddq/restoid) ⭐ 207 | 🐛 13 | 🌐 Kotlin | 📅 2026-11-28 <sup>`FOSS`</sup>
+* `MDY` [Data Backup](https://github.com/XayahSuSuSu/Android-DataBackup) ⭐ 7,645 | 🐛 194 | 🌐 Kotlin | 📅 2026-11-25 <sup>`FOSS`</sup>
+* `MDY` [Neo Backup](https://github.com/NeoApplications/Neo-Backup) ⭐ 3,951 | 🐛 232 | 🌐 Kotlin | 📅 2026-11-27 <sup>`FOSS`</sup>
+* `MDY` [Restoid](https://github.com/hddq/restoid) ⭐ 212 | 🐛 13 | 🌐 Kotlin | 📅 2026-11-29 <sup>`FOSS`</sup>
 * `MDY` [AppListBackup](https://github.com/AndroidLabs-org/AppListBackup) ⭐ 201 | 🐛 10 | 🌐 Kotlin | 📅 2026-11-24 <sup>`FOSS`</sup> <sup>`🪦`</sup>
 * `MD3E` [Swift Backup](https://play.google.com/store/apps/details?id=org.swiftapps.swiftbackup) <sup>`🐾`</sup>
 
@@ -1290,7 +1290,7 @@ This list is solely a compilation of apps that adopt the Material You design gui
 
 ### 🧹 Optimizer/Cleaners
 
-* `MDY` [SD Maid SE](https://github.com/d4rken-org/sdmaid-se) ⭐ 8,294 | 🐛 32 | 🌐 Kotlin | 📅 2026-11-27 <sup>`FOSS`</sup> <sup>`🐾`</sup>
+* `MDY` [SD Maid SE](https://github.com/d4rken-org/sdmaid-se) ⭐ 8,303 | 🐛 29 | 🌐 Kotlin | 📅 2026-11-28 <sup>`FOSS`</sup> <sup>`🐾`</sup>
 * `MDY` [FDE.AI](https://github.com/feravolt/FDE.AI-docs) ⭐ 699 | 🐛 0 | 🌐 HTML | 📅 2026-08-19
 * `MDY` [Android Enhancer](https://github.com/iamlooper/Android-Enhancer) ⭐ 348 | 🐛 1 | 🌐 Kotlin | 📅 2025-12-27
 
@@ -1300,10 +1300,10 @@ This list is solely a compilation of apps that adopt the Material You design gui
 
 ### 🪛 ADB Tools
 
-* `MDY` [aShell You](https://github.com/DP-Hridayan/ashell) ⭐ 2,666 | 🐛 34 | 🌐 Kotlin | 📅 2026-11-28 <sup>`FOSS`</sup> <sup>`🐾`</sup>
-* `MDY` [LogFox](https://github.com/F0x1d/LogFox) ⭐ 1,399 | 🐛 29 | 🌐 Kotlin | 📅 2026-10-15 <sup>`FOSS`</sup>
+* `MDY` [aShell You](https://github.com/DP-Hridayan/ashell) ⭐ 2,674 | 🐛 36 | 🌐 Kotlin | 📅 2026-11-29 <sup>`FOSS`</sup> <sup>`🐾`</sup>
+* `MDY` [LogFox](https://github.com/F0x1d/LogFox) ⭐ 1,400 | 🐛 29 | 🌐 Kotlin | 📅 2026-10-15 <sup>`FOSS`</sup>
 * `MDY` [WADBS](https://github.com/Smooth-E/wireless-adb-switch) ⭐ 693 | 🐛 10 | 🌐 Kotlin | 📅 2026-09-30 <sup>`FOSS`</sup>
-* `MD` [RebootNya](https://github.com/daisukiKaffuChino/RebootNya) ⭐ 304 | 🐛 5 | 🌐 Kotlin | 📅 2026-08-20 <sup>`FOSS`</sup>
+* `MD` [RebootNya](https://github.com/daisukiKaffuChino/RebootNya) ⭐ 303 | 🐛 5 | 🌐 Kotlin | 📅 2026-08-20 <sup>`FOSS`</sup>
 * `MY` [Termux Monet](https://github.com/Termux-Monet/termux-monet) ⚠️ Archived <sup>`FOSS`</sup> <sup>`🪦`</sup>
   * `MDY` [Terminal EX](https://github.com/Graywizard888/Terminal_EX) ⚠️ Archived <sup>`FOSS`</sup> <sup>`FORK`</sup>
 * `MDY` [Logra](https://github.com/wingio/Logra) ⚠️ Archived <sup>`FOSS`</sup> <sup>`🪦`</sup>
@@ -1315,17 +1315,17 @@ This list is solely a compilation of apps that adopt the Material You design gui
 
 ### 📲 Device Info/Monitors
 
-* `MDY` [LibChecker](https://github.com/LibChecker/LibChecker) ⭐ 7,373 | 🐛 17 | 🌐 Kotlin | 📅 2026-11-28 <sup>`FOSS`</sup>
+* `MDY` [LibChecker](https://github.com/LibChecker/LibChecker) ⭐ 7,376 | 🐛 18 | 🌐 Kotlin | 📅 2026-11-28 <sup>`FOSS`</sup>
 * `MDY` [Disky](https://github.com/newhinton/disky) ⭐ 979 | 🐛 12 | 🌐 Kotlin | 📅 2026-05-31 <sup>`FOSS`</sup>
-* `MD3E` [Traffic Light](https://github.com/leekleak/traffic-light) ⭐ 954 | 🐛 17 | 🌐 Kotlin | 📅 2026-11-27 <sup>`FOSS`</sup>
-* `MDY` [Data Monitor](https://github.com/itsdrnoob/DataMonitor) ⭐ 770 | 🐛 80 | 🌐 Java | 📅 2025-08-04 <sup>`FOSS`</sup> <sup>`🪦`</sup>
-* `MD` [AppErrorsTracking](https://github.com/KitsunePie/AppErrorsTracking) ⭐ 741 | 🐛 4 | 🌐 Kotlin | 📅 2026-10-20 <sup>`FOSS`</sup>
+* `MD3E` [Traffic Light](https://github.com/leekleak/traffic-light) ⭐ 955 | 🐛 17 | 🌐 Kotlin | 📅 2026-11-27 <sup>`FOSS`</sup>
+* `MDY` [Data Monitor](https://github.com/itsdrnoob/DataMonitor) ⭐ 771 | 🐛 80 | 🌐 Java | 📅 2025-08-04 <sup>`FOSS`</sup> <sup>`🪦`</sup>
+* `MD` [AppErrorsTracking](https://github.com/KitsunePie/AppErrorsTracking) ⭐ 740 | 🐛 4 | 🌐 Kotlin | 📅 2026-10-20 <sup>`FOSS`</sup>
 * `MDY` [YASNAC](https://github.com/RikkaW/YASNAC) ⚠️ Archived <sup>`FOSS`</sup> <sup>`🪦`</sup>
-* `MDY` [AndroidLowLevelDetector](https://github.com/imknown/AndroidLowLevelDetector) ⭐ 484 | 🐛 4 | 🌐 Kotlin | 📅 2026-11-28 <sup>`FOSS`</sup>
+* `MDY` [AndroidLowLevelDetector](https://github.com/imknown/AndroidLowLevelDetector) ⭐ 484 | 🐛 4 | 🌐 Kotlin | 📅 2026-11-29 <sup>`FOSS`</sup>
 * `MDY` [Athena](https://github.com/SebaUbuntu/Athena) ⭐ 431 | 🐛 7 | 🌐 Kotlin | 📅 2026-09-07 <sup>`FOSS`</sup>
 * `MDY` [Boundo](https://github.com/cliuff/boundo) ⭐ 353 | 🐛 21 | 🌐 Kotlin | 📅 2026-07-08 <sup>`FOSS`</sup>
 * `MDY` [Battarang Notifier](https://github.com/ni554n/battarang-notifier-android) ⭐ 201 | 🐛 1 | 🌐 Kotlin | 📅 2026-04-20 <sup>`FOSS`</sup>
-* `MDY` [Beam](https://github.com/montafra/beam) ⭐ 185 | 🐛 6 | 🌐 Kotlin | 📅 2026-11-07 <sup>`FOSS`</sup> <sup>`FORK`</sup>
+* `MDY` [Beam](https://github.com/montafra/beam) ⭐ 185 | 🐛 5 | 🌐 Kotlin | 📅 2026-11-28 <sup>`FOSS`</sup> <sup>`FORK`</sup>
 * `MDY` [CameraX Info](https://github.com/zacharee/CameraXInfo) ⭐ 134 | 🐛 2 | 🌐 Kotlin | 📅 2025-08-17 <sup>`FOSS`</sup> <sup>`🪦`</sup>
 * `MDY` [Native Tools](https://github.com/hushenghao/NativeTools) ⚠️ Archived <sup>`FOSS`</sup> <sup>`🪦`</sup>
 * `MDY` [FinalBenchmark 2](https://github.com/abhay-byte/finalbenchmark-platform) ⭐ 92 | 🐛 3 | 🌐 Kotlin | 📅 2026-06-23 <sup>`FOSS`</sup>
@@ -1356,13 +1356,13 @@ This list is solely a compilation of apps that adopt the Material You design gui
 ### #️⃣ SuperUser (Root)
 
 * **SU Manager**
-  * `MDY` [KernelSU](https://github.com/tiann/KernelSU/) ⭐ 21,132 | 🐛 84 | 🌐 Kotlin | 📅 2026-11-26 <sup>`FOSS`</sup>
-  * `MDY` [APatch](https://github.com/bmax121/APatch) ⭐ 8,243 | 🐛 70 | 🌐 Kotlin | 📅 2026-11-21 <sup>`FOSS`</sup>
-  * `MD3E` [FolkPatch](https://github.com/LyraVoid/FolkPatch) ⭐ 1,341 | 🐛 50 | 🌐 Kotlin | 📅 2026-10-30 <sup>`FOSS`</sup> <sup>`FORK`</sup>
+  * `MDY` [KernelSU](https://github.com/tiann/KernelSU/) ⭐ 21,183 | 🐛 84 | 🌐 Kotlin | 📅 2026-11-28 <sup>`FOSS`</sup>
+  * `MDY` [APatch](https://github.com/bmax121/APatch) ⭐ 8,250 | 🐛 72 | 🌐 Kotlin | 📅 2026-11-29 <sup>`FOSS`</sup>
+  * `MD3E` [FolkPatch](https://github.com/LyraVoid/FolkPatch) ⭐ 1,345 | 🐛 50 | 🌐 Kotlin | 📅 2026-10-30 <sup>`FOSS`</sup> <sup>`FORK`</sup>
   * `MDY` [Magisk Monet](https://github.com/datnerdguy/Magisk-Monet) ⭐ 146 | 🐛 0 | 🌐 C++ | 📅 2023-04-10 <sup>`FOSS`</sup> <sup>`🪦`</sup>
   * `MD3E` [Magisk-but-expressive](https://github.com/Anto426/Magisk-but-expressive) ⚠️ Archived <sup>`FOSS`</sup> <sup>`FORK`</sup>
 * **Module Managers**
-  * `MDY` [MMRL](https://github.com/DerGoogler/MMRL) ⭐ 2,278 | 🐛 11 | 🌐 Kotlin | 📅 2026-11-12 <sup>`FOSS`</sup>
+  * `MDY` [MMRL](https://github.com/DerGoogler/MMRL) ⭐ 2,279 | 🐛 11 | 🌐 Kotlin | 📅 2026-11-12 <sup>`FOSS`</sup>
   * `MDY` [Androidacy Module Manager](https://github.com/Androidacy/MagiskModuleManager) ⭐ 1,244 | 🐛 12 | 🌐 Kotlin | 📅 2026-04-09 <sup>`FOSS`</sup>
   * `MDY` [MRepo](https://github.com/ya0211/MRepo) ⚠️ Archived <sup>`FOSS`</sup> <sup>`🪦`</sup>
 * **Magisk Detector**
@@ -1372,8 +1372,8 @@ This list is solely a compilation of apps that adopt the Material You design gui
   * [HyperOS Monet Project](https://github.com/MIUI-Monet-Project/Module) ⭐ 652 | 🐛 3 | 🌐 Shell | 📅 2025-03-12 <sup>`FOSS`</sup>
   * [Monet-All](https://monet.jerryz.com.cn/en/) <sup>`FOSS`</sup> <sup>[`Supported apps`](https://monet.jerryz.com.cn/en/guide/apps)</sup>
 * **Miscellaneous**
-  * `MDY` [Shizuku](https://github.com/RikkaApps/Shizuku) ⭐ 34,913 | 🐛 548 | 🌐 Kotlin | 📅 2025-06-18 <sup>`FOSS`</sup>
-    * `MDY` [Shizuku](https://github.com/thedjchi/Shizuku) ⭐ 7,130 | 🐛 100 | 🌐 Kotlin | 📅 2026-07-15 <sup>`FOSS`</sup> <sup>`FORK`</sup> <sup>`🐾`</sup>
+  * `MDY` [Shizuku](https://github.com/RikkaApps/Shizuku) ⭐ 35,017 | 🐛 551 | 🌐 Kotlin | 📅 2025-06-18 <sup>`FOSS`</sup>
+    * `MDY` [Shizuku](https://github.com/thedjchi/Shizuku) ⭐ 7,145 | 🐛 99 | 🌐 Kotlin | 📅 2026-07-15 <sup>`FOSS`</sup> <sup>`FORK`</sup> <sup>`🐾`</sup>
   * `MD3E` [RvKernel Manager](https://github.com/Rve27/RvKernel-Manager) ⭐ 262 | 🐛 11 | 🌐 Kotlin | 📅 2026-05-11 <sup>`FOSS`</sup>
   * `MD3E` [MKM](https://github.com/abhay-byte/mkm) ⭐ 203 | 🐛 9 | 🌐 Kotlin | 📅 2026-11-18 <sup>`FOSS`</sup>
 
@@ -1383,7 +1383,7 @@ This list is solely a compilation of apps that adopt the Material You design gui
 
 ### 🔬 Scanners
 
-* `MDY` [OSS Document Scanner](https://github.com/Akylas/OSS-DocumentScanner) ⭐ 2,702 | 🐛 109 | 🌐 C++ | 📅 2026-11-26 <sup>`FOSS`</sup>
+* `MDY` [OSS Document Scanner](https://github.com/Akylas/OSS-DocumentScanner) ⭐ 2,700 | 🐛 115 | 🌐 C++ | 📅 2026-11-28 <sup>`FOSS`</sup>
 * `MD` [Scanly](https://github.com/Azyrn/Scanly) ⭐ 106 | 🐛 1 | 🌐 Kotlin | 📅 2026-08-05 <sup>`FOSS`</sup>
 * `MDY` [Pixel Scanner](https://github.com/jaikeerthick/Pixel-Scanner) <sup>`FOSS`</sup> <sup>`🪦`</sup>
 * `MDY` [Codora](https://play.google.com/store/apps/details?id=com.kokoschka.michael.qrtools)
@@ -1415,27 +1415,27 @@ This list is solely a compilation of apps that adopt the Material You design gui
 ### 🌐 Browsers
 
 * **Chromium**
-  * `MDY` [Bromite](https://github.com/bromite/bromite) ⭐ 6,324 | 🐛 90 | 📅 2024-01-24 <sup>`FOSS`</sup> <sup>`🪦`</sup>
-    * `MDY` [Cromite](https://github.com/uazo/cromite) ⭐ 8,557 | 🐛 605 | 🌐 C++ | 📅 2026-11-27 <sup>`FOSS`</sup> <sup>`FORK`</sup>
-  * `MDY` [Titanium](https://github.com/jqssun/android-titanium-browser) ⭐ 3,307 | 🐛 189 | 🌐 Shell | 📅 2026-11-25 <sup>`FOSS`</sup>
+  * `MDY` [Bromite](https://github.com/bromite/bromite) ⭐ 6,322 | 🐛 90 | 📅 2024-01-24 <sup>`FOSS`</sup> <sup>`🪦`</sup>
+    * `MDY` [Cromite](https://github.com/uazo/cromite) ⭐ 8,563 | 🐛 605 | 🌐 C++ | 📅 2026-11-27 <sup>`FOSS`</sup> <sup>`FORK`</sup>
+  * `MDY` [Titanium](https://github.com/jqssun/android-titanium-browser) ⭐ 3,314 | 🐛 188 | 🌐 Shell | 📅 2026-11-28 <sup>`FOSS`</sup>
   * `MDY` [Kiwi Browser](https://github.com/kiwibrowser/src) ⚠️ Archived <sup>`FOSS`</sup> <sup>`🪦`</sup>
-  * `MDY` [Ultimatum](https://github.com/gonzazoid/Ultimatum) ⭐ 1,391 | 🐛 114 | 🌐 C++ | 📅 2026-06-30 <sup>`FOSS`</sup>
-  * `MDY` [Thorium](https://github.com/Alex313031/Thorium-Android) ⭐ 811 | 🐛 14 | 📅 2026-11-20 <sup>`FOSS`</sup>
+  * `MDY` [Ultimatum](https://github.com/gonzazoid/Ultimatum) ⭐ 1,393 | 🐛 114 | 🌐 C++ | 📅 2026-06-30 <sup>`FOSS`</sup>
+  * `MDY` [Thorium](https://github.com/Alex313031/Thorium-Android) ⭐ 814 | 🐛 14 | 📅 2026-11-20 <sup>`FOSS`</sup>
   * `MDY` [Chrome](https://play.google.com/store/apps/details?id=com.android.chrome)
   * `MDY` [Mulch](https://divestos.org/pages/our_apps#mulch) <sup>`FOSS`</sup> <sup>`🪦`</sup>
   * `MD` [Opera](https://play.google.com/store/apps/details?id=com.opera.browser.beta)
   * `MY` [Vivaldi](https://vivaldi.com/source/)
 * **Other**
-  * `MDY` [WebLibre](https://github.com/FaFre/WebLibre) ⭐ 1,135 | 🐛 80 | 🌐 Dart | 📅 2026-11-26 <sup>`FOSS`</sup>
-  * `MD` [Fulguris](https://github.com/Slion/Fulguris) ⭐ 857 | 🐛 315 | 🌐 Kotlin | 📅 2026-11-24 <sup>`FOSS`</sup>
+  * `MDY` [WebLibre](https://github.com/FaFre/WebLibre) ⭐ 1,140 | 🐛 80 | 🌐 Dart | 📅 2026-11-26 <sup>`FOSS`</sup>
+  * `MD` [Fulguris](https://github.com/Slion/Fulguris) ⭐ 859 | 🐛 315 | 🌐 Kotlin | 📅 2026-11-24 <sup>`FOSS`</sup>
   * `MDY` [FOSS Browser](https://codeberg.org/Gaukler_Faun/FOSS_Browser) <sup>`FOSS`</sup>
   * `MDY` [Hermit](https://play.google.com/store/apps/details?id=com.chimbori.hermitcrab)
   * `MDY` [Thor](https://gitlab.com/remmer.wilts/thor) <sup>`FOSS`</sup>
   * `MDY` [Viola Browser](https://codeberg.org/TipzTeam/viola) <sup>`FOSS`</sup>
 * **Bookmark Managers/Read it later**
-  * `MD` [Omnivore](https://github.com/omnivore-app/omnivore) ⭐ 16,438 | 🐛 15 | 🌐 TypeScript | 📅 2026-11-23 <sup>`FOSS`</sup> <sup>`🪦`</sup>
-  * `MDY` [Linkora](https://github.com/sakethpathike/Linkora) ⭐ 962 | 🐛 41 | 🌐 Kotlin | 📅 2026-11-05 <sup>`FOSS`</sup>
-  * `MD` [Pinkt for Pinboard](https://github.com/fibelatti/pinboard-kotlin) ⭐ 276 | 🐛 3 | 🌐 Kotlin | 📅 2026-11-26 <sup>`FOSS`</sup>
+  * `MD` [Omnivore](https://github.com/omnivore-app/omnivore) ⭐ 16,441 | 🐛 15 | 🌐 TypeScript | 📅 2026-11-23 <sup>`FOSS`</sup> <sup>`🪦`</sup>
+  * `MDY` [Linkora](https://github.com/sakethpathike/Linkora) ⭐ 963 | 🐛 41 | 🌐 Kotlin | 📅 2026-11-05 <sup>`FOSS`</sup>
+  * `MD` [Pinkt for Pinboard](https://github.com/fibelatti/pinboard-kotlin) ⭐ 276 | 🐛 3 | 🌐 Kotlin | 📅 2026-11-28 <sup>`FOSS`</sup>
   * `MDY` [Shiori](https://github.com/DesarrolloAntonio/Shiori-Android-Client) ⭐ 234 | 🐛 2 | 🌐 Kotlin | 📅 2026-11-23 <sup>`FOSS`</sup>
   * `MD` [frigoligo](https://github.com/casimir/frigoligo) ⭐ 162 | 🐛 45 | 🌐 Dart | 📅 2026-11-27 <sup>`FOSS`</sup>
   * `MDY` [BookMan](https://play.google.com/store/apps/details?id=com.anafthdev.bookman)
@@ -1452,8 +1452,8 @@ This list is solely a compilation of apps that adopt the Material You design gui
 
 *Free VPNs are not recommended: [Read](https://www.mozilla.org/en-US/products/vpn/resource-center/risks-of-using-a-free-vpn/)*
 
-* `MDY` [sing-box](https://github.com/SagerNet/sing-box) ⭐ 40,394 | 🐛 432 | 🌐 Go | 📅 2026-11-28 <sup>`FOSS`</sup>
-* `MD` [Proton VPN](https://github.com/ProtonVPN/android-app) ⭐ 4,364 | 🐛 86 | 🌐 Kotlin | 📅 2026-11-17 <sup>`FOSS`</sup> <sup>`🐾`</sup>
+* `MDY` [sing-box](https://github.com/SagerNet/sing-box) ⭐ 40,415 | 🐛 433 | 🌐 Go | 📅 2026-11-29 <sup>`FOSS`</sup>
+* `MD` [Proton VPN](https://github.com/ProtonVPN/android-app) ⭐ 4,366 | 🐛 86 | 🌐 Kotlin | 📅 2026-11-17 <sup>`FOSS`</sup> <sup>`🐾`</sup>
 * `MDY` [Clash You](https://github.com/Yos-X/ClashYou/blob/main/README_en.md) ⭐ 135 | 🐛 0 | 🌐 Kotlin | 📅 2024-01-19 <sup>`FOSS`</sup> <sup>`🪦`</sup>
 * `MD3E` [Chameleon](https://github.com/Rabkaps/Chameleon) ⭐ 26 | 🐛 2 | 🌐 Kotlin | 📅 2026-11-25 <sup>`FOSS`</sup>
 * `MDY` [WireGuard](https://play.google.com/store/apps/details?id=com.wireguard.android) <sup>`FOSS`</sup>
@@ -1473,15 +1473,15 @@ This list is solely a compilation of apps that adopt the Material You design gui
   * `MDY` [Material Download Manager](https://play.google.com/store/apps/details?id=com.akira.mdm)
   * `MY` [Advanced Download Manager](https://play.google.com/store/apps/details?id=com.dv.adm)
 * **YouTube**
-  * `MDY` [Seal](https://github.com/JunkFood02/Seal) ⭐ 31,107 | 🐛 751 | 🌐 Kotlin | 📅 2026-11-25 <sup>`FOSS`</sup>
-  * `MDY` [YTDLnis](https://github.com/deniscerri/ytdlnis) ⭐ 11,359 | 🐛 69 | 🌐 Kotlin | 📅 2026-11-25 <sup>`FOSS`</sup>
+  * `MDY` [Seal](https://github.com/JunkFood02/Seal) ⭐ 31,141 | 🐛 751 | 🌐 Kotlin | 📅 2026-11-25 <sup>`FOSS`</sup>
+  * `MDY` [YTDLnis](https://github.com/deniscerri/ytdlnis) ⭐ 11,371 | 🐛 45 | 🌐 Kotlin | 📅 2026-11-29 <sup>`FOSS`</sup>
   * `MD3E` [Kite](https://github.com/zenzer0s/Kite) ⭐ 139 | 🐛 3 | 🌐 Dart | 📅 2026-05-12 <sup>`FOSS`</sup>
   * `MDY` [Seal X](https://play.google.com/store/apps/details?id=com.hkapps.sealdownloader)
 * **Music**
-  * `MDY` [SpotiFLAC Mobile](https://github.com/zarzet/SpotiFLAC-Mobile) ⭐ 8,256 | 🐛 338 | 🌐 Dart | 📅 2026-11-24 <sup>`FOSS`</sup>
+  * `MDY` [SpotiFLAC Mobile](https://github.com/zarzet/SpotiFLAC-Mobile) ⭐ 8,277 | 🐛 342 | 🌐 Dart | 📅 2026-11-24 <sup>`FOSS`</sup>
   * `MDY` [Spowlo](https://github.com/BobbyESP/Spowlo) ⚠️ Archived <sup>`FOSS`</sup> <sup>`🪦`</sup>
 * **Torrenting**
-  * `MD3E` [Torrent Search](https://github.com/prajwalch/TorrentSearch) ⭐ 2,265 | 🐛 8 | 🌐 Kotlin | 📅 2026-11-26 <sup>`FOSS`</sup>
+  * `MD3E` [Torrent Search](https://github.com/prajwalch/TorrentSearch) ⭐ 2,268 | 🐛 8 | 🌐 Kotlin | 📅 2026-11-26 <sup>`FOSS`</sup>
   * `MDY` [qBitController](https://github.com/Bartuzen/qBitController) ⭐ 1,391 | 🐛 42 | 🌐 Kotlin | 📅 2026-11-06 <sup>`FOSS`</sup>
   * `MDY` [Tremotesf](https://github.com/equeim/tremotesf-android) ⭐ 327 | 🐛 40 | 🌐 Kotlin | 📅 2026-08-19 <sup>`FOSS`</sup>
   * `MD` [qBittorrent Manager](https://github.com/Yash-Garg/qBittorrent-Manager) ⚠️ Archived <sup>`FOSS`</sup> <sup>`🪦`</sup>
@@ -1490,7 +1490,7 @@ This list is solely a compilation of apps that adopt the Material You design gui
   * `MDY` [Flud+](https://play.google.com/store/apps/details?id=com.delphicoder.flud.paid) <sup>`💰`</sup>
   * `MD` [CatTorrent](https://play.google.com/store/apps/details?id=com.piratecats.cattorrent)
 * **Miscellaneous**
-  * `MDY` [Samsung Firmware Downloader](https://github.com/zacharee/SamloaderKotlin) ⭐ 1,700 | 🐛 19 | 🌐 Kotlin | 📅 2026-09-26 <sup>`FOSS`</sup>
+  * `MDY` [Samsung Firmware Downloader](https://github.com/zacharee/SamloaderKotlin) ⭐ 1,698 | 🐛 19 | 🌐 Kotlin | 📅 2026-09-26 <sup>`FOSS`</sup>
   * `MDY` [Tweeload](https://play.google.com/store/apps/details?id=tweeload.twitter.video.downloader)
 
 <sub>[📜Table Of Contents](#-table-of-contents)</sub>
@@ -1499,8 +1499,8 @@ This list is solely a compilation of apps that adopt the Material You design gui
 
 ### 🗺️ Maps/Navigation
 
-* `MD` [Trail Sense](https://github.com/kylecorry31/Trail-Sense) ⭐ 3,057 | 🐛 320 | 🌐 Kotlin | 📅 2026-11-28 <sup>`FOSS`</sup>
-* `MD` [CoMaps](https://github.com/comaps/comaps/) ⭐ 647 | 🐛 1 | 🌐 C++ | 📅 2026-11-28 <sup>`FOSS`</sup> <sup>`FORK`</sup>
+* `MD` [Trail Sense](https://github.com/kylecorry31/Trail-Sense) ⭐ 3,063 | 🐛 315 | 🌐 Kotlin | 📅 2026-11-29 <sup>`FOSS`</sup>
+* `MD` [CoMaps](https://github.com/comaps/comaps/) ⭐ 649 | 🐛 1 | 🌐 C++ | 📅 2026-11-28 <sup>`FOSS`</sup> <sup>`FORK`</sup>
 * `MD` [EVMap](https://github.com/ev-map/EVMap) ⭐ 285 | 🐛 52 | 🌐 Kotlin | 📅 2026-11-17 <sup>`FOSS`</sup>
 * `MDY` [BTC Map](https://github.com/teambtcmap/btcmap-android) ⭐ 95 | 🐛 2 | 🌐 Kotlin | 📅 2026-11-24 <sup>`FOSS`</sup>
 * `MDY` [Transport You](https://github.com/you-apps/TransportYou) ⭐ 57 | 🐛 6 | 🌐 Kotlin | 📅 2026-10-22 <sup>`FOSS`</sup>
@@ -1518,11 +1518,11 @@ This list is solely a compilation of apps that adopt the Material You design gui
 
 ### 🛰️ Remotes and Smart Devices
 
-* `MD3E` [Tellyscope](https://github.com/man15h/tellyscope) ⭐ 2,315 | 🐛 29 | 🌐 Kotlin | 📅 2026-11-26 <sup>`FOSS`</sup>
-* `MD` [CAPod](https://github.com/d4rken-org/capod) ⭐ 1,253 | 🐛 21 | 🌐 Kotlin | 📅 2026-11-19 <sup>`FOSS`</sup>
+* `MD3E` [Tellyscope](https://github.com/man15h/tellyscope) ⭐ 2,333 | 🐛 31 | 🌐 Kotlin | 📅 2026-11-26 <sup>`FOSS`</sup>
+* `MD` [CAPod](https://github.com/d4rken-org/capod) ⭐ 1,254 | 🐛 21 | 🌐 Kotlin | 📅 2026-11-19 <sup>`FOSS`</sup>
 * `MD` [Octi](https://github.com/d4rken-org/octi) ⭐ 620 | 🐛 12 | 🌐 Kotlin | 📅 2026-11-13 <sup>`FOSS`</sup>
 * `MDY` [AdGuard Home Manager](https://github.com/JGeek00/adguard-home-manager) ⭐ 505 | 🐛 5 | 🌐 Dart | 📅 2026-11-26 <sup>`FOSS`</sup>
-* `MD3E` [AirSync](https://github.com/sameerasw/airsync-android) ⭐ 300 | 🐛 16 | 🌐 Kotlin | 📅 2026-11-19 <sup>`FOSS`</sup>
+* `MD3E` [AirSync](https://github.com/sameerasw/airsync-android) ⭐ 299 | 🐛 16 | 🌐 Kotlin | 📅 2026-11-19 <sup>`FOSS`</sup>
 * `MDY` [DroidHole](https://github.com/JGeek00/droid-hole) ⚠️ Archived <sup>`FOSS`</sup> <sup>`🪦`</sup>
 * `MDY` [My Server Status](https://github.com/JGeek00/server-status-android) ⭐ 21 | 🐛 0 | 🌐 Kotlin | 📅 2026-07-08 <sup>`FOSS`</sup> <sup>`🪦`</sup>
 * `MD3E` [Google TV](https://play.google.com/store/apps/details?id=com.google.android.videos)
@@ -1545,9 +1545,9 @@ This list is solely a compilation of apps that adopt the Material You design gui
 ### 🧑‍💻 Text/Code Editors/IDE
 
 * `MDY` [AndroidIDE](https://github.com/AndroidIDEOfficial/AndroidIDE) ⚠️ Archived <sup>`FOSS`</sup> <sup>`🪦`</sup>
-* `MDY` [Xed-Editor](https://github.com/Xed-Editor/Xed-Editor) ⭐ 2,461 | 🐛 108 | 🌐 Kotlin | 📅 2026-11-28 <sup>`FOSS`</sup>
-* `MDY` [Cosmic IDE](https://github.com/Cosmic-Ide/Cosmic-Ide) ⭐ 766 | 🐛 7 | 🌐 Kotlin | 📅 2026-09-19 <sup>`FOSS`</sup>
-* `MDY` [Visual Code Space](https://github.com/Visual-Code-Space/Visual-Code-Space) ⭐ 699 | 🐛 76 | 🌐 Kotlin | 📅 2026-11-20 <sup>`FOSS`</sup>
+* `MDY` [Xed-Editor](https://github.com/Xed-Editor/Xed-Editor) ⭐ 2,463 | 🐛 109 | 🌐 Kotlin | 📅 2026-11-28 <sup>`FOSS`</sup>
+* `MDY` [Cosmic IDE](https://github.com/Cosmic-Ide/Cosmic-Ide) ⭐ 767 | 🐛 7 | 🌐 Kotlin | 📅 2026-09-19 <sup>`FOSS`</sup>
+* `MDY` [Visual Code Space](https://github.com/Visual-Code-Space/Visual-Code-Space) ⭐ 700 | 🐛 76 | 🌐 Kotlin | 📅 2026-11-20 <sup>`FOSS`</sup>
 * `MDY` [KtxPy](https://github.com/PsiCodes/KtxPy) ⭐ 106 | 🐛 4 | 🌐 Kotlin | 📅 2025-01-26 <sup>`FOSS`</sup> <sup>`🪦`</sup>
 * `MDY` [CodeFusion](https://play.google.com/store/apps/details?id=com.alif.editor.code)
 * `MDY` [Code Studio](https://play.google.com/store/apps/details?id=com.alif.ide)
@@ -1568,8 +1568,8 @@ This list is solely a compilation of apps that adopt the Material You design gui
 
 ### 📄 Document Reader
 
-* `MDY` [Episteme Reader](https://github.com/Aryan-Raj3112/episteme) ⭐ 1,401 | 🐛 175 | 🌐 Kotlin | 📅 2026-11-26 <sup>`FOSS`</sup>
-* `MDY` [Areada](https://github.com/iTsMe-Zen/Areada) ⭐ 181 | 🐛 20 | 🌐 Kotlin | 📅 2026-09-05 <sup>`FOSS`</sup>
+* `MDY` [Episteme Reader](https://github.com/Aryan-Raj3112/episteme) ⭐ 1,403 | 🐛 175 | 🌐 Kotlin | 📅 2026-11-26 <sup>`FOSS`</sup>
+* `MDY` [Areada](https://github.com/iTsMe-Zen/Areada) ⭐ 182 | 🐛 20 | 🌐 Kotlin | 📅 2026-09-05 <sup>`FOSS`</sup>
 * `MD3E` [Baca.](https://github.com/dyunayuna90-bit/baca.) ⭐ 127 | 🐛 7 | 🌐 JavaScript | 📅 2026-07-21 <sup>`FOSS`</sup>
 * `MD3E` [Google Slides](https://play.google.com/store/apps/details?id=com.google.android.apps.docs.editors.slides)
 * `MD3E` [Google Docs](https://play.google.com/store/apps/details?id=com.google.android.apps.docs.editors.docs)
@@ -1582,7 +1582,7 @@ This list is solely a compilation of apps that adopt the Material You design gui
 
 ### 🧩 Material Catalogs
 
-* `MDY` [Material Components for Android](https://github.com/material-components/material-components-android) ⭐ 17,483 | 🐛 805 | 🌐 Java | 📅 2026-11-25 <sup>`FOSS`</sup>
+* `MDY` [Material Components for Android](https://github.com/material-components/material-components-android) ⭐ 17,489 | 🐛 805 | 🌐 Java | 📅 2026-11-25 <sup>`FOSS`</sup>
 * `MDY` [MaterialGallery android](https://github.com/NUmeroAndDev/MaterialGallery-android) ⭐ 146 | 🐛 14 | 🌐 Kotlin | 📅 2026-11-27 <sup>`FOSS`</sup>
 * `MDY` [Theme Engine](https://github.com/prathameshmm02/ThemeEngine) ⭐ 83 | 🐛 1 | 🌐 Kotlin | 📅 2022-06-10 <sup>`FOSS`</sup> <sup>`🪦`</sup>
 * `MDY` [Previewer](https://github.com/Smooth-E/monet-color-previewer) ⭐ 54 | 🐛 0 | 🌐 Java | 📅 2023-06-02 <sup>`FOSS`</sup> <sup>`🪦`</sup>
@@ -1598,9 +1598,9 @@ This list is solely a compilation of apps that adopt the Material You design gui
 
 ### 🕹️ Device Automation
 
-* `MDY` [Klick'r](https://github.com/Nain57/Smart-AutoClicker) ⭐ 3,810 | 🐛 22 | 🌐 Kotlin | 📅 2026-10-23 <sup>`FOSS`</sup>
-* `MDY` [Round Sync](https://github.com/newhinton/Round-Sync) ⭐ 2,453 | 🐛 202 | 🌐 Java | 📅 2025-11-16 <sup>`FOSS`</sup> <sup>`🪦`</sup>
-* `MDY` [vFlow](https://github.com/Chaomixian/vFlow) ⭐ 1,333 | 🐛 45 | 🌐 Kotlin | 📅 2026-08-21 <sup>`FOSS`</sup>
+* `MDY` [Klick'r](https://github.com/Nain57/Smart-AutoClicker) ⭐ 3,812 | 🐛 22 | 🌐 Kotlin | 📅 2026-10-23 <sup>`FOSS`</sup>
+* `MDY` [Round Sync](https://github.com/newhinton/Round-Sync) ⭐ 2,454 | 🐛 202 | 🌐 Java | 📅 2025-11-16 <sup>`FOSS`</sup> <sup>`🪦`</sup>
+* `MDY` [vFlow](https://github.com/Chaomixian/vFlow) ⭐ 1,334 | 🐛 45 | 🌐 Kotlin | 📅 2026-08-21 <sup>`FOSS`</sup>
 * `MD` [EasySync](https://github.com/phpbg/easysync) ⭐ 239 | 🐛 25 | 🌐 Kotlin | 📅 2026-10-10 <sup>`FOSS`</sup>
 * `MDY` [Syncthing](https://forum.syncthing.net/t/discontinuing-syncthing-android/23002) <sup>`FOSS`</sup> <sup>`🪦`</sup>
 * `MDY` [ShortX+](https://play.google.com/store/apps/details?id=tornaco.apps.shortx) <sup>`💰`</sup>
@@ -1612,9 +1612,9 @@ This list is solely a compilation of apps that adopt the Material You design gui
 
 ### 🤖 Artificial Intelligence (AI)
 
-* `MDY` [RikkaHub](https://github.com/rikkahub/rikkahub) ⭐ 9,259 | 🐛 304 | 🌐 Kotlin | 📅 2026-11-27 <sup>`FOSS`</sup>
-  * `MD3E` [LastChat](https://github.com/Cocolalilal/LastChat) ⭐ 415 | 🐛 40 | 🌐 Kotlin | 📅 2026-11-26 <sup>`FOSS`</sup> <sup>`FORK`</sup>
-* `MDY` [Stable Diffusion AI](https://github.com/ShiftHackZ/Stable-Diffusion-Android) ⭐ 1,300 | 🐛 66 | 🌐 Kotlin | 📅 2026-11-27 <sup>`FOSS`</sup>
+* `MDY` [RikkaHub](https://github.com/rikkahub/rikkahub) ⭐ 9,285 | 🐛 310 | 🌐 Kotlin | 📅 2026-11-27 <sup>`FOSS`</sup>
+  * `MD3E` [LastChat](https://github.com/Cocolalilal/LastChat) ⭐ 416 | 🐛 27 | 🌐 Kotlin | 📅 2026-11-28 <sup>`FOSS`</sup> <sup>`FORK`</sup>
+* `MDY` [Stable Diffusion AI](https://github.com/ShiftHackZ/Stable-Diffusion-Android) ⭐ 1,301 | 🐛 66 | 🌐 Kotlin | 📅 2026-11-29 <sup>`FOSS`</sup>
 * `MDY` [GPTMobile](https://github.com/Taewan-P/gpt_mobile) ⭐ 1,283 | 🐛 13 | 🌐 Kotlin | 📅 2026-11-18 <sup>`FOSS`</sup>
 * `MDY` [AI Hub](https://github.com/SilentCoderHere/aihub) ⭐ 607 | 🐛 114 | 🌐 Kotlin | 📅 2026-10-31 <sup>`FOSS`</sup>
 * `MDY` [Lumi AI](https://github.com/iamlooper/Lumi-AI) ⭐ 246 | 🐛 0 | 🌐 TypeScript | 📅 2026-05-17
@@ -1642,25 +1642,25 @@ This list is solely a compilation of apps that adopt the Material You design gui
   * `MD3E` [Google Health](https://play.google.com/store/apps/details?id=com.fitbit.FitbitMobile) <sup>`🐾`</sup>
   * `MD3E` [Pixel World](https://play.google.com/store/apps/details?id=com.velviagris.adventure)
 * **Sleep Tracker**
-  * `MD3E` [Caffeine Health](https://github.com/ohuc/CaffeineHealth) ⭐ 161 | 🐛 7 | 🌐 Kotlin | 📅 2026-11-10 <sup>`FOSS`</sup>
+  * `MD3E` [Caffeine Health](https://github.com/ohuc/CaffeineHealth) ⭐ 162 | 🐛 9 | 🌐 Kotlin | 📅 2026-11-10 <sup>`FOSS`</sup>
   * `MDY` [Sleep as Android](https://play.google.com/store/apps/details?id=com.urbandroid.sleep)
 * **Workout Tracker**
-  * `MD` [WGER](https://github.com/wger-project/flutter) ⭐ 1,001 | 🐛 97 | 🌐 Dart | 📅 2026-11-26 <sup>`FOSS`</sup>
+  * `MD` [WGER](https://github.com/wger-project/flutter) ⭐ 1,002 | 🐛 97 | 🌐 Dart | 📅 2026-11-26 <sup>`FOSS`</sup>
   * `MDY` [Flexify](https://github.com/brandonp2412/Flexify) ⭐ 461 | 🐛 0 | 🌐 Dart | 📅 2026-11-28 <sup>`FOSS`</sup>
   * `MD3E` [LibreFit](https://github.com/LibreFitOrg/LibreFit) ⭐ 258 | 🐛 41 | 🌐 Kotlin | 📅 2026-11-20 <sup>`FOSS`</sup>
   * `MD3E` [Kenko](https://github.com/Iamlooker/Kenko) ⭐ 230 | 🐛 10 | 🌐 Kotlin | 📅 2026-11-17 <sup>`FOSS`</sup> <sup>`🪦`</sup>
   * `MDY` [Just Another Workout Timer](https://github.com/blockbasti/just_another_workout_timer) ⭐ 169 | 🐛 55 | 🌐 Dart | 📅 2025-02-17 <sup>`FOSS`</sup>
-  * `MD3E` [Trainable](https://github.com/Emanuel5014/Trainable) ⭐ 40 | 🐛 6 | 🌐 Kotlin | 📅 2026-11-27 <sup>`FOSS`</sup>
+  * `MD3E` [Trainable](https://github.com/Emanuel5014/Trainable) ⭐ 40 | 🐛 6 | 🌐 Kotlin | 📅 2026-11-28 <sup>`FOSS`</sup>
   * `MD` [Massive](https://github.com/brandonp2412/Massive) ⚠️ Archived <sup>`FOSS`</sup> <sup>`🪦`</sup>
   * `MD3E` [hōtter](https://play.google.com/store/apps/details?id=com.hotter.workout) <sup>`💰`</sup>
   * `MDY` [GymRun](https://play.google.com/store/apps/details?id=com.imperon.android.gymapp)
   * `MD` [Gym Day](https://play.google.com/store/apps/details?id=com.anthonyng.workoutapp) <sup>`💰`</sup>
 * **Body Weight**
-  * `MDY` [trale](https://github.com/QuantumPhysique/trale) ⭐ 257 | 🐛 16 | 🌐 Dart | 📅 2026-11-24 <sup>`FOSS`</sup>
+  * `MDY` [trale](https://github.com/QuantumPhysique/trale) ⭐ 258 | 🐛 16 | 🌐 Dart | 📅 2026-11-24 <sup>`FOSS`</sup>
   * `MDY` [FitBook](https://github.com/brandonp2412/FitBook) ⭐ 185 | 🐛 0 | 🌐 Dart | 📅 2026-11-28 <sup>`FOSS`</sup>
   * `MD3E` [Weight Tracker](https://github.com/AdityaHebballe/Weight-Tracker) ⭐ 22 | 🐛 1 | 🌐 Kotlin | 📅 2026-06-11 <sup>`FOSS`</sup>
 * **Digital Well-being & Screen Time**
-  * `MD3E` [Zenith](https://github.com/1372Slash/Zenith) ⭐ 556 | 🐛 33 | 🌐 Kotlin | 📅 2026-11-20 <sup>`FOSS`</sup>
+  * `MD3E` [Zenith](https://github.com/1372Slash/Zenith) ⭐ 556 | 🐛 34 | 🌐 Kotlin | 📅 2026-11-29 <sup>`FOSS`</sup>
   * `MD3E` [Blockit](https://play.google.com/store/apps/details?id=com.hypenet.focused) <sup>`💰`</sup>
   * `MD3E` [Digital Wellbeing](https://play.google.com/store/apps/details?id=com.google.android.apps.wellbeing)
   * `MDY` [Digital Detox](https://play.google.com/store/apps/details?id=com.urbandroid.ddc)
@@ -1670,32 +1670,32 @@ This list is solely a compilation of apps that adopt the Material You design gui
   * `MDY` [Blue Light Filter](https://play.google.com/store/apps/details?id=com.paget96.bluelightfilter)
   * `MD` [Twilight](https://play.google.com/store/apps/details?id=com.urbandroid.lux)
 * **Habit Tracker**
-  * `MDY` [Table Habit](https://github.com/FriesI23/mhabit) ⭐ 1,722 | 🐛 96 | 🌐 Dart | 📅 2026-11-27 <sup>`FOSS`</sup>
-  * `MD` [Habo](https://github.com/xpavle00/Habo) ⭐ 1,582 | 🐛 30 | 🌐 Dart | 📅 2026-11-16 <sup>`FOSS`</sup>
+  * `MDY` [Table Habit](https://github.com/FriesI23/mhabit) ⭐ 1,722 | 🐛 96 | 🌐 Dart | 📅 2026-11-28 <sup>`FOSS`</sup>
+  * `MD` [Habo](https://github.com/xpavle00/Habo) ⭐ 1,581 | 🐛 30 | 🌐 Dart | 📅 2026-11-16 <sup>`FOSS`</sup>
   * `MDY` [TimePlanner](https://github.com/v1tzor/TimePlanner) ⭐ 709 | 🐛 24 | 🌐 Kotlin | 📅 2026-08-30 <sup>`FOSS`</sup> <sup>`🪦`</sup>
   * `MDY` [Routine Tracker](https://github.com/DanielRendox/RoutineTracker) ⚠️ Archived <sup>`FOSS`</sup> <sup>`🪦`</sup>
   * `MDY` [Habit Builder](https://github.com/ofalvai/HabitBuilder) ⭐ 293 | 🐛 41 | 🌐 Kotlin | 📅 2026-11-20 <sup>`FOSS`</sup> <sup>`🪦`</sup>
   * `MD` [Koduko](https://github.com/Mazahir26/koduko) ⭐ 175 | 🐛 4 | 🌐 Dart | 📅 2024-06-26 <sup>`FOSS`</sup> <sup>`🪦`</sup>
-  * `MDY` [Grove](https://github.com/resurrectdev1/grove) ⭐ 132 | 🐛 9 | 🌐 Dart | 📅 2026-11-28 <sup>`FOSS`</sup>
+  * `MDY` [Grove](https://github.com/resurrectdev1/grove) ⭐ 132 | 🐛 7 | 🌐 Dart | 📅 2026-11-29 <sup>`FOSS`</sup>
   * `MDY` [Soberity](https://github.com/KiARC/Sobriety) ⭐ 106 | 🐛 21 | 🌐 Kotlin | 📅 2026-10-18 <sup>`FOSS`</sup> <sup>`🪦`</sup>
-  * `MD3E` [Damier](https://github.com/Lijucay/Damier) ⭐ 8 | 🐛 1 | 🌐 Kotlin | 📅 2026-11-27 <sup>`FOSS`</sup>
+  * `MD3E` [Damier](https://github.com/Lijucay/Damier) ⭐ 9 | 🐛 1 | 🌐 Kotlin | 📅 2026-11-27 <sup>`FOSS`</sup>
   * `MD3E` [Remberball](https://play.google.com/store/apps/details?id=com.urbandroid.brall)
   * `MDY` [Respawn](https://play.google.com/store/apps/details?id=com.nek12.respawn)
   * `MD` [Terra](https://play.google.com/store/apps/details?id=com.ikramhasan.terra)
 * **Medicine Reminder**
-  * `MDY` [MedTimer](https://github.com/Futsch1/medTimer) ⭐ 672 | 🐛 103 | 🌐 Kotlin | 📅 2026-11-24 <sup>`FOSS`</sup>
+  * `MDY` [MedTimer](https://github.com/Futsch1/medTimer) ⭐ 672 | 🐛 106 | 🌐 Kotlin | 📅 2026-11-28 <sup>`FOSS`</sup>
   * `MDY` [Home Medkit](https://github.com/pewaru-333/HomeMedkit-App) ⭐ 132 | 🐛 19 | 🌐 Kotlin | 📅 2026-10-29 <sup>`FOSS`</sup>
-  * `MD3E` [Med](https://github.com/FeDeveloper95/Med) ⭐ 124 | 🐛 4 | 🌐 Kotlin | 📅 2026-10-24 <sup>`FOSS`</sup>
+  * `MD3E` [Med](https://github.com/FeDeveloper95/Med) ⭐ 125 | 🐛 4 | 🌐 Kotlin | 📅 2026-10-24 <sup>`FOSS`</sup>
   * `MD` [MediTrak](https://github.com/AdamGuidarini/MediTrak) ⭐ 113 | 🐛 12 | 🌐 Java | 📅 2026-11-17 <sup>`FOSS`</sup>
   * `MD` [OpenPillReminder](https://github.com/mariinkys/OpenPillReminder) ⭐ 11 | 🐛 0 | 🌐 Kotlin | 📅 2026-10-11 <sup>`FOSS`</sup>
   * `MDY` [DosesPro - GLP-1 Tracker](https://play.google.com/store/apps/details?id=com.hseuniversal.dosespro) <sup>`💰`</sup>
 * **Miscellaneous**
-  * `MDY` [Noice](https://github.com/trynoice/android-app) ⭐ 1,040 | 🐛 40 | 🌐 Kotlin | 📅 2024-08-04 <sup>`FOSS`</sup> <sup>`🪦`</sup>
-  * `MDY` [Mindful](https://github.com/akaMrNagar/Mindful/) ⭐ 871 | 🐛 103 | 🌐 Dart | 📅 2025-08-27 <sup>`FOSS`</sup>
+  * `MDY` [Noice](https://github.com/trynoice/android-app) ⭐ 1,041 | 🐛 40 | 🌐 Kotlin | 📅 2024-08-04 <sup>`FOSS`</sup> <sup>`🪦`</sup>
+  * `MDY` [Mindful](https://github.com/akaMrNagar/Mindful/) ⭐ 872 | 🐛 103 | 🌐 Dart | 📅 2025-08-27 <sup>`FOSS`</sup>
   * `MDY` [FoodYou](https://github.com/maksimowiczm/FoodYou) ⭐ 634 | 🐛 101 | 🌐 Kotlin | 📅 2026-11-01 <sup>`FOSS`</sup>
   * `MDY` [CoffeeGram](https://github.com/phansier/Coffeegram) ⭐ 535 | 🐛 0 | 🌐 Kotlin | 📅 2026-11-16 <sup>`FOSS`</sup>
   * `MD` [Forest](https://github.com/bk20dev/forest) ⭐ 268 | 🐛 12 | 🌐 Kotlin | 📅 2025-09-29 <sup>`FOSS`</sup> <sup>`🪦`</sup>
-  * `MDY` [Quitter](https://github.com/brandonp2412/Quitter) ⭐ 204 | 🐛 2 | 🌐 Dart | 📅 2026-11-28 <sup>`FOSS`</sup>
+  * `MDY` [Quitter](https://github.com/brandonp2412/Quitter) ⭐ 204 | 🐛 1 | 🌐 Dart | 📅 2026-11-28 <sup>`FOSS`</sup>
   * `MD` [Hidroly](https://github.com/om1cael/Hidroly) ⭐ 121 | 🐛 17 | 🌐 Dart | 📅 2026-11-27 <sup>`FOSS`</sup>
   * `MDY` [Ampersand](https://github.com/NyaomiDEV/Ampersand) ⭐ 85 | 🐛 10 | 🌐 Vue | 📅 2026-10-25 <sup>`FOSS`</sup>
   * `MDY` [Food-E](https://github.com/SuhasDissa/Food-E-App) ⭐ 65 | 🐛 3 | 🌐 Kotlin | 📅 2024-02-23 <sup>`FOSS`</sup> <sup>`🪦`</sup>
@@ -1717,8 +1717,8 @@ This list is solely a compilation of apps that adopt the Material You design gui
 * `MD3E` [Algidy](https://github.com/NhuHuy-79/Algidy) ⭐ 57 | 🐛 1 | 🌐 Kotlin | 📅 2026-10-11 <sup>`FOSS`</sup>
 * `MD` [eBay](https://play.google.com/store/apps/details?id=com.ebay.mobile)
 * **Recipes**
-  * `MDY` [KitchenOwl](https://github.com/tombursch/kitchenowl) ⭐ 3,895 | 🐛 343 | 🌐 Dart | 📅 2026-11-27 <sup>`FOSS`</sup>
-  * `MDY` [kitshn](https://github.com/aimok04/kitshn) ⭐ 762 | 🐛 102 | 🌐 Kotlin | 📅 2026-11-16 <sup>`FOSS`</sup>
+  * `MDY` [KitchenOwl](https://github.com/tombursch/kitchenowl) ⭐ 3,896 | 🐛 345 | 🌐 Dart | 📅 2026-11-27 <sup>`FOSS`</sup>
+  * `MDY` [kitshn](https://github.com/aimok04/kitshn) ⭐ 763 | 🐛 102 | 🌐 Kotlin | 📅 2026-11-16 <sup>`FOSS`</sup>
   * `MDY` [Mealient](https://github.com/kirmanak/Mealient) ⚠️ Archived <sup>`FOSS`</sup> <sup>`🪦`</sup>
   * `MD` [reciper](https://github.com/judemont/reciper) ⭐ 74 | 🐛 6 | 🌐 Dart | 📅 2025-08-16 <sup>`FOSS`</sup>
   * `MDY` [Hungry Recipes](https://play.google.com/store/apps/details?id=luddosaurus.nom.hungry)
@@ -1735,12 +1735,12 @@ This list is solely a compilation of apps that adopt the Material You design gui
 * **Expense Managers**
   * `MDY` [Buckwheat](https://github.com/danilkinkin/buckwheat) ⭐ 847 | 🐛 49 | 🌐 Kotlin | 📅 2025-08-24 <sup>`FOSS`</sup> <sup>`🪦`</sup>
   * `MDY` [GreenStash](https://github.com/Pool-Of-Tears/GreenStash) ⭐ 793 | 🐛 9 | 🌐 Kotlin | 📅 2026-08-15 <sup>`FOSS`</sup>
-  * `MD` [Waterfly III](https://github.com/dreautall/waterfly-iii) ⭐ 742 | 🐛 36 | 🌐 Dart | 📅 2026-11-22 <sup>`FOSS`</sup>
-  * `MD3E` [Pennywise AI](https://github.com/sarim2000/pennywiseai-tracker) ⭐ 627 | 🐛 42 | 🌐 Kotlin | 📅 2026-11-28 <sup>`FOSS`</sup>
+  * `MD` [Waterfly III](https://github.com/dreautall/waterfly-iii) ⭐ 743 | 🐛 36 | 🌐 Dart | 📅 2026-11-28 <sup>`FOSS`</sup>
+  * `MD3E` [Pennywise AI](https://github.com/sarim2000/pennywiseai-tracker) ⭐ 629 | 🐛 41 | 🌐 Kotlin | 📅 2026-11-29 <sup>`FOSS`</sup>
   * `MDY` [Recurring Expense Tracker](https://github.com/DennisBauer/RecurringExpenseTracker) ⭐ 408 | 🐛 22 | 🌐 Kotlin | 📅 2026-11-27 <sup>`FOSS`</sup>
-  * `MD3E` [Minus](https://github.com/isaacsa51/Minus) ⭐ 322 | 🐛 3 | 🌐 Kotlin | 📅 2026-11-23 <sup>`FOSS`</sup>
+  * `MD3E` [Minus](https://github.com/isaacsa51/Minus) ⭐ 324 | 🐛 3 | 🌐 Kotlin | 📅 2026-11-23 <sup>`FOSS`</sup>
   * `MDY` [Monekin](https://github.com/enrique-lozano/Monekin) ⭐ 285 | 🐛 29 | 🌐 Dart | 📅 2026-11-23 <sup>`FOSS`</sup>
-  * `MD3E` [Cashiro](https://github.com/ritesh-kanwar/Cashiro) ⭐ 213 | 🐛 103 | 🌐 Kotlin | 📅 2026-09-29 <sup>`FOSS`</sup>
+  * `MD3E` [Cashiro](https://github.com/ritesh-kanwar/Cashiro) ⭐ 214 | 🐛 103 | 🌐 Kotlin | 📅 2026-09-29 <sup>`FOSS`</sup>
   * `MDY` [Allowance](https://github.com/jameskokoska/Allowance) ⚠️ Archived <sup>`FOSS`</sup> <sup>`🪦`</sup>
   * `MD` [Expensy](https://github.com/mina-android/Expensy) ⭐ 67 | 🐛 0 | 🌐 Dart | 📅 2026-11-25 <sup>`FOSS`</sup>
   * `MDY` [Prepaid Balance](https://github.com/mueller-ma/PrepaidBalance) ⭐ 46 | 🐛 3 | 🌐 Kotlin | 📅 2026-11-17 <sup>`FOSS`</sup>
@@ -1763,9 +1763,9 @@ This list is solely a compilation of apps that adopt the Material You design gui
   * `MDY` [ACrypto](https://play.google.com/store/apps/details?id=dev.dworks.apps.acrypto)
   * `MDY` [Trust Wallet](https://play.google.com/store/apps/details?id=com.wallet.crypto.trustapp)
 * **Miscellaneous**
-  * `MDY` [Catima](https://github.com/CatimaLoyalty/Android) ⭐ 1,756 | 🐛 173 | 🌐 Java | 📅 2026-11-27 <sup>`FOSS`</sup>
+  * `MDY` [Catima](https://github.com/CatimaLoyalty/Android) ⭐ 1,757 | 🐛 173 | 🌐 Java | 📅 2026-11-27 <sup>`FOSS`</sup>
     * `MDY` [zCard (fork)](https://github.com/ziadOUA/zCard) ⚠️ Archived <sup>`FOSS`</sup> <sup>`FORK`</sup> <sup>`🪦`</sup>
-  * `MDY` [FossWallet](https://github.com/SeineEloquenz/fosswallet) ⭐ 468 | 🐛 33 | 🌐 Kotlin | 📅 2026-11-25 <sup>`FOSS`</sup>
+  * `MDY` [FossWallet](https://github.com/SeineEloquenz/fosswallet) ⭐ 470 | 🐛 33 | 🌐 Kotlin | 📅 2026-11-25 <sup>`FOSS`</sup>
   * `MDY` [DueDate](https://github.com/MateYou-Apps/DueDate) ⭐ 12 | 🐛 0 | 🌐 Kotlin | 📅 2026-04-12 <sup>`FOSS`</sup>
   * `MD3E` [Gumroad Stats](https://github.com/sameerasw/GumroadStats) ⭐ 10 | 🐛 0 | 🌐 Kotlin | 📅 2026-03-11 <sup>`FOSS`</sup>
   * `MDY` [Tilla](https://play.google.com/store/apps/details?id=com.pavelrekun.tilla)
@@ -1777,11 +1777,11 @@ This list is solely a compilation of apps that adopt the Material You design gui
 
 ### 🌦️ Weather
 
-* `MDY` [Breezy Weather](https://github.com/breezy-weather/breezy-weather) ⭐ 12,155 | 🐛 110 | 🌐 Kotlin | 📅 2026-11-28 <sup>`FOSS`</sup>
-* `MDY` [WeatherMaster](https://github.com/PranshulGG/WeatherMaster) ⭐ 3,185 | 🐛 92 | 🌐 Kotlin | 📅 2026-11-27 <sup>`FOSS`</sup>
+* `MDY` [Breezy Weather](https://github.com/breezy-weather/breezy-weather) ⭐ 12,162 | 🐛 111 | 🌐 Kotlin | 📅 2026-11-28 <sup>`FOSS`</sup>
+* `MDY` [WeatherMaster](https://github.com/PranshulGG/WeatherMaster) ⭐ 3,186 | 🐛 91 | 🌐 Kotlin | 📅 2026-11-29 <sup>`FOSS`</sup>
 * `MDY` [Geometric Weather](https://github.com/WangDaYeeeeee/GeometricWeather) ⭐ 2,516 | 🐛 299 | 🌐 Java | 📅 2026-08-31 <sup>`FOSS`</sup> <sup>`🪦`</sup>
 * `MD` [Rain](https://github.com/DarkMooNight/Rain) ⭐ 1,097 | 🐛 45 | 🌐 Dart | 📅 2026-11-20 <sup>`FOSS`</sup>
-* `MDY` [Overmorrow](https://github.com/bmaroti9/Overmorrow) ⭐ 823 | 🐛 45 | 🌐 Dart | 📅 2026-11-06 <sup>`FOSS`</sup>
+* `MDY` [Overmorrow](https://github.com/bmaroti9/Overmorrow) ⭐ 822 | 🐛 45 | 🌐 Dart | 📅 2026-11-06 <sup>`FOSS`</sup>
 * `MDY` [Prognoza](https://github.com/davidtakac/prognoza) ⚠️ Archived <sup>`FOSS`</sup> <sup>`🪦`</sup>
 * `MDY` [Bura](https://github.com/davidtakac/bura) ⭐ 398 | 🐛 25 | 🌐 Kotlin | 📅 2026-11-20 <sup>`FOSS`</sup>
 * `MDY` [WeatherWise](https://github.com/MGAndroidProjects/WeatherWise-Releases) ⭐ 187 | 🐛 2 | 📅 2026-05-02
@@ -1809,12 +1809,12 @@ This list is solely a compilation of apps that adopt the Material You design gui
 
 ### 🎮 Games
 
-* `MDY` [Lichess beta](https://github.com/lichess-org/mobile) ⭐ 2,681 | 🐛 542 | 🌐 Dart | 📅 2026-11-27 <sup>`FOSS`</sup>
-* `MDY` [Antimine](https://github.com/lucasnlm/antimine-android) ⭐ 814 | 🐛 64 | 🌐 Kotlin | 📅 2025-08-02 <sup>`FOSS`</sup> <sup>`🪦`</sup>
-* `MDY` [Libre Sudoku](https://github.com/kaajjo/Libre-Sudoku) ⭐ 749 | 🐛 68 | 🌐 Kotlin | 📅 2026-10-23 <sup>`FOSS`</sup>
+* `MDY` [Lichess beta](https://github.com/lichess-org/mobile) ⭐ 2,681 | 🐛 549 | 🌐 Dart | 📅 2026-11-29 <sup>`FOSS`</sup>
+* `MDY` [Antimine](https://github.com/lucasnlm/antimine-android) ⭐ 815 | 🐛 64 | 🌐 Kotlin | 📅 2025-08-02 <sup>`FOSS`</sup> <sup>`🪦`</sup>
+* `MDY` [Libre Sudoku](https://github.com/kaajjo/Libre-Sudoku) ⭐ 751 | 🐛 68 | 🌐 Kotlin | 📅 2026-10-23 <sup>`FOSS`</sup>
 * `MDY` [Gauguin](https://github.com/meikpiep/gauguin) ⭐ 215 | 🐛 25 | 🌐 Kotlin | 📅 2026-11-22 <sup>`FOSS`</sup>
 * `MDY` [Dooz](https://github.com/yamin8000/Dooz) ⭐ 107 | 🐛 17 | 🌐 Kotlin | 📅 2026-11-27 <sup>`FOSS`</sup>
-* `MDY` [TriPeaks NEUE](https://github.com/mimoguz/tripeaks_neue) ⭐ 39 | 🐛 3 | 🌐 Dart | 📅 2026-11-18 <sup>`FOSS`</sup> <sup>`🪦`</sup>
+* `MDY` [TriPeaks NEUE](https://github.com/mimoguz/tripeaks_neue) ⭐ 38 | 🐛 3 | 🌐 Dart | 📅 2026-11-18 <sup>`FOSS`</sup> <sup>`🪦`</sup>
 * `MY` [Sudoku](https://play.google.com/store/apps/details?id=ee.dustland.android.dustlandsudoku)
 * `MY` [Minesweeper](https://play.google.com/store/apps/details?id=ee.dustland.android.minesweeper)
 * `MY` [Solitaire](https://play.google.com/store/apps/details?id=ee.dustland.android.solitaire)
@@ -1828,11 +1828,11 @@ This list is solely a compilation of apps that adopt the Material You design gui
 
 ### 📟 Emulators
 
-* `MDY` [Dolphin Emulator](https://github.com/dolphin-emu/dolphin) ⭐ 15,910 | 🐛 498 | 🌐 C++ | 📅 2026-11-25 <sup>`FOSS`</sup>
-* `MDY` [Lime3DS](https://github.com/Lime3DS/Lime3DS) ⭐ 8,824 | 🐛 420 | 🌐 C++ | 📅 2026-11-27 <sup>`FOSS`</sup>
-* `MDY` [Lemuroid](https://github.com/Swordfish90/Lemuroid) ⭐ 4,565 | 🐛 623 | 🌐 Kotlin | 📅 2026-11-24 <sup>`FOSS`</sup>
+* `MDY` [Dolphin Emulator](https://github.com/dolphin-emu/dolphin) ⭐ 15,910 | 🐛 499 | 🌐 C++ | 📅 2026-11-28 <sup>`FOSS`</sup>
+* `MDY` [Lime3DS](https://github.com/Lime3DS/Lime3DS) ⭐ 8,828 | 🐛 426 | 🌐 C++ | 📅 2026-11-27 <sup>`FOSS`</sup>
+* `MDY` [Lemuroid](https://github.com/Swordfish90/Lemuroid) ⭐ 4,568 | 🐛 624 | 🌐 Kotlin | 📅 2026-11-24 <sup>`FOSS`</sup>
 * `MDY` [Rekado](https://github.com/MenosGrante/Rekado) ⭐ 1,360 | 🐛 6 | 🌐 Kotlin | 📅 2025-12-17 <sup>`FOSS`</sup>
-* `MDY` [Better xCloud](https://github.com/redphx/better-xcloud-android) ⭐ 518 | 🐛 27 | 📅 2026-11-07
+* `MDY` [Better xCloud](https://github.com/redphx/better-xcloud-android) ⭐ 520 | 🐛 27 | 📅 2026-11-07
 * `MDY` [Joiplay](https://joiplay.net/)
 
 <sub>[📜Table Of Contents](#-table-of-contents)</sub>
@@ -1857,11 +1857,11 @@ This list is solely a compilation of apps that adopt the Material You design gui
 
 ### 🪪 2FA
 
-* `MDY` [Aegis Authenticator](https://github.com/beemdevelopment/Aegis) ⭐ 13,655 | 🐛 120 | 🌐 Java | 📅 2026-11-27 <sup>`FOSS`</sup>
+* `MDY` [Aegis Authenticator](https://github.com/beemdevelopment/Aegis) ⭐ 13,666 | 🐛 121 | 🌐 Java | 📅 2026-11-27 <sup>`FOSS`</sup>
 * `MDY` [Stratum](https://github.com/stratumauth/app) ⭐ 4,652 | 🐛 74 | 🌐 C# | 📅 2026-11-01 <sup>`FOSS`</sup>
-* `MD` [2FAS for Android](https://github.com/twofas/2fas-android) ⭐ 1,585 | 🐛 131 | 🌐 Kotlin | 📅 2026-10-31 <sup>`FOSS`</sup>
-* `MD` [Yubico Authenticator](https://github.com/Yubico/yubioath-flutter) ⭐ 1,418 | 🐛 126 | 🌐 Dart | 📅 2026-11-23 <sup>`FOSS`</sup>
-* `MDY` [Mauth](https://github.com/X1nto/Mauth) ⭐ 474 | 🐛 15 | 🌐 Kotlin | 📅 2026-10-15 <sup>`FOSS`</sup>
+* `MD` [2FAS for Android](https://github.com/twofas/2fas-android) ⭐ 1,587 | 🐛 131 | 🌐 Kotlin | 📅 2026-10-31 <sup>`FOSS`</sup>
+* `MD` [Yubico Authenticator](https://github.com/Yubico/yubioath-flutter) ⭐ 1,417 | 🐛 126 | 🌐 Dart | 📅 2026-11-23 <sup>`FOSS`</sup>
+* `MDY` [Mauth](https://github.com/X1nto/Mauth) ⭐ 475 | 🐛 15 | 🌐 Kotlin | 📅 2026-10-15 <sup>`FOSS`</sup>
 * `MD3E` [Tokn](https://github.com/tokn-authenticator/tokn) ⭐ 102 | 🐛 12 | 🌐 Kotlin | 📅 2026-11-27 <sup>`FOSS`</sup>
 * `MDY` [Keyring OTP](https://gitlab.com/aorszulak/keyring) <sup>`FOSS`</sup> <sup>`🪦`</sup>
 * `MD` [Bitwarden Authenticator](https://play.google.com/store/apps/details?id=com.bitwarden.authenticator) <sup>`FOSS`</sup>
@@ -1872,8 +1872,8 @@ This list is solely a compilation of apps that adopt the Material You design gui
 
 ### 🔑 Password Manager
 
-* `MDY` [KeePassDX](https://github.com/Kunzisoft/KeePassDX) ⭐ 7,769 | 🐛 575 | 🌐 Kotlin | 📅 2026-11-23 <sup>`FOSS`</sup> <sup>`💰 Dynamic color theme is a paid feature.`</sup>
-* `MD3E` [Keyguard for Bitwarden](https://github.com/AChep/keyguard-app) ⭐ 3,704 | 🐛 163 | 🌐 Kotlin | 📅 2026-11-27 <sup>`🐾`</sup>
+* `MDY` [KeePassDX](https://github.com/Kunzisoft/KeePassDX) ⭐ 7,781 | 🐛 576 | 🌐 Kotlin | 📅 2026-11-23 <sup>`FOSS`</sup> <sup>`💰 Dynamic color theme is a paid feature.`</sup>
+* `MD3E` [Keyguard for Bitwarden](https://github.com/AChep/keyguard-app) ⭐ 3,710 | 🐛 155 | 🌐 Kotlin | 📅 2026-11-28 <sup>`🐾`</sup>
 * `MDY` [KeyPass](https://github.com/yogeshpaliyal/KeyPass) ⭐ 788 | 🐛 32 | 🌐 Kotlin | 📅 2026-11-20 <sup>`FOSS`</sup>
 * `MD` [NewPass](https://github.com/6eero/NewPass) ⭐ 261 | 🐛 11 | 🌐 Java | 📅 2024-08-16 <sup>`FOSS`</sup> <sup>`🪦`</sup>
 * `MD` [KeySpace](https://github.com/Keyspace-cloud/android) ⚠️ Archived <sup>`FOSS`</sup> <sup>`🪦`</sup>
@@ -1899,8 +1899,8 @@ This list is solely a compilation of apps that adopt the Material You design gui
 
 * `MDY` [Blocker](https://github.com/lihenggui/blocker) ⭐ 2,520 | 🐛 39 | 🌐 Kotlin | 📅 2026-11-28 <sup>`FOSS`</sup>
 * `MDY` [AdClose](https://github.com/zjyzip/AdClose) ⭐ 1,072 | 🐛 2 | 🌐 Kotlin | 📅 2026-11-26 <sup>`FOSS`</sup>
-* `MDY` [DNSNet](https://github.com/t895/DNSNet) ⭐ 993 | 🐛 27 | 🌐 Kotlin | 📅 2026-11-23 <sup>`FOSS`</sup> <sup>`FORK`</sup>
-* `MD3E` [ADNS](https://github.com/eyalm2000/adns) ⭐ 789 | 🐛 21 | 🌐 Kotlin | 📅 2026-11-11 <sup>`FOSS`</sup> <sup>`🐾`</sup>
+* `MDY` [DNSNet](https://github.com/t895/DNSNet) ⭐ 993 | 🐛 32 | 🌐 Kotlin | 📅 2026-11-28 <sup>`FOSS`</sup> <sup>`FORK`</sup>
+* `MD3E` [ADNS](https://github.com/eyalm2000/adns) ⭐ 794 | 🐛 21 | 🌐 Kotlin | 📅 2026-11-11 <sup>`FOSS`</sup> <sup>`🐾`</sup>
 * `MDY` [Athena](https://github.com/Kin69/Athena) ⭐ 753 | 🐛 40 | 🌐 Kotlin | 📅 2026-11-27 <sup>`FOSS`</sup>
 * `MD` [AdGuard](https://adguard.com/en/adguard-android/overview.html)
 
@@ -1910,7 +1910,7 @@ This list is solely a compilation of apps that adopt the Material You design gui
 
 ### 🗳️ File/App Encryption
 
-* `MDY` [Amarok Hider](https://github.com/deltazefiro/Amarok-Hider) ⭐ 3,360 | 🐛 64 | 🌐 Java | 📅 2026-08-11 <sup>`FOSS`</sup>
+* `MDY` [Amarok Hider](https://github.com/deltazefiro/Amarok-Hider) ⭐ 3,362 | 🐛 64 | 🌐 Java | 📅 2026-08-11 <sup>`FOSS`</sup>
 * `MDY` [Calculator Hide Files](https://github.com/Binondi/Calculator-Hide-Files) ⭐ 228 | 🐛 5 | 🌐 Kotlin | 📅 2026-11-20 <sup>`FOSS`</sup>
 * `MDY` [AstraCrypt](https://github.com/gromif/AstraCrypt) ⭐ 157 | 🐛 11 | 🌐 Kotlin | 📅 2025-09-29 <sup>`FOSS`</sup>
 * `MDY` [Pdf Unlocker](https://github.com/OpenAppex/pdfunlocker) ⭐ 39 | 🐛 0 | 🌐 Kotlin | 📅 2026-06-29 <sup>`FOSS`</sup>
@@ -1923,8 +1923,8 @@ This list is solely a compilation of apps that adopt the Material You design gui
 
 ### ⛓️‍💥 Link Cleaners
 
-* `MDY` [LinkSheet](https://github.com/1fexd/LinkSheet) ⭐ 2,186 | 🐛 87 | 🌐 Kotlin | 📅 2026-11-21 <sup>`FOSS`</sup> <sup>`🐾`</sup>
-* `MY` [URLCheck](https://github.com/TrianguloY/UrlChecker) ⭐ 2,176 | 🐛 126 | 🌐 Java | 📅 2026-11-26 <sup>`FOSS`</sup>
+* `MDY` [LinkSheet](https://github.com/1fexd/LinkSheet) ⭐ 2,188 | 🐛 87 | 🌐 Kotlin | 📅 2026-11-21 <sup>`FOSS`</sup> <sup>`🐾`</sup>
+* `MY` [URLCheck](https://github.com/TrianguloY/UrlChecker) ⭐ 2,179 | 🐛 120 | 🌐 Java | 📅 2026-11-28 <sup>`FOSS`</sup>
 * `MDY` [Tarnhelm](https://github.com/lz233/Tarnhelm) ⭐ 798 | 🐛 8 | 🌐 Kotlin | 📅 2026-08-13 <sup>`FOSS`</sup> <sup>`🐾`</sup>
 * `MDY` [Untracker](https://github.com/zhanghai/Untracker) ⭐ 638 | 🐛 8 | 🌐 Kotlin | 📅 2026-11-25 <sup>`FOSS`</sup>
 
@@ -1940,9 +1940,9 @@ This list is solely a compilation of apps that adopt the Material You design gui
   * `MD` [Permission Pilot](https://github.com/d4rken-org/permission-pilot) ⭐ 709 | 🐛 5 | 🌐 Kotlin | 📅 2026-11-13 <sup>`FOSS`</sup>
   * `MDY` [App Ops](https://play.google.com/store/apps/details?id=rikka.appops) <sup>`FOSS`</sup>
 * **Uncategorized**
-  * `MDY` [Basic Call Recorder](https://github.com/chenxiaolong/BCR) ⭐ 2,987 | 🐛 16 | 🌐 Kotlin | 📅 2026-11-19 <sup>`FOSS`</sup>
-  * `MDY` [AirGuard](https://github.com/seemoo-lab/AirGuard) ⭐ 2,592 | 🐛 21 | 🌐 Kotlin | 📅 2026-11-25 <sup>`FOSS`</sup>
-  * `MD` [Exodus](https://github.com/Exodus-Privacy/exodus-android-app) ⭐ 1,072 | 🐛 24 | 🌐 Kotlin | 📅 2026-11-21 <sup>`FOSS`</sup> <sup>`🪦`</sup>
+  * `MDY` [Basic Call Recorder](https://github.com/chenxiaolong/BCR) ⭐ 2,986 | 🐛 16 | 🌐 Kotlin | 📅 2026-11-19 <sup>`FOSS`</sup>
+  * `MDY` [AirGuard](https://github.com/seemoo-lab/AirGuard) ⭐ 2,593 | 🐛 21 | 🌐 Kotlin | 📅 2026-11-25 <sup>`FOSS`</sup>
+  * `MD` [Exodus](https://github.com/Exodus-Privacy/exodus-android-app) ⭐ 1,072 | 🐛 23 | 🌐 Kotlin | 📅 2026-11-28 <sup>`FOSS`</sup> <sup>`🪦`</sup>
   * `MDY` [Android Faker](https://github.com/Android1500/AndroidFaker) ⭐ 739 | 🐛 47 | 📅 2026-05-22 <sup>`🪦`</sup>
   * `MDY` [MemoryGuardian](https://github.com/hashemi-hossein/memory-guardian) ⭐ 190 | 🐛 14 | 🌐 Kotlin | 📅 2024-11-16 <sup>`FOSS`</sup> <sup>`🪦`</sup>
   * `MD` [Geergit](https://github.com/Xposed-Modules-Repo/com.pyshivam.geergit) ⭐ 101 | 🐛 2 | 📅 2026-05-03
@@ -1955,61 +1955,61 @@ This list is solely a compilation of apps that adopt the Material You design gui
 
 ### 🔧 Uncategorized Tools
 
-* `MD` [PlainApp](https://github.com/ismartcoding/plain-app) ⭐ 7,290 | 🐛 72 | 🌐 Kotlin | 📅 2026-11-28 <sup>`FOSS`</sup>
-* `MDY` [MicroG RE](https://github.com/WSTxda/MicroG-RE) ⭐ 6,676 | 🐛 30 | 🌐 Java | 📅 2026-11-28 <sup>`FOSS`</sup>
-* `MD` [Nextcloud](https://github.com/nextcloud/android) ⭐ 5,740 | 🐛 1,595 | 🌐 Kotlin | 📅 2026-11-28 <sup>`FOSS`</sup>
-* `MD3E` [Essentials](https://github.com/sameerasw/essentials) ⭐ 4,043 | 🐛 231 | 🌐 Kotlin | 📅 2026-11-28 <sup>`FOSS`</sup> <sup>`🐾`</sup>
-* `MDY` [EtchDroid](https://github.com/etchdroid/etchdroid) ⭐ 3,655 | 🐛 15 | 🌐 Kotlin | 📅 2026-11-10 <sup>`FOSS`</sup>
-* `MDY` [Pixel VoLTE Patch](https://github.com/kyujin-cho/pixel-volte-patch) ⭐ 3,131 | 🐛 20 | 🌐 Kotlin | 📅 2026-11-27 <sup>`FOSS`</sup>
-* `MD` [Wikipedia](https://github.com/wikimedia/apps-android-wikipedia) ⭐ 3,080 | 🐛 52 | 🌐 Kotlin | 📅 2026-11-26 <sup>`FOSS`</sup>
+* `MD` [PlainApp](https://github.com/ismartcoding/plain-app) ⭐ 7,307 | 🐛 72 | 🌐 Kotlin | 📅 2026-11-29 <sup>`FOSS`</sup>
+* `MDY` [MicroG RE](https://github.com/WSTxda/MicroG-RE) ⭐ 6,691 | 🐛 29 | 🌐 Java | 📅 2026-11-29 <sup>`FOSS`</sup>
+* `MD` [Nextcloud](https://github.com/nextcloud/android) ⭐ 5,745 | 🐛 1,598 | 🌐 Kotlin | 📅 2026-11-29 <sup>`FOSS`</sup>
+* `MD3E` [Essentials](https://github.com/sameerasw/essentials) ⭐ 4,054 | 🐛 241 | 🌐 Kotlin | 📅 2026-11-29 <sup>`FOSS`</sup> <sup>`🐾`</sup>
+* `MDY` [EtchDroid](https://github.com/etchdroid/etchdroid) ⭐ 3,658 | 🐛 15 | 🌐 Kotlin | 📅 2026-11-10 <sup>`FOSS`</sup>
+* `MDY` [Pixel VoLTE Patch](https://github.com/kyujin-cho/pixel-volte-patch) ⭐ 3,131 | 🐛 21 | 🌐 Kotlin | 📅 2026-11-27 <sup>`FOSS`</sup>
+* `MD` [Wikipedia](https://github.com/wikimedia/apps-android-wikipedia) ⭐ 3,082 | 🐛 52 | 🌐 Kotlin | 📅 2026-11-26 <sup>`FOSS`</sup>
 * `MDY` [Ambient Music Mod](https://github.com/KieronQuinn/AmbientMusicMod) ⭐ 2,540 | 🐛 11 | 🌐 Kotlin | 📅 2024-09-07 <sup>`FOSS`</sup> <sup>`🪦`</sup>
 * `MDY` [DSU Sideloader](https://github.com/VegaBobo/DSU-Sideloader) ⭐ 2,393 | 🐛 130 | 🌐 Kotlin | 📅 2024-03-13 <sup>`FOSS`</sup> <sup>`🪦`</sup>
-* `MDY` [Universal Installer](https://github.com/pass-with-high-score/universal-installer) ⭐ 1,860 | 🐛 25 | 🌐 Kotlin | 📅 2026-11-28 <sup>`FOSS`</sup>
 * `MDY` [InstallerX](https://github.com/iamr0s/InstallerX) ⚠️ Archived <sup>`FOSS`</sup> <sup>`🪦`</sup>
-  * `MD3E` [InstallerX-Revived](https://github.com/wxxsfxyzm/InstallerX-Revived) ⭐ 7,718 | 🐛 43 | 🌐 Kotlin | 📅 2026-11-28 <sup>`FOSS`</sup> <sup>`FORK`</sup> <sup>`🐾`</sup>
-* `MD` [Paperless Mobile](https://github.com/astubenbord/paperless-mobile) ⭐ 1,515 | 🐛 132 | 🌐 Dart | 📅 2026-11-15 <sup>`FOSS`</sup>
-* `MDY` [Geto](https://github.com/JackEblan/Geto) ⭐ 1,392 | 🐛 30 | 🌐 Kotlin | 📅 2026-11-24 <sup>`FOSS`</sup>
-* `MDY` [Android Easter Egg](https://github.com/hushenghao/AndroidEasterEggs) ⭐ 1,341 | 🐛 8 | 🌐 Kotlin | 📅 2026-11-28 <sup>`FOSS`</sup>
-* `MDY` [Kizzy](https://github.com/dead8309/Kizzy) ⭐ 1,330 | 🐛 36 | 🌐 Kotlin | 📅 2026-11-14 <sup>`FOSS`</sup>
-* `MDY` [SongSync](https://github.com/Lambada10/SongSync) ⭐ 1,301 | 🐛 70 | 🌐 Kotlin | 📅 2026-06-02 <sup>`FOSS`</sup>
-* `MDY` [AppVerifier](https://github.com/soupslurpr/AppVerifier) ⭐ 1,252 | 🐛 33 | 🌐 Kotlin | 📅 2026-09-18 <sup>`FOSS`</sup>
+  * `MD3E` [InstallerX-Revived](https://github.com/wxxsfxyzm/InstallerX-Revived) ⭐ 7,733 | 🐛 41 | 🌐 Kotlin | 📅 2026-11-29 <sup>`FOSS`</sup> <sup>`FORK`</sup> <sup>`🐾`</sup>
+* `MDY` [Universal Installer](https://github.com/pass-with-high-score/universal-installer) ⭐ 1,860 | 🐛 25 | 🌐 Kotlin | 📅 2026-11-28 <sup>`FOSS`</sup>
+* `MD` [Paperless Mobile](https://github.com/astubenbord/paperless-mobile) ⭐ 1,515 | 🐛 133 | 🌐 Dart | 📅 2026-11-15 <sup>`FOSS`</sup>
+* `MDY` [Geto](https://github.com/JackEblan/Geto) ⭐ 1,393 | 🐛 30 | 🌐 Kotlin | 📅 2026-11-24 <sup>`FOSS`</sup>
+* `MDY` [Android Easter Egg](https://github.com/hushenghao/AndroidEasterEggs) ⭐ 1,344 | 🐛 9 | 🌐 Kotlin | 📅 2026-11-28 <sup>`FOSS`</sup>
+* `MDY` [Kizzy](https://github.com/dead8309/Kizzy) ⭐ 1,331 | 🐛 37 | 🌐 Kotlin | 📅 2026-11-14 <sup>`FOSS`</sup>
+* `MDY` [SongSync](https://github.com/Lambada10/SongSync) ⭐ 1,302 | 🐛 70 | 🌐 Kotlin | 📅 2026-06-02 <sup>`FOSS`</sup>
+* `MDY` [AppVerifier](https://github.com/soupslurpr/AppVerifier) ⭐ 1,254 | 🐛 33 | 🌐 Kotlin | 📅 2026-09-18 <sup>`FOSS`</sup>
 * `MDY` [GAppsMod](https://github.com/jacopotediosi/GAppsMod) ⚠️ Archived <sup>`FOSS`</sup> <sup>`🪦`</sup>
-* `MDY` [Private DNS Quick Toggle](https://github.com/karasevm/PrivateDNSAndroid) ⭐ 1,077 | 🐛 12 | 🌐 Kotlin | 📅 2026-10-29 <sup>`FOSS`</sup>
-* `MDY` [RSAF](https://github.com/chenxiaolong/RSAF) ⭐ 1,061 | 🐛 6 | 🌐 Kotlin | 📅 2026-11-21 <sup>`FOSS`</sup>
+* `MDY` [Private DNS Quick Toggle](https://github.com/karasevm/PrivateDNSAndroid) ⭐ 1,078 | 🐛 12 | 🌐 Kotlin | 📅 2026-10-29 <sup>`FOSS`</sup>
+* `MDY` [RSAF](https://github.com/chenxiaolong/RSAF) ⭐ 1,061 | 🐛 8 | 🌐 Kotlin | 📅 2026-11-21 <sup>`FOSS`</sup>
 * `MDY` [DioHub](https://github.com/namanshergill/diohub) ⭐ 987 | 🐛 84 | 🌐 Dart | 📅 2026-07-12 <sup>`FOSS`</sup>
 * `MDY` [GMS Flags](https://github.com/polodarb/GMS-Flags) ⚠️ Archived <sup>`FOSS`</sup> <sup>`🪦`</sup>
-* `MDY` [OTP Helper](https://github.com/jd1378/otphelper) ⭐ 952 | 🐛 19 | 🌐 Kotlin | 📅 2026-11-01 <sup>`FOSS`</sup>
+* `MDY` [OTP Helper](https://github.com/jd1378/otphelper) ⭐ 955 | 🐛 20 | 🌐 Kotlin | 📅 2026-11-01 <sup>`FOSS`</sup>
 * `MD3E` [WikiReader](https://github.com/nsh07/WikiReader) ⭐ 817 | 🐛 57 | 🌐 Kotlin | 📅 2026-11-27 <sup>`FOSS`</sup>
 * `MDY` [Mi FreeForm](https://github.com/sunshine0523/Mi-Freeform) ⭐ 810 | 🐛 45 | 🌐 Kotlin | 📅 2024-03-25 <sup>`FOSS`</sup> <sup>`🪦`</sup>
-* `MDY` [Language Selector](https://github.com/VegaBobo/Language-Selector) ⭐ 803 | 🐛 7 | 🌐 Kotlin | 📅 2024-12-29 <sup>`FOSS`</sup> <sup>`🪦`</sup>
+* `MDY` [Language Selector](https://github.com/VegaBobo/Language-Selector) ⭐ 804 | 🐛 7 | 🌐 Kotlin | 📅 2024-12-29 <sup>`FOSS`</sup> <sup>`🪦`</sup>
 * `MDY` [Gloom - GitHub](https://github.com/MateriiApps/Gloom) ⭐ 791 | 🐛 9 | 🌐 Kotlin | 📅 2026-06-13 <sup>`FOSS`</sup> <sup>`🪦`</sup>
 * `MDY` [Classic Power Menu](https://github.com/KieronQuinn/ClassicPowerMenu) ⭐ 784 | 🐛 11 | 🌐 Kotlin | 📅 2026-04-12 <sup>`FOSS`</sup>
-* `MDY` [PI](https://github.com/SanmerApps/PI) ⭐ 710 | 🐛 1 | 🌐 Kotlin | 📅 2026-11-27 <sup>`FOSS`</sup>
+* `MDY` [PI](https://github.com/SanmerApps/PI) ⭐ 710 | 🐛 0 | 🌐 Kotlin | 📅 2026-11-28 <sup>`FOSS`</sup>
 * `MD` [Carrier Vanity Name](https://github.com/nullbytepl/CarrierVanityName) ⭐ 698 | 🐛 29 | 🌐 Kotlin | 📅 2024-02-10 <sup>`FOSS`</sup> <sup>`🪦`</sup>
 * `MDY` [openHAB](https://github.com/openhab/openhab-android) ⭐ 654 | 🐛 133 | 🌐 Kotlin | 📅 2026-11-19 <sup>`FOSS`</sup>
 * `MDY` [Redomi](https://github.com/acszo/Redomi) ⭐ 615 | 🐛 12 | 🌐 Kotlin | 📅 2026-09-08 <sup>`FOSS`</sup>
-* `MDY` [SetEdit](https://github.com/MuntashirAkon/SetEdit) ⭐ 597 | 🐛 14 | 🌐 Java | 📅 2025-07-21 <sup>`FOSS`</sup> <sup>`🪦`</sup>
+* `MDY` [SetEdit](https://github.com/MuntashirAkon/SetEdit) ⭐ 596 | 🐛 16 | 🌐 Java | 📅 2025-07-21 <sup>`FOSS`</sup> <sup>`🪦`</sup>
 * `MDY` [Coffee](https://github.com/mueller-ma/Coffee) ⭐ 521 | 🐛 10 | 🌐 Kotlin | 📅 2026-11-16 <sup>`FOSS`</sup>
 * `MDY` [Tack](https://github.com/patzly/tack-android) ⭐ 503 | 🐛 34 | 🌐 Kotlin | 📅 2026-09-16 <sup>`FOSS`</sup>
-* `MD` [NeoStumbler](https://github.com/mjaakko/NeoStumbler) ⭐ 496 | 🐛 63 | 🌐 Kotlin | 📅 2026-11-23 <sup>`FOSS`</sup>
-* `MDY` [XtMapper](https://github.com/Xtr126/XtMapper) ⭐ 464 | 🐛 40 | 🌐 Kotlin | 📅 2026-11-27 <sup>`FOSS`</sup>
+* `MD` [NeoStumbler](https://github.com/mjaakko/NeoStumbler) ⭐ 496 | 🐛 64 | 🌐 Kotlin | 📅 2026-11-23 <sup>`FOSS`</sup>
+* `MDY` [XtMapper](https://github.com/Xtr126/XtMapper) ⭐ 465 | 🐛 40 | 🌐 Kotlin | 📅 2026-11-28 <sup>`FOSS`</sup>
 * `MD3E` [LabNex](https://github.com/labnex/LabNex) ⚠️ Archived <sup>`FOSS`</sup>
-* `MD` [Android Auto XLauncher](https://github.com/Rikj000/Android-Auto-XLauncher-Unlocked) ⭐ 332 | 🐛 3 | 🌐 Kotlin | 📅 2026-04-04 <sup>`FOSS`</sup> <sup>`🪦`</sup>
+* `MD` [Android Auto XLauncher](https://github.com/Rikj000/Android-Auto-XLauncher-Unlocked) ⭐ 333 | 🐛 3 | 🌐 Kotlin | 📅 2026-04-04 <sup>`FOSS`</sup> <sup>`🪦`</sup>
 * `MDY` [Tuner](https://github.com/thetwom/Tuner) ⭐ 306 | 🐛 31 | 🌐 Kotlin | 📅 2025-07-20 <sup>`FOSS`</sup>
 * `MD3E` [Omni](https://github.com/AkaneFoundation/Omni) ⭐ 295 | 🐛 15 | 🌐 Kotlin | 📅 2025-10-04 <sup>`FOSS`</sup>
-* `MDY` [Punch-hole Download Progress](https://github.com/hxreborn/punch-hole-download-progress) ⭐ 283 | 🐛 9 | 🌐 Kotlin | 📅 2026-11-28 <sup>`FOSS`</sup>
-* `MDY` [Network Scanner](https://github.com/usamaiqb/network-scanner) ⭐ 282 | 🐛 6 | 🌐 Kotlin | 📅 2026-11-26 <sup>`FOSS`</sup>
+* `MDY` [Punch-hole Download Progress](https://github.com/hxreborn/punch-hole-download-progress) ⭐ 285 | 🐛 10 | 🌐 Kotlin | 📅 2026-11-28 <sup>`FOSS`</sup>
+* `MDY` [Network Scanner](https://github.com/usamaiqb/network-scanner) ⭐ 283 | 🐛 8 | 🌐 Kotlin | 📅 2026-11-28 <sup>`FOSS`</sup>
 * `MDY` [Deliveries](https://github.com/itsvic-dev/deliveries) ⭐ 261 | 🐛 117 | 🌐 Kotlin | 📅 2026-09-19 <sup>`FOSS`</sup>
-* `MDY` [Metronome](https://github.com/Kr0oked/Metronome) ⭐ 236 | 🐛 12 | 🌐 Kotlin | 📅 2026-11-22 <sup>`FOSS`</sup>
+* `MDY` [Metronome](https://github.com/Kr0oked/Metronome) ⭐ 237 | 🐛 12 | 🌐 Kotlin | 📅 2026-11-28 <sup>`FOSS`</sup>
 * `MDY` [Locus](https://github.com/Myzel394/locus) ⚠️ Archived <sup>`FOSS`</sup> <sup>`🪦`</sup>
+* `MD3E` [Randomix](https://github.com/m-i-n-a-r/randomix) ⭐ 222 | 🐛 3 | 🌐 Kotlin | 📅 2026-10-07 <sup>`FOSS`</sup>
 * `MD` [Simple WOL](https://github.com/herzhenr/simple-wake-on-lan) ⭐ 222 | 🐛 25 | 🌐 Dart | 📅 2024-07-26 <sup>`FOSS`</sup> <sup>`🪦`</sup>
-* `MD3E` [Randomix](https://github.com/m-i-n-a-r/randomix) ⭐ 221 | 🐛 3 | 🌐 Kotlin | 📅 2026-10-07 <sup>`FOSS`</sup>
-* `MDY` [Mastodon/Lemmy Redirect](https://github.com/zacharee/MastodonRedirect) ⭐ 202 | 🐛 6 | 🌐 Kotlin | 📅 2026-11-23 <sup>`FOSS`</sup>
-* `MD` [Filester](https://github.com/roozbehzarei/filester) ⭐ 199 | 🐛 2 | 🌐 Kotlin | 📅 2026-10-28 <sup>`FOSS`</sup> <sup>`🪦`</sup>
-* `MD` [WLED Native](https://github.com/Moustachauve/WLED-Native-Android) ⭐ 176 | 🐛 9 | 🌐 Kotlin | 📅 2026-11-28 <sup>`FOSS`</sup>
+* `MDY` [Mastodon/Lemmy Redirect](https://github.com/zacharee/MastodonRedirect) ⭐ 203 | 🐛 6 | 🌐 Kotlin | 📅 2026-11-23 <sup>`FOSS`</sup>
+* `MD` [Filester](https://github.com/roozbehzarei/filester) ⭐ 198 | 🐛 2 | 🌐 Kotlin | 📅 2026-10-28 <sup>`FOSS`</sup> <sup>`🪦`</sup>
+* `MD` [WLED Native](https://github.com/Moustachauve/WLED-Native-Android) ⭐ 177 | 🐛 9 | 🌐 Kotlin | 📅 2026-11-28 <sup>`FOSS`</sup>
 * `MDY` [ReLabs - XDA Developers](https://github.com/theimpulson/ReLabs) ⚠️ Archived <sup>`FOSS`</sup> <sup>`🪦`</sup>
-* `MDY` [MusicSearch](https://github.com/lydavid/MusicSearch) ⭐ 161 | 🐛 98 | 🌐 Kotlin | 📅 2026-11-28 <sup>`FOSS`</sup>
-* `MD3E` [Gitling](https://github.com/maneeshacooray/Gitling) ⭐ 137 | 🐛 6 | 🌐 Kotlin | 📅 2026-11-27 <sup>`FOSS`</sup> <sup>`FORK`</sup>
+* `MDY` [MusicSearch](https://github.com/lydavid/MusicSearch) ⭐ 162 | 🐛 97 | 🌐 Kotlin | 📅 2026-11-29 <sup>`FOSS`</sup>
+* `MD3E` [Gitling](https://github.com/maneeshacooray/Gitling) ⭐ 139 | 🐛 7 | 🌐 Kotlin | 📅 2026-11-27 <sup>`FOSS`</sup> <sup>`FORK`</sup>
 * `MDY` [Jetisteam](https://github.com/iTaysonLab/jetisteam) ⭐ 121 | 🐛 1 | 🌐 Kotlin | 📅 2026-04-06 <sup>`FOSS`</sup>
 * `MD3E` [Bubble Notice](https://github.com/GraceThings/bubble-notice-android) ⭐ 118 | 🐛 1 | 🌐 Kotlin | 📅 2026-10-12 <sup>`FOSS`</sup>
 * `MY` [JsonList](https://github.com/SlaVcE14/JsonList) ⭐ 109 | 🐛 5 | 🌐 Java | 📅 2026-11-21 <sup>`FOSS`</sup>
@@ -2062,4 +2062,4 @@ This list is solely a compilation of apps that adopt the Material You design gui
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
